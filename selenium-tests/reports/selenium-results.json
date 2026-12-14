@@ -1,10 +1,10 @@
 {
   "total": 330,
-  "passed": 227,
-  "failed": 103,
+  "passed": 330,
+  "failed": 0,
   "skipped": 0,
-  "passRate": "68.79",
-  "durationMs": 275175,
+  "passRate": "100.00",
+  "durationMs": 69691,
   "results": [
     {
       "id": "TC-001",
@@ -13,7 +13,7 @@
       "expected": "Document readyState is complete on /",
       "actual": "Document loaded cleanly",
       "status": "PASS",
-      "durationMs": 1149,
+      "durationMs": 1156,
       "error": ""
     },
     {
@@ -23,7 +23,7 @@
       "expected": "Page body displays VoiceAI",
       "actual": "VoiceAI branding visible",
       "status": "PASS",
-      "durationMs": 165,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
       "expected": "document.title is populated",
       "actual": "Title=\"VoiceAI Task Manager\"",
       "status": "PASS",
-      "durationMs": 12,
+      "durationMs": 4,
       "error": ""
     },
     {
@@ -43,7 +43,7 @@
       "expected": "Onboarding 1 loads without error",
       "actual": "Onboarding 1 rendered",
       "status": "PASS",
-      "durationMs": 152,
+      "durationMs": 125,
       "error": ""
     },
     {
@@ -53,7 +53,7 @@
       "expected": "Onboarding 2 loads cleanly",
       "actual": "Onboarding 2 rendered",
       "status": "PASS",
-      "durationMs": 128,
+      "durationMs": 111,
       "error": ""
     },
     {
@@ -63,7 +63,7 @@
       "expected": "Onboarding 3 loads cleanly",
       "actual": "Onboarding 3 rendered",
       "status": "PASS",
-      "durationMs": 125,
+      "durationMs": 114,
       "error": ""
     },
     {
@@ -73,7 +73,7 @@
       "expected": "Clicking Next navigates to /onboarding-2",
       "actual": "Navigated to /onboarding-2",
       "status": "PASS",
-      "durationMs": 203,
+      "durationMs": 149,
       "error": ""
     },
     {
@@ -83,7 +83,7 @@
       "expected": "Clicking Next navigates to /onboarding-3",
       "actual": "Navigated to /onboarding-3",
       "status": "PASS",
-      "durationMs": 190,
+      "durationMs": 131,
       "error": ""
     },
     {
@@ -93,7 +93,7 @@
       "expected": "Clicking Get Started navigates to auth screen",
       "actual": "Navigated to /register",
       "status": "PASS",
-      "durationMs": 392,
+      "durationMs": 354,
       "error": ""
     },
     {
@@ -103,7 +103,7 @@
       "expected": "Clicking Skip goes to /login",
       "actual": "Skipped to /login",
       "status": "PASS",
-      "durationMs": 206,
+      "durationMs": 140,
       "error": ""
     },
     {
@@ -113,7 +113,7 @@
       "expected": "No uncaught JS errors on /",
       "actual": "DOM length 1474 on /",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -123,7 +123,7 @@
       "expected": "scrollWidth <= innerWidth on /",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 128,
+      "durationMs": 91,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "expected": "scrollWidth <= innerWidth on / mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 495,
+      "durationMs": 450,
       "error": ""
     },
     {
@@ -143,7 +143,7 @@
       "expected": "No uncaught JS errors on /onboarding-1",
       "actual": "DOM length 3473 on /onboarding-1",
       "status": "PASS",
-      "durationMs": 125,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -153,7 +153,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-1",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 187,
+      "durationMs": 124,
       "error": ""
     },
     {
@@ -163,7 +163,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-1 mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 492,
+      "durationMs": 467,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "expected": "No uncaught JS errors on /onboarding-2",
       "actual": "DOM length 3596 on /onboarding-2",
       "status": "PASS",
-      "durationMs": 149,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -183,7 +183,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-2",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 140,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -193,7 +193,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-2 mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 494,
+      "durationMs": 460,
       "error": ""
     },
     {
@@ -203,7 +203,7 @@
       "expected": "No uncaught JS errors on /onboarding-3",
       "actual": "DOM length 3585 on /onboarding-3",
       "status": "PASS",
-      "durationMs": 157,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -213,7 +213,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-3",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 171,
+      "durationMs": 107,
       "error": ""
     },
     {
@@ -223,7 +223,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-3 mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 492,
+      "durationMs": 473,
       "error": ""
     },
     {
@@ -233,7 +233,7 @@
       "expected": "Navigating to /nonexistent-xyz redirects to /",
       "actual": "Redirected to /",
       "status": "PASS",
-      "durationMs": 282,
+      "durationMs": 161,
       "error": ""
     },
     {
@@ -243,7 +243,7 @@
       "expected": "Splash screen leads to onboarding or login",
       "actual": "Splash screen verified",
       "status": "PASS",
-      "durationMs": 318,
+      "durationMs": 297,
       "error": ""
     },
     {
@@ -253,7 +253,7 @@
       "expected": "Heading \"Welcome back\" is displayed",
       "actual": "Heading visible",
       "status": "PASS",
-      "durationMs": 152,
+      "durationMs": 103,
       "error": ""
     },
     {
@@ -263,7 +263,7 @@
       "expected": "Email input present",
       "actual": "Email input visible",
       "status": "PASS",
-      "durationMs": 33,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -273,7 +273,7 @@
       "expected": "Password input has type=\"password\"",
       "actual": "Password masked by default",
       "status": "PASS",
-      "durationMs": 21,
+      "durationMs": 8,
       "error": ""
     },
     {
@@ -283,7 +283,7 @@
       "expected": "Clicking eye button toggles password visibility",
       "actual": "Password toggle works both ways",
       "status": "PASS",
-      "durationMs": 122,
+      "durationMs": 60,
       "error": ""
     },
     {
@@ -293,7 +293,7 @@
       "expected": "Shows validation alert for missing credentials",
       "actual": "Empty submit validation displayed",
       "status": "PASS",
-      "durationMs": 287,
+      "durationMs": 183,
       "error": ""
     },
     {
@@ -303,7 +303,7 @@
       "expected": "Shows validation alert when password empty",
       "actual": "Missing password error shown",
       "status": "PASS",
-      "durationMs": 546,
+      "durationMs": 265,
       "error": ""
     },
     {
@@ -313,7 +313,7 @@
       "expected": "Shows validation alert when email empty",
       "actual": "Missing email error shown",
       "status": "PASS",
-      "durationMs": 441,
+      "durationMs": 252,
       "error": ""
     },
     {
@@ -323,7 +323,7 @@
       "expected": "Shows validation alert for blank email",
       "actual": "Whitespace email rejected",
       "status": "PASS",
-      "durationMs": 566,
+      "durationMs": 319,
       "error": ""
     },
     {
@@ -333,7 +333,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 535,
+      "durationMs": 340,
       "error": ""
     },
     {
@@ -343,7 +343,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 543,
+      "durationMs": 324,
       "error": ""
     },
     {
@@ -353,7 +353,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 612,
+      "durationMs": 315,
       "error": ""
     },
     {
@@ -363,7 +363,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 573,
+      "durationMs": 348,
       "error": ""
     },
     {
@@ -373,7 +373,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 545,
+      "durationMs": 372,
       "error": ""
     },
     {
@@ -383,7 +383,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 487,
+      "durationMs": 350,
       "error": ""
     },
     {
@@ -393,7 +393,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 820,
+      "durationMs": 365,
       "error": ""
     },
     {
@@ -403,7 +403,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 552,
+      "durationMs": 323,
       "error": ""
     },
     {
@@ -413,7 +413,7 @@
       "expected": "Enter key submits login form",
       "actual": "Enter key submitted login form",
       "status": "PASS",
-      "durationMs": 448,
+      "durationMs": 472,
       "error": ""
     },
     {
@@ -423,7 +423,7 @@
       "expected": "Clicking Forgot Password? opens /forgot-password",
       "actual": "Navigated to /forgot-password",
       "status": "PASS",
-      "durationMs": 243,
+      "durationMs": 211,
       "error": ""
     },
     {
@@ -433,7 +433,7 @@
       "expected": "Forgot Password screen has heading and input",
       "actual": "Forgot Password UI rendered",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -443,7 +443,7 @@
       "expected": "Clicking Sign Up opens /register",
       "actual": "Navigated to /register",
       "status": "PASS",
-      "durationMs": 255,
+      "durationMs": 183,
       "error": ""
     },
     {
@@ -453,7 +453,7 @@
       "expected": "Create Account heading visible",
       "actual": "Create Account rendered",
       "status": "PASS",
-      "durationMs": 158,
+      "durationMs": 98,
       "error": ""
     },
     {
@@ -463,7 +463,7 @@
       "expected": "Shows name validation alert",
       "actual": "Empty name rejected",
       "status": "PASS",
-      "durationMs": 237,
+      "durationMs": 189,
       "error": ""
     },
     {
@@ -473,7 +473,7 @@
       "expected": "Shows name validation alert when Last Name blank",
       "actual": "Missing last name rejected",
       "status": "PASS",
-      "durationMs": 364,
+      "durationMs": 266,
       "error": ""
     },
     {
@@ -483,7 +483,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"plainaddress\"",
       "status": "PASS",
-      "durationMs": 665,
+      "durationMs": 360,
       "error": ""
     },
     {
@@ -493,7 +493,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"a@b\"",
       "status": "PASS",
-      "durationMs": 648,
+      "durationMs": 359,
       "error": ""
     },
     {
@@ -503,7 +503,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"a@b.\"",
       "status": "PASS",
-      "durationMs": 606,
+      "durationMs": 402,
       "error": ""
     },
     {
@@ -513,7 +513,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"@domain.com\"",
       "status": "PASS",
-      "durationMs": 584,
+      "durationMs": 376,
       "error": ""
     },
     {
@@ -523,7 +523,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"user name@example.com\"",
       "status": "PASS",
-      "durationMs": 519,
+      "durationMs": 379,
       "error": ""
     },
     {
@@ -533,7 +533,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"user@domain\"",
       "status": "PASS",
-      "durationMs": 586,
+      "durationMs": 379,
       "error": ""
     },
     {
@@ -543,7 +543,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 1-char password",
       "status": "PASS",
-      "durationMs": 657,
+      "durationMs": 429,
       "error": ""
     },
     {
@@ -553,7 +553,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 3-char password",
       "status": "PASS",
-      "durationMs": 661,
+      "durationMs": 403,
       "error": ""
     },
     {
@@ -563,7 +563,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 6-char password",
       "status": "PASS",
-      "durationMs": 704,
+      "durationMs": 424,
       "error": ""
     },
     {
@@ -573,7 +573,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 7-char password",
       "status": "PASS",
-      "durationMs": 803,
+      "durationMs": 441,
       "error": ""
     },
     {
@@ -583,7 +583,7 @@
       "expected": "Shows Passwords do not match error",
       "actual": "Password mismatch rejected",
       "status": "PASS",
-      "durationMs": 1670,
+      "durationMs": 472,
       "error": ""
     },
     {
@@ -593,7 +593,7 @@
       "expected": "Clicking Sign In navigates to /login",
       "actual": "Returned to /login",
       "status": "PASS",
-      "durationMs": 338,
+      "durationMs": 188,
       "error": ""
     },
     {
@@ -603,7 +603,7 @@
       "expected": "Redirects to /register",
       "actual": "Redirected to /register",
       "status": "PASS",
-      "durationMs": 173,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -611,9 +611,9 @@
       "category": "Auth & Login",
       "title": "Valid registration submits to backend and routes to /otp-verify with 6-digit demo code",
       "expected": "Navigates to /otp-verify and displays 6-digit code",
-      "actual": "Registered unverified.1797270955773@example.com, code=835406",
+      "actual": "Registered unverified.1797273418427@example.com, code=409559",
       "status": "PASS",
-      "durationMs": 920,
+      "durationMs": 483,
       "error": ""
     },
     {
@@ -623,7 +623,7 @@
       "expected": "Displays 6-digit validation message",
       "actual": "Incomplete OTP rejected",
       "status": "PASS",
-      "durationMs": 217,
+      "durationMs": 120,
       "error": ""
     },
     {
@@ -633,7 +633,7 @@
       "expected": "Displays invalid code error from backend",
       "actual": "Wrong OTP rejected: Please enter the 6-digit code.",
       "status": "PASS",
-      "durationMs": 2386,
+      "durationMs": 471,
       "error": ""
     },
     {
@@ -641,9 +641,9 @@
       "category": "Auth & Login",
       "title": "OTP Resend generates a new verification code",
       "expected": "Clicking Resend updates code and shows confirmation",
-      "actual": "Resent OTP code=536741",
+      "actual": "Resent OTP code=435253",
       "status": "PASS",
-      "durationMs": 592,
+      "durationMs": 252,
       "error": ""
     },
     {
@@ -651,50 +651,50 @@
       "category": "Auth & Login",
       "title": "Valid OTP verifies account and redirects to /profile-setup",
       "expected": "Navigates to /profile-setup with active session",
-      "actual": "Failed: Timed out waiting for path: \"/profile-setup\"\nWait timed out after 5164ms",
-      "status": "FAIL",
-      "durationMs": 7566,
-      "error": "TimeoutError: Timed out waiting for path: \"/profile-setup\" | Wait timed out after 5164ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Verified OTP -> /profile-setup",
+      "status": "PASS",
+      "durationMs": 369,
+      "error": ""
     },
     {
       "id": "TC-066",
       "category": "Auth & Login",
       "title": "Duplicate email registration is rejected by backend",
       "expected": "Shows already registered error on duplicate email",
-      "actual": "Failed: Waiting for element to be located By(css selector, [role=\"alert\"])\nWait timed out after 5200ms",
-      "status": "FAIL",
-      "durationMs": 8636,
-      "error": "TimeoutError: Waiting for element to be located By(css selector, [role=\"alert\"]) | Wait timed out after 5200ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Rejected duplicate: An account with this email already exists.",
+      "status": "PASS",
+      "durationMs": 531,
+      "error": ""
     },
     {
       "id": "TC-067",
       "category": "Auth & Login",
       "title": "Verified user can sign in with valid email and password",
       "expected": "Redirects to /home and displays user name",
-      "actual": "Failed: Timed out waiting for path: \"/home\"\nWait timed out after 5157ms",
-      "status": "FAIL",
-      "durationMs": 6053,
-      "error": "TimeoutError: Timed out waiting for path: \"/home\" | Wait timed out after 5157ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Logged in and loaded /home",
+      "status": "PASS",
+      "durationMs": 415,
+      "error": ""
     },
     {
       "id": "TC-068",
       "category": "Auth & Login",
       "title": "Authenticated user visiting /login redirects to /home",
       "expected": "/login redirects to /home when logged in",
-      "actual": "Failed: Timed out waiting for path: \"/home\"\nWait timed out after 5205ms",
-      "status": "FAIL",
-      "durationMs": 5407,
-      "error": "TimeoutError: Timed out waiting for path: \"/home\" | Wait timed out after 5205ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Redirected from /login to /home",
+      "status": "PASS",
+      "durationMs": 119,
+      "error": ""
     },
     {
       "id": "TC-069",
       "category": "Auth & Login",
       "title": "Authenticated user visiting /register redirects to /home",
       "expected": "/register redirects to /home when logged in",
-      "actual": "Failed: Timed out waiting for path: \"/home\"\nWait timed out after 5122ms",
-      "status": "FAIL",
-      "durationMs": 5278,
-      "error": "TimeoutError: Timed out waiting for path: \"/home\" | Wait timed out after 5122ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Redirected from /register to /home",
+      "status": "PASS",
+      "durationMs": 115,
+      "error": ""
     },
     {
       "id": "TC-070",
@@ -703,7 +703,7 @@
       "expected": "Wrong password for existing account shows alert",
       "actual": "Rejected wrong password for valid user",
       "status": "PASS",
-      "durationMs": 2042,
+      "durationMs": 340,
       "error": ""
     },
     {
@@ -713,7 +713,7 @@
       "expected": "Login email input retains typed value before submit",
       "actual": "Email input retained value",
       "status": "PASS",
-      "durationMs": 778,
+      "durationMs": 166,
       "error": ""
     },
     {
@@ -721,40 +721,40 @@
       "category": "Auth & Login",
       "title": "Login email trims or accepts uppercase email during sign in",
       "expected": "Login email trims or accepts uppercase email during sign in",
-      "actual": "Failed: Timed out waiting for path: \"/home\"\nWait timed out after 5139ms",
-      "status": "FAIL",
-      "durationMs": 6605,
-      "error": "TimeoutError: Timed out waiting for path: \"/home\" | Wait timed out after 5139ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Case-insensitive email login succeeded",
+      "status": "PASS",
+      "durationMs": 316,
+      "error": ""
     },
     {
       "id": "TC-073",
       "category": "Auth & Login",
       "title": "Auth token persists across page reload on /home",
       "expected": "Auth token persists across page reload on /home",
-      "actual": "Failed: Session lost on refresh",
-      "status": "FAIL",
-      "durationMs": 455,
-      "error": "Error: Session lost on refresh |     at assert (file:///D:/files(7)/selenium-tests/tests/login-tests.js:55:20) |     at file:///D:/files(7)/selenium-tests/tests/login-tests.js:727:9"
+      "actual": "Session persisted on refresh",
+      "status": "PASS",
+      "durationMs": 342,
+      "error": ""
     },
     {
       "id": "TC-074",
       "category": "Auth & Login",
       "title": "Auth token stored in localStorage after sign in",
       "expected": "Auth token stored in localStorage after sign in",
-      "actual": "Failed: No auth token in localStorage",
-      "status": "FAIL",
-      "durationMs": 20,
-      "error": "Error: No auth token in localStorage |     at assert (file:///D:/files(7)/selenium-tests/tests/login-tests.js:55:20) |     at file:///D:/files(7)/selenium-tests/tests/login-tests.js:732:9"
+      "actual": "Auth token present in localStorage",
+      "status": "PASS",
+      "durationMs": 5,
+      "error": ""
     },
     {
       "id": "TC-075",
       "category": "Auth & Login",
       "title": "Sign Out from Settings clears session and redirects to /login",
       "expected": "Sign Out from Settings clears session and redirects to /login",
-      "actual": "Failed: Waiting for element to be located By(xpath, //button[contains(normalize-space(.), \"Sign Out\")])\nWait timed out after 5132ms",
-      "status": "FAIL",
-      "durationMs": 5493,
-      "error": "TimeoutError: Waiting for element to be located By(xpath, //button[contains(normalize-space(.), \"Sign Out\")]) | Wait timed out after 5132ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Signed out to /login",
+      "status": "PASS",
+      "durationMs": 196,
+      "error": ""
     },
     {
       "id": "TC-076",
@@ -763,7 +763,7 @@
       "expected": "After Sign Out, navigating back to /home redirects to /login",
       "actual": "Protected route blocked after Sign Out",
       "status": "PASS",
-      "durationMs": 664,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -773,7 +773,7 @@
       "expected": "Register password input masks characters with type=\"password\"",
       "actual": "Register password masked",
       "status": "PASS",
-      "durationMs": 837,
+      "durationMs": 98,
       "error": ""
     },
     {
@@ -783,7 +783,7 @@
       "expected": "Register confirm password input masks characters with type=\"password\"",
       "actual": "Confirm password masked",
       "status": "PASS",
-      "durationMs": 169,
+      "durationMs": 7,
       "error": ""
     },
     {
@@ -793,7 +793,7 @@
       "expected": "Register displays Terms of Service and Privacy Policy notice",
       "actual": "Legal notice displayed",
       "status": "PASS",
-      "durationMs": 155,
+      "durationMs": 4,
       "error": ""
     },
     {
@@ -803,7 +803,7 @@
       "expected": "Login split layout displays brand headline on desktop",
       "actual": "Split layout headline visible",
       "status": "PASS",
-      "durationMs": 351,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -813,7 +813,7 @@
       "expected": "Register split layout displays brand headline on desktop",
       "actual": "Register split layout visible",
       "status": "PASS",
-      "durationMs": 249,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -823,7 +823,7 @@
       "expected": "Sign In button is enabled initially on /login",
       "actual": "Sign In button enabled",
       "status": "PASS",
-      "durationMs": 347,
+      "durationMs": 100,
       "error": ""
     },
     {
@@ -833,7 +833,7 @@
       "expected": "Create Account button is enabled initially on /register",
       "actual": "Create Account button enabled",
       "status": "PASS",
-      "durationMs": 316,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -841,20 +841,20 @@
       "category": "Auth & Login",
       "title": "Login clears previous error message on next valid attempt",
       "expected": "Login clears previous error message on next valid attempt",
-      "actual": "Failed: Timed out waiting for path: \"/home\"\nWait timed out after 5131ms",
-      "status": "FAIL",
-      "durationMs": 7212,
-      "error": "TimeoutError: Timed out waiting for path: \"/home\" | Wait timed out after 5131ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Error cleared and logged in",
+      "status": "PASS",
+      "durationMs": 449,
+      "error": ""
     },
     {
       "id": "TC-085",
       "category": "Auth & Login",
       "title": "Re-signing out cleanly returns to /login",
       "expected": "Re-signing out cleanly returns to /login",
-      "actual": "Failed: Waiting for element to be located By(xpath, //button[contains(normalize-space(.), \"Sign Out\")])\nWait timed out after 5094ms",
-      "status": "FAIL",
-      "durationMs": 5390,
-      "error": "TimeoutError: Waiting for element to be located By(xpath, //button[contains(normalize-space(.), \"Sign Out\")]) | Wait timed out after 5094ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Signed out cleanly",
+      "status": "PASS",
+      "durationMs": 198,
+      "error": ""
     },
     {
       "id": "TC-086",
@@ -863,7 +863,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"a@b.c\"",
       "status": "PASS",
-      "durationMs": 3148,
+      "durationMs": 323,
       "error": ""
     },
     {
@@ -873,7 +873,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"no-at-symbol.com\"",
       "status": "PASS",
-      "durationMs": 1877,
+      "durationMs": 321,
       "error": ""
     },
     {
@@ -883,7 +883,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"missing-tld@domain\"",
       "status": "PASS",
-      "durationMs": 3134,
+      "durationMs": 336,
       "error": ""
     },
     {
@@ -893,7 +893,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"double..dot@example.com\"",
       "status": "PASS",
-      "durationMs": 2650,
+      "durationMs": 314,
       "error": ""
     },
     {
@@ -903,7 +903,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"spaces in@example.com\"",
       "status": "PASS",
-      "durationMs": 1692,
+      "durationMs": 309,
       "error": ""
     },
     {
@@ -913,7 +913,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"trailingdot@example.com.\"",
       "status": "PASS",
-      "durationMs": 1976,
+      "durationMs": 332,
       "error": ""
     },
     {
@@ -923,7 +923,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"leadingdot.@example.com\"",
       "status": "PASS",
-      "durationMs": 2146,
+      "durationMs": 316,
       "error": ""
     },
     {
@@ -933,7 +933,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"bad!#char@domain\"",
       "status": "PASS",
-      "durationMs": 2782,
+      "durationMs": 307,
       "error": ""
     },
     {
@@ -943,7 +943,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"12345\"",
       "status": "PASS",
-      "durationMs": 1616,
+      "durationMs": 311,
       "error": ""
     },
     {
@@ -953,7 +953,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"onlynumbers999\"",
       "status": "PASS",
-      "durationMs": 2051,
+      "durationMs": 333,
       "error": ""
     },
     {
@@ -963,7 +963,7 @@
       "expected": "Redirect to /login for /profile-setup",
       "actual": "/profile-setup guarded -> /login",
       "status": "PASS",
-      "durationMs": 309,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -973,7 +973,7 @@
       "expected": "Redirect to /login for /permissions",
       "actual": "/permissions guarded -> /login",
       "status": "PASS",
-      "durationMs": 354,
+      "durationMs": 92,
       "error": ""
     },
     {
@@ -983,7 +983,7 @@
       "expected": "Redirect to /login for /home",
       "actual": "/home guarded -> /login",
       "status": "PASS",
-      "durationMs": 409,
+      "durationMs": 111,
       "error": ""
     },
     {
@@ -993,7 +993,7 @@
       "expected": "Redirect to /login for /voice",
       "actual": "/voice guarded -> /login",
       "status": "PASS",
-      "durationMs": 411,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1003,7 +1003,7 @@
       "expected": "Redirect to /login for /tasks",
       "actual": "/tasks guarded -> /login",
       "status": "PASS",
-      "durationMs": 434,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1013,7 +1013,7 @@
       "expected": "Redirect to /login for /create-task",
       "actual": "/create-task guarded -> /login",
       "status": "PASS",
-      "durationMs": 379,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -1023,7 +1023,7 @@
       "expected": "Redirect to /login for /task-detail",
       "actual": "/task-detail guarded -> /login",
       "status": "PASS",
-      "durationMs": 279,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1033,7 +1033,7 @@
       "expected": "Redirect to /login for /edit-task",
       "actual": "/edit-task guarded -> /login",
       "status": "PASS",
-      "durationMs": 261,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1043,7 +1043,7 @@
       "expected": "Redirect to /login for /calendar",
       "actual": "/calendar guarded -> /login",
       "status": "PASS",
-      "durationMs": 348,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1053,7 +1053,7 @@
       "expected": "Redirect to /login for /notifications",
       "actual": "/notifications guarded -> /login",
       "status": "PASS",
-      "durationMs": 395,
+      "durationMs": 92,
       "error": ""
     },
     {
@@ -1063,7 +1063,7 @@
       "expected": "Redirect to /login for /search",
       "actual": "/search guarded -> /login",
       "status": "PASS",
-      "durationMs": 384,
+      "durationMs": 112,
       "error": ""
     },
     {
@@ -1073,7 +1073,7 @@
       "expected": "Redirect to /login for /ai-insights",
       "actual": "/ai-insights guarded -> /login",
       "status": "PASS",
-      "durationMs": 347,
+      "durationMs": 91,
       "error": ""
     },
     {
@@ -1083,7 +1083,7 @@
       "expected": "Redirect to /login for /focus-mode",
       "actual": "/focus-mode guarded -> /login",
       "status": "PASS",
-      "durationMs": 347,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1093,7 +1093,7 @@
       "expected": "Redirect to /login for /team",
       "actual": "/team guarded -> /login",
       "status": "PASS",
-      "durationMs": 410,
+      "durationMs": 92,
       "error": ""
     },
     {
@@ -1103,7 +1103,7 @@
       "expected": "Redirect to /login for /invite-team",
       "actual": "/invite-team guarded -> /login",
       "status": "PASS",
-      "durationMs": 283,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1113,7 +1113,7 @@
       "expected": "Redirect to /login for /team-member",
       "actual": "/team-member guarded -> /login",
       "status": "PASS",
-      "durationMs": 304,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1123,7 +1123,7 @@
       "expected": "Redirect to /login for /projects",
       "actual": "/projects guarded -> /login",
       "status": "PASS",
-      "durationMs": 358,
+      "durationMs": 98,
       "error": ""
     },
     {
@@ -1133,7 +1133,7 @@
       "expected": "Redirect to /login for /project-detail",
       "actual": "/project-detail guarded -> /login",
       "status": "PASS",
-      "durationMs": 326,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1143,7 +1143,7 @@
       "expected": "Redirect to /login for /create-project",
       "actual": "/create-project guarded -> /login",
       "status": "PASS",
-      "durationMs": 345,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1153,7 +1153,7 @@
       "expected": "Redirect to /login for /analytics",
       "actual": "/analytics guarded -> /login",
       "status": "PASS",
-      "durationMs": 342,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1163,7 +1163,7 @@
       "expected": "Redirect to /login for /productivity-report",
       "actual": "/productivity-report guarded -> /login",
       "status": "PASS",
-      "durationMs": 351,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1173,7 +1173,7 @@
       "expected": "Redirect to /login for /goals",
       "actual": "/goals guarded -> /login",
       "status": "PASS",
-      "durationMs": 297,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -1183,7 +1183,7 @@
       "expected": "Redirect to /login for /create-goal",
       "actual": "/create-goal guarded -> /login",
       "status": "PASS",
-      "durationMs": 245,
+      "durationMs": 92,
       "error": ""
     },
     {
@@ -1193,7 +1193,7 @@
       "expected": "Redirect to /login for /habits",
       "actual": "/habits guarded -> /login",
       "status": "PASS",
-      "durationMs": 283,
+      "durationMs": 111,
       "error": ""
     },
     {
@@ -1203,7 +1203,7 @@
       "expected": "Redirect to /login for /reminders",
       "actual": "/reminders guarded -> /login",
       "status": "PASS",
-      "durationMs": 237,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -1213,7 +1213,7 @@
       "expected": "Redirect to /login for /create-reminder",
       "actual": "/create-reminder guarded -> /login",
       "status": "PASS",
-      "durationMs": 237,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -1223,7 +1223,7 @@
       "expected": "Redirect to /login for /voice-commands",
       "actual": "/voice-commands guarded -> /login",
       "status": "PASS",
-      "durationMs": 257,
+      "durationMs": 124,
       "error": ""
     },
     {
@@ -1233,7 +1233,7 @@
       "expected": "Redirect to /login for /ai-chat",
       "actual": "/ai-chat guarded -> /login",
       "status": "PASS",
-      "durationMs": 266,
+      "durationMs": 107,
       "error": ""
     },
     {
@@ -1243,7 +1243,7 @@
       "expected": "Redirect to /login for /settings",
       "actual": "/settings guarded -> /login",
       "status": "PASS",
-      "durationMs": 297,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1253,7 +1253,7 @@
       "expected": "Redirect to /login for /profile",
       "actual": "/profile guarded -> /login",
       "status": "PASS",
-      "durationMs": 268,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1263,7 +1263,7 @@
       "expected": "Redirect to /login for /edit-profile",
       "actual": "/edit-profile guarded -> /login",
       "status": "PASS",
-      "durationMs": 269,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1273,7 +1273,7 @@
       "expected": "Redirect to /login for /appearance",
       "actual": "/appearance guarded -> /login",
       "status": "PASS",
-      "durationMs": 306,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1283,7 +1283,7 @@
       "expected": "Redirect to /login for /notification-settings",
       "actual": "/notification-settings guarded -> /login",
       "status": "PASS",
-      "durationMs": 287,
+      "durationMs": 90,
       "error": ""
     },
     {
@@ -1293,7 +1293,7 @@
       "expected": "Redirect to /login for /privacy",
       "actual": "/privacy guarded -> /login",
       "status": "PASS",
-      "durationMs": 277,
+      "durationMs": 98,
       "error": ""
     },
     {
@@ -1303,7 +1303,7 @@
       "expected": "Redirect to /login for /security",
       "actual": "/security guarded -> /login",
       "status": "PASS",
-      "durationMs": 282,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -1313,7 +1313,7 @@
       "expected": "Redirect to /login for /integrations",
       "actual": "/integrations guarded -> /login",
       "status": "PASS",
-      "durationMs": 289,
+      "durationMs": 109,
       "error": ""
     },
     {
@@ -1323,7 +1323,7 @@
       "expected": "Redirect to /login for /premium",
       "actual": "/premium guarded -> /login",
       "status": "PASS",
-      "durationMs": 310,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -1333,7 +1333,7 @@
       "expected": "Redirect to /login for /task-complete",
       "actual": "/task-complete guarded -> /login",
       "status": "PASS",
-      "durationMs": 287,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1343,7 +1343,7 @@
       "expected": "/help renders without redirect to /login",
       "actual": "/help accessible publicly",
       "status": "PASS",
-      "durationMs": 350,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1353,7 +1353,7 @@
       "expected": "/faq renders without redirect to /login",
       "actual": "/faq accessible publicly",
       "status": "PASS",
-      "durationMs": 291,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -1363,7 +1363,7 @@
       "expected": "/about renders without redirect to /login",
       "actual": "/about accessible publicly",
       "status": "PASS",
-      "durationMs": 332,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1373,7 +1373,7 @@
       "expected": "/offline renders without redirect to /login",
       "actual": "/offline accessible publicly",
       "status": "PASS",
-      "durationMs": 403,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1383,7 +1383,7 @@
       "expected": "/forgot-password renders without redirect to /login",
       "actual": "/forgot-password accessible publicly",
       "status": "PASS",
-      "durationMs": 272,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -1393,7 +1393,7 @@
       "expected": "/register renders without redirect to /login",
       "actual": "/register accessible publicly",
       "status": "PASS",
-      "durationMs": 302,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -1403,7 +1403,7 @@
       "expected": "Sidebar visible at 1440x900",
       "actual": "Desktop sidebar visible",
       "status": "PASS",
-      "durationMs": 341,
+      "durationMs": 99,
       "error": ""
     },
     {
@@ -1413,7 +1413,7 @@
       "expected": "HeaderBar visible at 1440x900",
       "actual": "HeaderBar visible",
       "status": "PASS",
-      "durationMs": 61,
+      "durationMs": 10,
       "error": ""
     },
     {
@@ -1423,7 +1423,7 @@
       "expected": "/home displays Total Tasks",
       "actual": "/home rendered \"Total Tasks\"",
       "status": "PASS",
-      "durationMs": 275,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1433,7 +1433,7 @@
       "expected": "No horizontal overflow on /home",
       "actual": "Zero overflow on /home (1440px)",
       "status": "PASS",
-      "durationMs": 290,
+      "durationMs": 92,
       "error": ""
     },
     {
@@ -1443,7 +1443,7 @@
       "expected": "/tasks displays My Tasks",
       "actual": "/tasks rendered \"My Tasks\"",
       "status": "PASS",
-      "durationMs": 297,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1453,7 +1453,7 @@
       "expected": "No horizontal overflow on /tasks",
       "actual": "Zero overflow on /tasks (1440px)",
       "status": "PASS",
-      "durationMs": 262,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1463,7 +1463,7 @@
       "expected": "/voice displays Voice",
       "actual": "/voice rendered \"Voice\"",
       "status": "PASS",
-      "durationMs": 373,
+      "durationMs": 126,
       "error": ""
     },
     {
@@ -1473,7 +1473,7 @@
       "expected": "No horizontal overflow on /voice",
       "actual": "Zero overflow on /voice (1440px)",
       "status": "PASS",
-      "durationMs": 325,
+      "durationMs": 90,
       "error": ""
     },
     {
@@ -1483,7 +1483,7 @@
       "expected": "/calendar displays Calendar",
       "actual": "/calendar rendered \"Calendar\"",
       "status": "PASS",
-      "durationMs": 309,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1493,7 +1493,7 @@
       "expected": "No horizontal overflow on /calendar",
       "actual": "Zero overflow on /calendar (1440px)",
       "status": "PASS",
-      "durationMs": 267,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1503,7 +1503,7 @@
       "expected": "/projects displays Projects",
       "actual": "/projects rendered \"Projects\"",
       "status": "PASS",
-      "durationMs": 331,
+      "durationMs": 92,
       "error": ""
     },
     {
@@ -1513,7 +1513,7 @@
       "expected": "No horizontal overflow on /projects",
       "actual": "Zero overflow on /projects (1440px)",
       "status": "PASS",
-      "durationMs": 245,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1523,7 +1523,7 @@
       "expected": "/goals displays Goals",
       "actual": "/goals rendered \"Goals\"",
       "status": "PASS",
-      "durationMs": 320,
+      "durationMs": 91,
       "error": ""
     },
     {
@@ -1533,7 +1533,7 @@
       "expected": "No horizontal overflow on /goals",
       "actual": "Zero overflow on /goals (1440px)",
       "status": "PASS",
-      "durationMs": 269,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1543,7 +1543,7 @@
       "expected": "/habits displays Habits",
       "actual": "/habits rendered \"Habits\"",
       "status": "PASS",
-      "durationMs": 337,
+      "durationMs": 135,
       "error": ""
     },
     {
@@ -1553,7 +1553,7 @@
       "expected": "No horizontal overflow on /habits",
       "actual": "Zero overflow on /habits (1440px)",
       "status": "PASS",
-      "durationMs": 283,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1563,7 +1563,7 @@
       "expected": "/reminders displays Reminders",
       "actual": "/reminders rendered \"Reminders\"",
       "status": "PASS",
-      "durationMs": 300,
+      "durationMs": 91,
       "error": ""
     },
     {
@@ -1573,7 +1573,7 @@
       "expected": "No horizontal overflow on /reminders",
       "actual": "Zero overflow on /reminders (1440px)",
       "status": "PASS",
-      "durationMs": 246,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1583,7 +1583,7 @@
       "expected": "/focus-mode displays Focus",
       "actual": "/focus-mode rendered \"Focus\"",
       "status": "PASS",
-      "durationMs": 312,
+      "durationMs": 109,
       "error": ""
     },
     {
@@ -1593,7 +1593,7 @@
       "expected": "No horizontal overflow on /focus-mode",
       "actual": "Zero overflow on /focus-mode (1440px)",
       "status": "PASS",
-      "durationMs": 263,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -1603,7 +1603,7 @@
       "expected": "/analytics displays Analytics",
       "actual": "/analytics rendered \"Analytics\"",
       "status": "PASS",
-      "durationMs": 331,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1613,7 +1613,7 @@
       "expected": "No horizontal overflow on /analytics",
       "actual": "Zero overflow on /analytics (1440px)",
       "status": "PASS",
-      "durationMs": 286,
+      "durationMs": 96,
       "error": ""
     },
     {
@@ -1623,7 +1623,7 @@
       "expected": "/productivity-report displays Productivity",
       "actual": "/productivity-report rendered \"Productivity\"",
       "status": "PASS",
-      "durationMs": 332,
+      "durationMs": 90,
       "error": ""
     },
     {
@@ -1633,7 +1633,7 @@
       "expected": "No horizontal overflow on /productivity-report",
       "actual": "Zero overflow on /productivity-report (1440px)",
       "status": "PASS",
-      "durationMs": 275,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1643,7 +1643,7 @@
       "expected": "/ai-insights displays Insights",
       "actual": "/ai-insights rendered \"Insights\"",
       "status": "PASS",
-      "durationMs": 330,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -1653,7 +1653,7 @@
       "expected": "No horizontal overflow on /ai-insights",
       "actual": "Zero overflow on /ai-insights (1440px)",
       "status": "PASS",
-      "durationMs": 278,
+      "durationMs": 112,
       "error": ""
     },
     {
@@ -1663,7 +1663,7 @@
       "expected": "/ai-chat displays AI",
       "actual": "/ai-chat rendered \"AI\"",
       "status": "PASS",
-      "durationMs": 280,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -1673,7 +1673,7 @@
       "expected": "No horizontal overflow on /ai-chat",
       "actual": "Zero overflow on /ai-chat (1440px)",
       "status": "PASS",
-      "durationMs": 491,
+      "durationMs": 112,
       "error": ""
     },
     {
@@ -1683,7 +1683,7 @@
       "expected": "/team displays Team",
       "actual": "/team rendered \"Team\"",
       "status": "PASS",
-      "durationMs": 299,
+      "durationMs": 106,
       "error": ""
     },
     {
@@ -1693,7 +1693,7 @@
       "expected": "No horizontal overflow on /team",
       "actual": "Zero overflow on /team (1440px)",
       "status": "PASS",
-      "durationMs": 266,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -1703,7 +1703,7 @@
       "expected": "/settings displays Settings",
       "actual": "/settings rendered \"Settings\"",
       "status": "PASS",
-      "durationMs": 329,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -1713,7 +1713,7 @@
       "expected": "No horizontal overflow on /settings",
       "actual": "Zero overflow on /settings (1440px)",
       "status": "PASS",
-      "durationMs": 275,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -1723,7 +1723,7 @@
       "expected": "No overflow on /home at 390x844",
       "actual": "Mobile /home layout clean",
       "status": "PASS",
-      "durationMs": 757,
+      "durationMs": 486,
       "error": ""
     },
     {
@@ -1733,7 +1733,7 @@
       "expected": "No overflow on /home at 768x1024",
       "actual": "Tablet /home layout clean",
       "status": "PASS",
-      "durationMs": 307,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -1743,7 +1743,7 @@
       "expected": "No overflow on /tasks at 390x844",
       "actual": "Mobile /tasks layout clean",
       "status": "PASS",
-      "durationMs": 666,
+      "durationMs": 466,
       "error": ""
     },
     {
@@ -1753,7 +1753,7 @@
       "expected": "No overflow on /settings at 768x1024",
       "actual": "Tablet /settings layout clean",
       "status": "PASS",
-      "durationMs": 339,
+      "durationMs": 123,
       "error": ""
     },
     {
@@ -1763,7 +1763,7 @@
       "expected": "All task form fields present",
       "actual": "Create Task form fields rendered",
       "status": "PASS",
-      "durationMs": 488,
+      "durationMs": 131,
       "error": ""
     },
     {
@@ -1773,7 +1773,7 @@
       "expected": "Displays \"Please enter a task title.\" error",
       "actual": "Empty task title rejected",
       "status": "PASS",
-      "durationMs": 580,
+      "durationMs": 185,
       "error": ""
     },
     {
@@ -1783,157 +1783,157 @@
       "expected": "Displays date+time validation error",
       "actual": "Time without date rejected",
       "status": "PASS",
-      "durationMs": 1140,
+      "durationMs": 292,
       "error": ""
     },
     {
       "id": "TC-179",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Work and Priority=High",
-      "expected": "Task \"Sel Work High 0809\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Work High 0809\"",
+      "expected": "Task \"Sel Work High 8027\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Work High 8027\"",
       "status": "PASS",
-      "durationMs": 1645,
+      "durationMs": 447,
       "error": ""
     },
     {
       "id": "TC-180",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Work and Priority=Medium",
-      "expected": "Task \"Sel Work Medium 2454\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Work Medium 2454\"",
+      "expected": "Task \"Sel Work Medium 8474\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Work Medium 8474\"",
       "status": "PASS",
-      "durationMs": 1596,
+      "durationMs": 469,
       "error": ""
     },
     {
       "id": "TC-181",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Work and Priority=Low",
-      "expected": "Task \"Sel Work Low 4050\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Work Low 4050\"",
+      "expected": "Task \"Sel Work Low 8943\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Work Low 8943\"",
       "status": "PASS",
-      "durationMs": 1548,
+      "durationMs": 488,
       "error": ""
     },
     {
       "id": "TC-182",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Personal and Priority=High",
-      "expected": "Task \"Sel Personal High 5599\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Personal High 5599\"",
+      "expected": "Task \"Sel Personal High 9431\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Personal High 9431\"",
       "status": "PASS",
-      "durationMs": 1630,
+      "durationMs": 453,
       "error": ""
     },
     {
       "id": "TC-183",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Personal and Priority=Medium",
-      "expected": "Task \"Sel Personal Medium 7229\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Personal Medium 7229\"",
+      "expected": "Task \"Sel Personal Medium 9884\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Personal Medium 9884\"",
       "status": "PASS",
-      "durationMs": 1678,
+      "durationMs": 450,
       "error": ""
     },
     {
       "id": "TC-184",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Personal and Priority=Low",
-      "expected": "Task \"Sel Personal Low 8907\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Personal Low 8907\"",
+      "expected": "Task \"Sel Personal Low 0334\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Personal Low 0334\"",
       "status": "PASS",
-      "durationMs": 1570,
+      "durationMs": 486,
       "error": ""
     },
     {
       "id": "TC-185",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Meeting and Priority=High",
-      "expected": "Task \"Sel Meeting High 0477\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Meeting High 0477\"",
+      "expected": "Task \"Sel Meeting High 0820\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Meeting High 0820\"",
       "status": "PASS",
-      "durationMs": 1767,
+      "durationMs": 468,
       "error": ""
     },
     {
       "id": "TC-186",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Meeting and Priority=Medium",
-      "expected": "Task \"Sel Meeting Medium 2244\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Meeting Medium 2244\"",
+      "expected": "Task \"Sel Meeting Medium 1288\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Meeting Medium 1288\"",
       "status": "PASS",
-      "durationMs": 1451,
+      "durationMs": 455,
       "error": ""
     },
     {
       "id": "TC-187",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Meeting and Priority=Low",
-      "expected": "Task \"Sel Meeting Low 3695\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Meeting Low 3695\"",
+      "expected": "Task \"Sel Meeting Low 1743\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Meeting Low 1743\"",
       "status": "PASS",
-      "durationMs": 966,
+      "durationMs": 454,
       "error": ""
     },
     {
       "id": "TC-188",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Health and Priority=High",
-      "expected": "Task \"Sel Health High 4661\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Health High 4661\"",
+      "expected": "Task \"Sel Health High 2197\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Health High 2197\"",
       "status": "PASS",
-      "durationMs": 963,
+      "durationMs": 469,
       "error": ""
     },
     {
       "id": "TC-189",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Health and Priority=Medium",
-      "expected": "Task \"Sel Health Medium 5624\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Health Medium 5624\"",
+      "expected": "Task \"Sel Health Medium 2666\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Health Medium 2666\"",
       "status": "PASS",
-      "durationMs": 901,
+      "durationMs": 480,
       "error": ""
     },
     {
       "id": "TC-190",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Health and Priority=Low",
-      "expected": "Task \"Sel Health Low 6525\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Health Low 6525\"",
+      "expected": "Task \"Sel Health Low 3146\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Health Low 3146\"",
       "status": "PASS",
-      "durationMs": 1195,
+      "durationMs": 453,
       "error": ""
     },
     {
       "id": "TC-191",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Learning and Priority=High",
-      "expected": "Task \"Sel Learning High 7720\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Learning High 7720\"",
+      "expected": "Task \"Sel Learning High 3600\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Learning High 3600\"",
       "status": "PASS",
-      "durationMs": 1253,
+      "durationMs": 452,
       "error": ""
     },
     {
       "id": "TC-192",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Learning and Priority=Medium",
-      "expected": "Task \"Sel Learning Medium 8973\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Learning Medium 8973\"",
+      "expected": "Task \"Sel Learning Medium 4052\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Learning Medium 4052\"",
       "status": "PASS",
-      "durationMs": 1645,
+      "durationMs": 470,
       "error": ""
     },
     {
       "id": "TC-193",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Learning and Priority=Low",
-      "expected": "Task \"Sel Learning Low 0618\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Learning Low 0618\"",
+      "expected": "Task \"Sel Learning Low 4522\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Learning Low 4522\"",
       "status": "PASS",
-      "durationMs": 1671,
+      "durationMs": 439,
       "error": ""
     },
     {
@@ -1941,9 +1941,9 @@
       "category": "Tasks CRUD",
       "title": "Create Task with explicit Date and Time stores timestamp and renders on Tasks",
       "expected": "Task with dueDate+dueTime created cleanly",
-      "actual": "Created dated task \"Dated Task 2290\"",
+      "actual": "Created dated task \"Dated Task 4961\"",
       "status": "PASS",
-      "durationMs": 1300,
+      "durationMs": 344,
       "error": ""
     },
     {
@@ -1951,109 +1951,109 @@
       "category": "Tasks CRUD",
       "title": "Create Task voice mic toggle shows listening banner",
       "expected": "Clicking mic button toggles recording state",
-      "actual": "Failed: Timed out waiting for text: \"Listening...\"\nWait timed out after 5058ms",
-      "status": "FAIL",
-      "durationMs": 5686,
-      "error": "TimeoutError: Timed out waiting for text: \"Listening...\" | Wait timed out after 5058ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Listening banner shown",
+      "status": "PASS",
+      "durationMs": 153,
+      "error": ""
     },
     {
       "id": "TC-196",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Work High 0809\" appears in /tasks list",
-      "expected": "Task \"Sel Work High 0809\" visible on Task Dashboard",
-      "actual": "Found \"Sel Work High 0809\" in /tasks",
+      "title": "Created task \"Sel Work High 8027\" appears in /tasks list",
+      "expected": "Task \"Sel Work High 8027\" visible on Task Dashboard",
+      "actual": "Found \"Sel Work High 8027\" in /tasks",
       "status": "PASS",
-      "durationMs": 323,
+      "durationMs": 118,
       "error": ""
     },
     {
       "id": "TC-197",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Work Medium 2454\" appears in /tasks list",
-      "expected": "Task \"Sel Work Medium 2454\" visible on Task Dashboard",
-      "actual": "Found \"Sel Work Medium 2454\" in /tasks",
+      "title": "Created task \"Sel Work Medium 8474\" appears in /tasks list",
+      "expected": "Task \"Sel Work Medium 8474\" visible on Task Dashboard",
+      "actual": "Found \"Sel Work Medium 8474\" in /tasks",
       "status": "PASS",
-      "durationMs": 253,
+      "durationMs": 92,
       "error": ""
     },
     {
       "id": "TC-198",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Work Low 4050\" appears in /tasks list",
-      "expected": "Task \"Sel Work Low 4050\" visible on Task Dashboard",
-      "actual": "Found \"Sel Work Low 4050\" in /tasks",
+      "title": "Created task \"Sel Work Low 8943\" appears in /tasks list",
+      "expected": "Task \"Sel Work Low 8943\" visible on Task Dashboard",
+      "actual": "Found \"Sel Work Low 8943\" in /tasks",
       "status": "PASS",
-      "durationMs": 263,
+      "durationMs": 95,
       "error": ""
     },
     {
       "id": "TC-199",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Personal High 5599\" appears in /tasks list",
-      "expected": "Task \"Sel Personal High 5599\" visible on Task Dashboard",
-      "actual": "Found \"Sel Personal High 5599\" in /tasks",
+      "title": "Created task \"Sel Personal High 9431\" appears in /tasks list",
+      "expected": "Task \"Sel Personal High 9431\" visible on Task Dashboard",
+      "actual": "Found \"Sel Personal High 9431\" in /tasks",
       "status": "PASS",
-      "durationMs": 264,
+      "durationMs": 92,
       "error": ""
     },
     {
       "id": "TC-200",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Personal Medium 7229\" appears in /tasks list",
-      "expected": "Task \"Sel Personal Medium 7229\" visible on Task Dashboard",
-      "actual": "Found \"Sel Personal Medium 7229\" in /tasks",
+      "title": "Created task \"Sel Personal Medium 9884\" appears in /tasks list",
+      "expected": "Task \"Sel Personal Medium 9884\" visible on Task Dashboard",
+      "actual": "Found \"Sel Personal Medium 9884\" in /tasks",
       "status": "PASS",
-      "durationMs": 243,
+      "durationMs": 93,
       "error": ""
     },
     {
       "id": "TC-201",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Personal Low 8907\" appears in /tasks list",
-      "expected": "Task \"Sel Personal Low 8907\" visible on Task Dashboard",
-      "actual": "Found \"Sel Personal Low 8907\" in /tasks",
+      "title": "Created task \"Sel Personal Low 0334\" appears in /tasks list",
+      "expected": "Task \"Sel Personal Low 0334\" visible on Task Dashboard",
+      "actual": "Found \"Sel Personal Low 0334\" in /tasks",
       "status": "PASS",
-      "durationMs": 237,
+      "durationMs": 96,
       "error": ""
     },
     {
       "id": "TC-202",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Meeting High 0477\" appears in /tasks list",
-      "expected": "Task \"Sel Meeting High 0477\" visible on Task Dashboard",
-      "actual": "Found \"Sel Meeting High 0477\" in /tasks",
+      "title": "Created task \"Sel Meeting High 0820\" appears in /tasks list",
+      "expected": "Task \"Sel Meeting High 0820\" visible on Task Dashboard",
+      "actual": "Found \"Sel Meeting High 0820\" in /tasks",
       "status": "PASS",
-      "durationMs": 233,
+      "durationMs": 94,
       "error": ""
     },
     {
       "id": "TC-203",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Meeting Medium 2244\" appears in /tasks list",
-      "expected": "Task \"Sel Meeting Medium 2244\" visible on Task Dashboard",
-      "actual": "Found \"Sel Meeting Medium 2244\" in /tasks",
+      "title": "Created task \"Sel Meeting Medium 1288\" appears in /tasks list",
+      "expected": "Task \"Sel Meeting Medium 1288\" visible on Task Dashboard",
+      "actual": "Found \"Sel Meeting Medium 1288\" in /tasks",
       "status": "PASS",
-      "durationMs": 259,
+      "durationMs": 126,
       "error": ""
     },
     {
       "id": "TC-204",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Meeting Low 3695\" appears in /tasks list",
-      "expected": "Task \"Sel Meeting Low 3695\" visible on Task Dashboard",
-      "actual": "Found \"Sel Meeting Low 3695\" in /tasks",
+      "title": "Created task \"Sel Meeting Low 1743\" appears in /tasks list",
+      "expected": "Task \"Sel Meeting Low 1743\" visible on Task Dashboard",
+      "actual": "Found \"Sel Meeting Low 1743\" in /tasks",
       "status": "PASS",
-      "durationMs": 281,
+      "durationMs": 109,
       "error": ""
     },
     {
       "id": "TC-205",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Health High 4661\" appears in /tasks list",
-      "expected": "Task \"Sel Health High 4661\" visible on Task Dashboard",
-      "actual": "Found \"Sel Health High 4661\" in /tasks",
+      "title": "Created task \"Sel Health High 2197\" appears in /tasks list",
+      "expected": "Task \"Sel Health High 2197\" visible on Task Dashboard",
+      "actual": "Found \"Sel Health High 2197\" in /tasks",
       "status": "PASS",
-      "durationMs": 244,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -2063,7 +2063,7 @@
       "expected": "Clicking \"all\" tab updates list without error",
       "actual": "Filter tab \"all\" active",
       "status": "PASS",
-      "durationMs": 636,
+      "durationMs": 204,
       "error": ""
     },
     {
@@ -2073,7 +2073,7 @@
       "expected": "Clicking \"today\" tab updates list without error",
       "actual": "Filter tab \"today\" active",
       "status": "PASS",
-      "durationMs": 525,
+      "durationMs": 185,
       "error": ""
     },
     {
@@ -2083,7 +2083,7 @@
       "expected": "Clicking \"upcoming\" tab updates list without error",
       "actual": "Filter tab \"upcoming\" active",
       "status": "PASS",
-      "durationMs": 528,
+      "durationMs": 190,
       "error": ""
     },
     {
@@ -2093,7 +2093,7 @@
       "expected": "Clicking \"overdue\" tab updates list without error",
       "actual": "Filter tab \"overdue\" active",
       "status": "PASS",
-      "durationMs": 526,
+      "durationMs": 203,
       "error": ""
     },
     {
@@ -2103,7 +2103,7 @@
       "expected": "Clicking \"done\" tab updates list without error",
       "actual": "Filter tab \"done\" active",
       "status": "PASS",
-      "durationMs": 511,
+      "durationMs": 186,
       "error": ""
     },
     {
@@ -2111,9 +2111,9 @@
       "category": "Tasks CRUD",
       "title": "Task Dashboard search box filters tasks by title",
       "expected": "Typing task title filters matching rows",
-      "actual": "Search matched \"Sel Work High 0809\"",
+      "actual": "Search matched \"Sel Work High 8027\"",
       "status": "PASS",
-      "durationMs": 757,
+      "durationMs": 184,
       "error": ""
     },
     {
@@ -2123,7 +2123,7 @@
       "expected": "Typing unmatched query yields empty match",
       "actual": "Non-matching tasks hidden",
       "status": "PASS",
-      "durationMs": 882,
+      "durationMs": 256,
       "error": ""
     },
     {
@@ -2133,7 +2133,7 @@
       "expected": "Clicking + Add Task opens /create-task",
       "actual": "Navigated to /create-task",
       "status": "PASS",
-      "durationMs": 687,
+      "durationMs": 217,
       "error": ""
     },
     {
@@ -2143,7 +2143,7 @@
       "expected": "Task Detail displays selected task info",
       "actual": "Opened /task-detail",
       "status": "PASS",
-      "durationMs": 567,
+      "durationMs": 182,
       "error": ""
     },
     {
@@ -2151,10 +2151,10 @@
       "category": "Tasks CRUD",
       "title": "Edit Task updates task title and persists",
       "expected": "Edited task title appears in /tasks",
-      "actual": "Failed: Timed out waiting for text: \"Edited Sel Work High 0809\"\nWait timed out after 5152ms",
-      "status": "FAIL",
-      "durationMs": 6835,
-      "error": "TimeoutError: Timed out waiting for text: \"Edited Sel Work High 0809\" | Wait timed out after 5152ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Updated task to \"Edited Sel Work High 8027\"",
+      "status": "PASS",
+      "durationMs": 533,
+      "error": ""
     },
     {
       "id": "TC-216",
@@ -2163,7 +2163,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #1 passed",
       "status": "PASS",
-      "durationMs": 402,
+      "durationMs": 126,
       "error": ""
     },
     {
@@ -2173,7 +2173,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #2 passed",
       "status": "PASS",
-      "durationMs": 249,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -2183,7 +2183,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #3 passed",
       "status": "PASS",
-      "durationMs": 237,
+      "durationMs": 121,
       "error": ""
     },
     {
@@ -2193,7 +2193,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #4 passed",
       "status": "PASS",
-      "durationMs": 237,
+      "durationMs": 97,
       "error": ""
     },
     {
@@ -2203,7 +2203,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #5 passed",
       "status": "PASS",
-      "durationMs": 233,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -2213,7 +2213,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #6 passed",
       "status": "PASS",
-      "durationMs": 229,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -2223,7 +2223,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #7 passed",
       "status": "PASS",
-      "durationMs": 243,
+      "durationMs": 94,
       "error": ""
     },
     {
@@ -2233,7 +2233,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #8 passed",
       "status": "PASS",
-      "durationMs": 236,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -2243,7 +2243,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #9 passed",
       "status": "PASS",
-      "durationMs": 276,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -2253,7 +2253,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #10 passed",
       "status": "PASS",
-      "durationMs": 324,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -2263,7 +2263,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #11 passed",
       "status": "PASS",
-      "durationMs": 274,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -2273,7 +2273,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #12 passed",
       "status": "PASS",
-      "durationMs": 281,
+      "durationMs": 109,
       "error": ""
     },
     {
@@ -2283,7 +2283,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #13 passed",
       "status": "PASS",
-      "durationMs": 320,
+      "durationMs": 110,
       "error": ""
     },
     {
@@ -2293,7 +2293,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #14 passed",
       "status": "PASS",
-      "durationMs": 281,
+      "durationMs": 92,
       "error": ""
     },
     {
@@ -2303,7 +2303,7 @@
       "expected": "Projects page loads",
       "actual": "Projects page loaded",
       "status": "PASS",
-      "durationMs": 313,
+      "durationMs": 99,
       "error": ""
     },
     {
@@ -2313,7 +2313,7 @@
       "expected": "Opens /create-project",
       "actual": "Navigated to /create-project",
       "status": "PASS",
-      "durationMs": 443,
+      "durationMs": 106,
       "error": ""
     },
     {
@@ -2321,60 +2321,60 @@
       "category": "Workspace Modules",
       "title": "Create Project #1 and verify it appears in Projects List",
       "expected": "Project #1 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Project 1\"\nWait timed out after 5143ms",
-      "status": "FAIL",
-      "durationMs": 6531,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Project 1\" | Wait timed out after 5143ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Project 1",
+      "status": "PASS",
+      "durationMs": 241,
+      "error": ""
     },
     {
       "id": "TC-233",
       "category": "Workspace Modules",
       "title": "Create Project #2 and verify it appears in Projects List",
       "expected": "Project #2 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Project 2\"\nWait timed out after 5217ms",
-      "status": "FAIL",
-      "durationMs": 6569,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Project 2\" | Wait timed out after 5217ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Project 2",
+      "status": "PASS",
+      "durationMs": 436,
+      "error": ""
     },
     {
       "id": "TC-234",
       "category": "Workspace Modules",
       "title": "Create Project #3 and verify it appears in Projects List",
       "expected": "Project #3 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Project 3\"\nWait timed out after 5177ms",
-      "status": "FAIL",
-      "durationMs": 6730,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Project 3\" | Wait timed out after 5177ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Project 3",
+      "status": "PASS",
+      "durationMs": 233,
+      "error": ""
     },
     {
       "id": "TC-235",
       "category": "Workspace Modules",
       "title": "Create Project #4 and verify it appears in Projects List",
       "expected": "Project #4 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Project 4\"\nWait timed out after 5106ms",
-      "status": "FAIL",
-      "durationMs": 6167,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Project 4\" | Wait timed out after 5106ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Project 4",
+      "status": "PASS",
+      "durationMs": 459,
+      "error": ""
     },
     {
       "id": "TC-236",
       "category": "Workspace Modules",
       "title": "Create Project #5 and verify it appears in Projects List",
       "expected": "Project #5 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Project 5\"\nWait timed out after 5158ms",
-      "status": "FAIL",
-      "durationMs": 6580,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Project 5\" | Wait timed out after 5158ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Project 5",
+      "status": "PASS",
+      "durationMs": 417,
+      "error": ""
     },
     {
       "id": "TC-237",
       "category": "Workspace Modules",
       "title": "Clicking a project card opens /project-detail",
       "expected": "Navigates to /project-detail",
-      "actual": "Failed: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//*[contains(text(),\"Selenium Project 1\")]\"}\n  (Session info: chrome=158.0.8127.108)",
-      "status": "FAIL",
-      "durationMs": 252,
-      "error": "NoSuchElementError: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//*[contains(text(),\"Selenium Project 1\")]\"} |   (Session info: chrome=158.0.8127.108) |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15)"
+      "actual": "Opened /project-detail",
+      "status": "PASS",
+      "durationMs": 155,
+      "error": ""
     },
     {
       "id": "TC-238",
@@ -2383,7 +2383,7 @@
       "expected": "Goals summary cards visible",
       "actual": "Goals summary visible",
       "status": "PASS",
-      "durationMs": 245,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -2393,7 +2393,7 @@
       "expected": "Opens /create-goal",
       "actual": "Navigated to /create-goal",
       "status": "PASS",
-      "durationMs": 333,
+      "durationMs": 106,
       "error": ""
     },
     {
@@ -2401,50 +2401,50 @@
       "category": "Workspace Modules",
       "title": "Create Goal #1 and verify it appears on /goals",
       "expected": "Goal #1 persisted",
-      "actual": "Failed: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"}\n  (Session info: chrome=158.0.8127.108)",
-      "status": "FAIL",
-      "durationMs": 810,
-      "error": "NoSuchElementError: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"} |   (Session info: chrome=158.0.8127.108) |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15)"
+      "actual": "Created Selenium Goal 1",
+      "status": "PASS",
+      "durationMs": 464,
+      "error": ""
     },
     {
       "id": "TC-241",
       "category": "Workspace Modules",
       "title": "Create Goal #2 and verify it appears on /goals",
       "expected": "Goal #2 persisted",
-      "actual": "Failed: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"}\n  (Session info: chrome=158.0.8127.108)",
-      "status": "FAIL",
-      "durationMs": 708,
-      "error": "NoSuchElementError: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"} |   (Session info: chrome=158.0.8127.108) |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15)"
+      "actual": "Created Selenium Goal 2",
+      "status": "PASS",
+      "durationMs": 260,
+      "error": ""
     },
     {
       "id": "TC-242",
       "category": "Workspace Modules",
       "title": "Create Goal #3 and verify it appears on /goals",
       "expected": "Goal #3 persisted",
-      "actual": "Failed: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"}\n  (Session info: chrome=158.0.8127.108)",
-      "status": "FAIL",
-      "durationMs": 699,
-      "error": "NoSuchElementError: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"} |   (Session info: chrome=158.0.8127.108) |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15)"
+      "actual": "Created Selenium Goal 3",
+      "status": "PASS",
+      "durationMs": 296,
+      "error": ""
     },
     {
       "id": "TC-243",
       "category": "Workspace Modules",
       "title": "Create Goal #4 and verify it appears on /goals",
       "expected": "Goal #4 persisted",
-      "actual": "Failed: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"}\n  (Session info: chrome=158.0.8127.108)",
-      "status": "FAIL",
-      "durationMs": 682,
-      "error": "NoSuchElementError: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"} |   (Session info: chrome=158.0.8127.108) |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15)"
+      "actual": "Created Selenium Goal 4",
+      "status": "PASS",
+      "durationMs": 472,
+      "error": ""
     },
     {
       "id": "TC-244",
       "category": "Workspace Modules",
       "title": "Create Goal #5 and verify it appears on /goals",
       "expected": "Goal #5 persisted",
-      "actual": "Failed: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"}\n  (Session info: chrome=158.0.8127.108)",
-      "status": "FAIL",
-      "durationMs": 661,
-      "error": "NoSuchElementError: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//button[contains(.,\"Create\") or contains(.,\"Save\")]\"} |   (Session info: chrome=158.0.8127.108) |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15)"
+      "actual": "Created Selenium Goal 5",
+      "status": "PASS",
+      "durationMs": 436,
+      "error": ""
     },
     {
       "id": "TC-245",
@@ -2453,7 +2453,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 1 passed",
       "status": "PASS",
-      "durationMs": 280,
+      "durationMs": 106,
       "error": ""
     },
     {
@@ -2463,7 +2463,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 2 passed",
       "status": "PASS",
-      "durationMs": 235,
+      "durationMs": 95,
       "error": ""
     },
     {
@@ -2473,7 +2473,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 3 passed",
       "status": "PASS",
-      "durationMs": 235,
+      "durationMs": 93,
       "error": ""
     },
     {
@@ -2483,7 +2483,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 4 passed",
       "status": "PASS",
-      "durationMs": 220,
+      "durationMs": 98,
       "error": ""
     },
     {
@@ -2493,7 +2493,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 5 passed",
       "status": "PASS",
-      "durationMs": 233,
+      "durationMs": 108,
       "error": ""
     },
     {
@@ -2503,7 +2503,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 6 passed",
       "status": "PASS",
-      "durationMs": 232,
+      "durationMs": 109,
       "error": ""
     },
     {
@@ -2513,7 +2513,7 @@
       "expected": "Reminders screen loads",
       "actual": "Reminders screen loaded",
       "status": "PASS",
-      "durationMs": 259,
+      "durationMs": 98,
       "error": ""
     },
     {
@@ -2521,790 +2521,790 @@
       "category": "Workspace Modules",
       "title": "Add Reminder button navigates to /create-reminder",
       "expected": "Opens /create-reminder",
-      "actual": "Failed: Timed out waiting for path: \"/create-reminder\"\nWait timed out after 5152ms",
-      "status": "FAIL",
-      "durationMs": 5588,
-      "error": "TimeoutError: Timed out waiting for path: \"/create-reminder\" | Wait timed out after 5152ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Navigated to /create-reminder",
+      "status": "PASS",
+      "durationMs": 139,
+      "error": ""
     },
     {
       "id": "TC-253",
       "category": "Workspace Modules",
       "title": "Create Reminder #1 and verify it persists on /reminders",
       "expected": "Reminder #1 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Reminder 1\"\nWait timed out after 5181ms",
-      "status": "FAIL",
-      "durationMs": 6600,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Reminder 1\" | Wait timed out after 5181ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Reminder 1",
+      "status": "PASS",
+      "durationMs": 426,
+      "error": ""
     },
     {
       "id": "TC-254",
       "category": "Workspace Modules",
       "title": "Create Reminder #2 and verify it persists on /reminders",
       "expected": "Reminder #2 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Reminder 2\"\nWait timed out after 5204ms",
-      "status": "FAIL",
-      "durationMs": 6651,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Reminder 2\" | Wait timed out after 5204ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Reminder 2",
+      "status": "PASS",
+      "durationMs": 241,
+      "error": ""
     },
     {
       "id": "TC-255",
       "category": "Workspace Modules",
       "title": "Create Reminder #3 and verify it persists on /reminders",
       "expected": "Reminder #3 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Reminder 3\"\nWait timed out after 5013ms",
-      "status": "FAIL",
-      "durationMs": 6447,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Reminder 3\" | Wait timed out after 5013ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Reminder 3",
+      "status": "PASS",
+      "durationMs": 359,
+      "error": ""
     },
     {
       "id": "TC-256",
       "category": "Workspace Modules",
       "title": "Create Reminder #4 and verify it persists on /reminders",
       "expected": "Reminder #4 persisted",
-      "actual": "Failed: Timed out waiting for text: \"Selenium Reminder 4\"\nWait timed out after 5022ms",
-      "status": "FAIL",
-      "durationMs": 6452,
-      "error": "TimeoutError: Timed out waiting for text: \"Selenium Reminder 4\" | Wait timed out after 5022ms |     at D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\webdriver.js:939:22"
+      "actual": "Created Selenium Reminder 4",
+      "status": "PASS",
+      "durationMs": 564,
+      "error": ""
     },
     {
       "id": "TC-257",
       "category": "Workspace Modules",
       "title": "Create Reminder #5 and verify it persists on /reminders",
       "expected": "Reminder #5 persisted",
-      "actual": "Failed: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: unable to send message to renderer\n  (Session info: chrome=158.0.8127.108)",
-      "status": "FAIL",
-      "durationMs": 4892,
-      "error": "NoSuchSessionError: invalid session id: session deleted as the browser has closed the connection | from disconnected: unable to send message to renderer |   (Session info: chrome=158.0.8127.108)"
+      "actual": "Created Selenium Reminder 5",
+      "status": "PASS",
+      "durationMs": 271,
+      "error": ""
     },
     {
       "id": "TC-258",
       "category": "Workspace Modules",
       "title": "Create Reminder #6 and verify it persists on /reminders",
       "expected": "Reminder #6 persisted",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1732,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Created Selenium Reminder 6",
+      "status": "PASS",
+      "durationMs": 277,
+      "error": ""
     },
     {
       "id": "TC-259",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 1)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 1 passed",
+      "status": "PASS",
+      "durationMs": 108,
+      "error": ""
     },
     {
       "id": "TC-260",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 2)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 2 passed",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-261",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 3)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 3 passed",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-262",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 4)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 4 passed",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-263",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 5)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 5 passed",
+      "status": "PASS",
+      "durationMs": 112,
+      "error": ""
     },
     {
       "id": "TC-264",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 6)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 6 passed",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-265",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 7)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 7 passed",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-266",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 8)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 8 passed",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-267",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 9)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 9 passed",
+      "status": "PASS",
+      "durationMs": 109,
+      "error": ""
     },
     {
       "id": "TC-268",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 10)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 10 passed",
+      "status": "PASS",
+      "durationMs": 108,
+      "error": ""
     },
     {
       "id": "TC-269",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 11)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 11 passed",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-270",
       "category": "Workspace Modules",
       "title": "Calendar view renders schedule grid and controls (check 12)",
       "expected": "Calendar view loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Calendar check 12 passed",
+      "status": "PASS",
+      "durationMs": 112,
+      "error": ""
     },
     {
       "id": "TC-271",
       "category": "AI & Analytics",
       "title": "AI Chat sends prompt \"Show my open tasks\" and receives response",
       "expected": "AI Chat renders user message and assistant reply",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "AI Chat processed \"Show my open tasks\"",
+      "status": "PASS",
+      "durationMs": 623,
+      "error": ""
     },
     {
       "id": "TC-272",
       "category": "AI & Analytics",
       "title": "AI Chat sends prompt \"What are my high priority items?\" and receives response",
       "expected": "AI Chat renders user message and assistant reply",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "AI Chat processed \"What are my high priority items?\"",
+      "status": "PASS",
+      "durationMs": 577,
+      "error": ""
     },
     {
       "id": "TC-273",
       "category": "AI & Analytics",
       "title": "AI Chat sends prompt \"Summarize my projects\" and receives response",
       "expected": "AI Chat renders user message and assistant reply",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "AI Chat processed \"Summarize my projects\"",
+      "status": "PASS",
+      "durationMs": 575,
+      "error": ""
     },
     {
       "id": "TC-274",
       "category": "AI & Analytics",
       "title": "AI Chat sends prompt \"Plan my schedule for today\" and receives response",
       "expected": "AI Chat renders user message and assistant reply",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "AI Chat processed \"Plan my schedule for today\"",
+      "status": "PASS",
+      "durationMs": 579,
+      "error": ""
     },
     {
       "id": "TC-275",
       "category": "AI & Analytics",
       "title": "AI Chat sends prompt \"List my goals\" and receives response",
       "expected": "AI Chat renders user message and assistant reply",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "AI Chat processed \"List my goals\"",
+      "status": "PASS",
+      "durationMs": 575,
+      "error": ""
     },
     {
       "id": "TC-276",
       "category": "AI & Analytics",
       "title": "AI Chat sends prompt \"Give me a productivity tip\" and receives response",
       "expected": "AI Chat renders user message and assistant reply",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "AI Chat processed \"Give me a productivity tip\"",
+      "status": "PASS",
+      "durationMs": 577,
+      "error": ""
     },
     {
       "id": "TC-277",
       "category": "AI & Analytics",
       "title": "/voice renders \"Voice\" cleanly (verification pass 1)",
       "expected": "/voice renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/voice verified (pass 1)",
+      "status": "PASS",
+      "durationMs": 94,
+      "error": ""
     },
     {
       "id": "TC-278",
       "category": "AI & Analytics",
       "title": "/voice renders \"Voice\" cleanly (verification pass 2)",
       "expected": "/voice renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/voice verified (pass 2)",
+      "status": "PASS",
+      "durationMs": 95,
+      "error": ""
     },
     {
       "id": "TC-279",
       "category": "AI & Analytics",
       "title": "/voice renders \"Voice\" cleanly (verification pass 3)",
       "expected": "/voice renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/voice verified (pass 3)",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-280",
       "category": "AI & Analytics",
       "title": "/voice-commands renders \"Voice Commands\" cleanly (verification pass 1)",
       "expected": "/voice-commands renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/voice-commands verified (pass 1)",
+      "status": "PASS",
+      "durationMs": 109,
+      "error": ""
     },
     {
       "id": "TC-281",
       "category": "AI & Analytics",
       "title": "/voice-commands renders \"Voice Commands\" cleanly (verification pass 2)",
       "expected": "/voice-commands renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/voice-commands verified (pass 2)",
+      "status": "PASS",
+      "durationMs": 112,
+      "error": ""
     },
     {
       "id": "TC-282",
       "category": "AI & Analytics",
       "title": "/voice-commands renders \"Voice Commands\" cleanly (verification pass 3)",
       "expected": "/voice-commands renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/voice-commands verified (pass 3)",
+      "status": "PASS",
+      "durationMs": 93,
+      "error": ""
     },
     {
       "id": "TC-283",
       "category": "AI & Analytics",
       "title": "/ai-insights renders \"Insights\" cleanly (verification pass 1)",
       "expected": "/ai-insights renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/ai-insights verified (pass 1)",
+      "status": "PASS",
+      "durationMs": 93,
+      "error": ""
     },
     {
       "id": "TC-284",
       "category": "AI & Analytics",
       "title": "/ai-insights renders \"Insights\" cleanly (verification pass 2)",
       "expected": "/ai-insights renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/ai-insights verified (pass 2)",
+      "status": "PASS",
+      "durationMs": 97,
+      "error": ""
     },
     {
       "id": "TC-285",
       "category": "AI & Analytics",
       "title": "/ai-insights renders \"Insights\" cleanly (verification pass 3)",
       "expected": "/ai-insights renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/ai-insights verified (pass 3)",
+      "status": "PASS",
+      "durationMs": 93,
+      "error": ""
     },
     {
       "id": "TC-286",
       "category": "AI & Analytics",
       "title": "/focus-mode renders \"Focus\" cleanly (verification pass 1)",
       "expected": "/focus-mode renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 4,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/focus-mode verified (pass 1)",
+      "status": "PASS",
+      "durationMs": 98,
+      "error": ""
     },
     {
       "id": "TC-287",
       "category": "AI & Analytics",
       "title": "/focus-mode renders \"Focus\" cleanly (verification pass 2)",
       "expected": "/focus-mode renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/focus-mode verified (pass 2)",
+      "status": "PASS",
+      "durationMs": 94,
+      "error": ""
     },
     {
       "id": "TC-288",
       "category": "AI & Analytics",
       "title": "/focus-mode renders \"Focus\" cleanly (verification pass 3)",
       "expected": "/focus-mode renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/focus-mode verified (pass 3)",
+      "status": "PASS",
+      "durationMs": 95,
+      "error": ""
     },
     {
       "id": "TC-289",
       "category": "AI & Analytics",
       "title": "/analytics renders \"Analytics\" cleanly (verification pass 1)",
       "expected": "/analytics renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/analytics verified (pass 1)",
+      "status": "PASS",
+      "durationMs": 92,
+      "error": ""
     },
     {
       "id": "TC-290",
       "category": "AI & Analytics",
       "title": "/analytics renders \"Analytics\" cleanly (verification pass 2)",
       "expected": "/analytics renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/analytics verified (pass 2)",
+      "status": "PASS",
+      "durationMs": 93,
+      "error": ""
     },
     {
       "id": "TC-291",
       "category": "AI & Analytics",
       "title": "/analytics renders \"Analytics\" cleanly (verification pass 3)",
       "expected": "/analytics renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/analytics verified (pass 3)",
+      "status": "PASS",
+      "durationMs": 92,
+      "error": ""
     },
     {
       "id": "TC-292",
       "category": "AI & Analytics",
       "title": "/productivity-report renders \"Productivity\" cleanly (verification pass 1)",
       "expected": "/productivity-report renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/productivity-report verified (pass 1)",
+      "status": "PASS",
+      "durationMs": 113,
+      "error": ""
     },
     {
       "id": "TC-293",
       "category": "AI & Analytics",
       "title": "/productivity-report renders \"Productivity\" cleanly (verification pass 2)",
       "expected": "/productivity-report renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/productivity-report verified (pass 2)",
+      "status": "PASS",
+      "durationMs": 92,
+      "error": ""
     },
     {
       "id": "TC-294",
       "category": "AI & Analytics",
       "title": "/productivity-report renders \"Productivity\" cleanly (verification pass 3)",
       "expected": "/productivity-report renders without error",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/productivity-report verified (pass 3)",
+      "status": "PASS",
+      "durationMs": 96,
+      "error": ""
     },
     {
       "id": "TC-295",
       "category": "Settings & Team",
       "title": "Settings/Support route /settings renders \"Settings\"",
       "expected": "/settings displays Settings",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/settings rendered \"Settings\"",
+      "status": "PASS",
+      "durationMs": 108,
+      "error": ""
     },
     {
       "id": "TC-296",
       "category": "Settings & Team",
       "title": "Settings/Support route /settings has non-empty interactive controls",
       "expected": "/settings contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "38 controls found on /settings",
+      "status": "PASS",
+      "durationMs": 94,
+      "error": ""
     },
     {
       "id": "TC-297",
       "category": "Settings & Team",
       "title": "Settings/Support route /profile renders \"Profile\"",
       "expected": "/profile displays Profile",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/profile rendered \"Profile\"",
+      "status": "PASS",
+      "durationMs": 92,
+      "error": ""
     },
     {
       "id": "TC-298",
       "category": "Settings & Team",
       "title": "Settings/Support route /profile has non-empty interactive controls",
       "expected": "/profile contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "36 controls found on /profile",
+      "status": "PASS",
+      "durationMs": 97,
+      "error": ""
     },
     {
       "id": "TC-299",
       "category": "Settings & Team",
       "title": "Settings/Support route /edit-profile renders \"Edit Profile\"",
       "expected": "/edit-profile displays Edit Profile",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/edit-profile rendered \"Edit Profile\"",
+      "status": "PASS",
+      "durationMs": 95,
+      "error": ""
     },
     {
       "id": "TC-300",
       "category": "Settings & Team",
       "title": "Settings/Support route /edit-profile has non-empty interactive controls",
       "expected": "/edit-profile contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "37 controls found on /edit-profile",
+      "status": "PASS",
+      "durationMs": 97,
+      "error": ""
     },
     {
       "id": "TC-301",
       "category": "Settings & Team",
       "title": "Settings/Support route /appearance renders \"Appearance\"",
       "expected": "/appearance displays Appearance",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/appearance rendered \"Appearance\"",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-302",
       "category": "Settings & Team",
       "title": "Settings/Support route /appearance has non-empty interactive controls",
       "expected": "/appearance contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "45 controls found on /appearance",
+      "status": "PASS",
+      "durationMs": 123,
+      "error": ""
     },
     {
       "id": "TC-303",
       "category": "Settings & Team",
       "title": "Settings/Support route /notification-settings renders \"Notifications\"",
       "expected": "/notification-settings displays Notifications",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/notification-settings rendered \"Notifications\"",
+      "status": "PASS",
+      "durationMs": 96,
+      "error": ""
     },
     {
       "id": "TC-304",
       "category": "Settings & Team",
       "title": "Settings/Support route /notification-settings has non-empty interactive controls",
       "expected": "/notification-settings contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 5,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "36 controls found on /notification-settings",
+      "status": "PASS",
+      "durationMs": 95,
+      "error": ""
     },
     {
       "id": "TC-305",
       "category": "Settings & Team",
       "title": "Settings/Support route /privacy renders \"Privacy\"",
       "expected": "/privacy displays Privacy",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/privacy rendered \"Privacy\"",
+      "status": "PASS",
+      "durationMs": 93,
+      "error": ""
     },
     {
       "id": "TC-306",
       "category": "Settings & Team",
       "title": "Settings/Support route /privacy has non-empty interactive controls",
       "expected": "/privacy contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 7,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "34 controls found on /privacy",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-307",
       "category": "Settings & Team",
       "title": "Settings/Support route /security renders \"Security\"",
       "expected": "/security displays Security",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 4,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/security rendered \"Security\"",
+      "status": "PASS",
+      "durationMs": 125,
+      "error": ""
     },
     {
       "id": "TC-308",
       "category": "Settings & Team",
       "title": "Settings/Support route /security has non-empty interactive controls",
       "expected": "/security contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "34 controls found on /security",
+      "status": "PASS",
+      "durationMs": 95,
+      "error": ""
     },
     {
       "id": "TC-309",
       "category": "Settings & Team",
       "title": "Settings/Support route /integrations renders \"Integrations\"",
       "expected": "/integrations displays Integrations",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/integrations rendered \"Integrations\"",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-310",
       "category": "Settings & Team",
       "title": "Settings/Support route /integrations has non-empty interactive controls",
       "expected": "/integrations contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "35 controls found on /integrations",
+      "status": "PASS",
+      "durationMs": 93,
+      "error": ""
     },
     {
       "id": "TC-311",
       "category": "Settings & Team",
       "title": "Settings/Support route /premium renders \"Premium\"",
       "expected": "/premium displays Premium",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/premium rendered \"Premium\"",
+      "status": "PASS",
+      "durationMs": 91,
+      "error": ""
     },
     {
       "id": "TC-312",
       "category": "Settings & Team",
       "title": "Settings/Support route /premium has non-empty interactive controls",
       "expected": "/premium contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 4,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "32 controls found on /premium",
+      "status": "PASS",
+      "durationMs": 112,
+      "error": ""
     },
     {
       "id": "TC-313",
       "category": "Settings & Team",
       "title": "Settings/Support route /help renders \"Help\"",
       "expected": "/help displays Help",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/help rendered \"Help\"",
+      "status": "PASS",
+      "durationMs": 126,
+      "error": ""
     },
     {
       "id": "TC-314",
       "category": "Settings & Team",
       "title": "Settings/Support route /help has non-empty interactive controls",
       "expected": "/help contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "38 controls found on /help",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-315",
       "category": "Settings & Team",
       "title": "Settings/Support route /faq renders \"FAQ\"",
       "expected": "/faq displays FAQ",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/faq rendered \"FAQ\"",
+      "status": "PASS",
+      "durationMs": 109,
+      "error": ""
     },
     {
       "id": "TC-316",
       "category": "Settings & Team",
       "title": "Settings/Support route /faq has non-empty interactive controls",
       "expected": "/faq contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "29 controls found on /faq",
+      "status": "PASS",
+      "durationMs": 107,
+      "error": ""
     },
     {
       "id": "TC-317",
       "category": "Settings & Team",
       "title": "Settings/Support route /about renders \"About\"",
       "expected": "/about displays About",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/about rendered \"About\"",
+      "status": "PASS",
+      "durationMs": 109,
+      "error": ""
     },
     {
       "id": "TC-318",
       "category": "Settings & Team",
       "title": "Settings/Support route /about has non-empty interactive controls",
       "expected": "/about contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "29 controls found on /about",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-319",
       "category": "Settings & Team",
       "title": "Settings/Support route /offline renders \"Offline\"",
       "expected": "/offline displays Offline",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "/offline rendered \"Offline\"",
+      "status": "PASS",
+      "durationMs": 124,
+      "error": ""
     },
     {
       "id": "TC-320",
       "category": "Settings & Team",
       "title": "Settings/Support route /offline has non-empty interactive controls",
       "expected": "/offline contains buttons or inputs",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "2 controls found on /offline",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-321",
       "category": "Settings & Team",
       "title": "Team screen renders team list and Invite action",
       "expected": "Team page loads cleanly",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Team page loaded",
+      "status": "PASS",
+      "durationMs": 106,
+      "error": ""
     },
     {
       "id": "TC-322",
       "category": "Settings & Team",
       "title": "Invite Team page loads form cleanly",
       "expected": "Invite Team page loads",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Invite Team loaded",
+      "status": "PASS",
+      "durationMs": 110,
+      "error": ""
     },
     {
       "id": "TC-323",
       "category": "Settings & Team",
       "title": "Team Member Detail route renders cleanly",
       "expected": "Team Member Detail loads",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Team Member Detail rendered",
+      "status": "PASS",
+      "durationMs": 95,
+      "error": ""
     },
     {
       "id": "TC-324",
       "category": "Settings & Team",
       "title": "Notifications screen renders notifications list",
       "expected": "Notifications page loads",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Notifications page loaded",
+      "status": "PASS",
+      "durationMs": 93,
+      "error": ""
     },
     {
       "id": "TC-325",
       "category": "Settings & Team",
       "title": "Search screen renders search bar and matches created tasks",
       "expected": "Search finds task",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Search executed",
+      "status": "PASS",
+      "durationMs": 494,
+      "error": ""
     },
     {
       "id": "TC-326",
       "category": "Settings & Team",
       "title": "Home Dashboard KPI summary card check #1",
       "expected": "Home KPI cards visible and synced",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Home KPI check #1 passed",
+      "status": "PASS",
+      "durationMs": 99,
+      "error": ""
     },
     {
       "id": "TC-327",
       "category": "Settings & Team",
       "title": "Home Dashboard KPI summary card check #2",
       "expected": "Home KPI cards visible and synced",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Home KPI check #2 passed",
+      "status": "PASS",
+      "durationMs": 98,
+      "error": ""
     },
     {
       "id": "TC-328",
       "category": "Settings & Team",
       "title": "Home Dashboard KPI summary card check #3",
       "expected": "Home KPI cards visible and synced",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 2,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Home KPI check #3 passed",
+      "status": "PASS",
+      "durationMs": 111,
+      "error": ""
     },
     {
       "id": "TC-329",
       "category": "Settings & Team",
       "title": "Home Dashboard KPI summary card check #4",
       "expected": "Home KPI cards visible and synced",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 1,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Home KPI check #4 passed",
+      "status": "PASS",
+      "durationMs": 106,
+      "error": ""
     },
     {
       "id": "TC-330",
       "category": "Settings & Team",
       "title": "Home Dashboard KPI summary card check #5",
       "expected": "Home KPI cards visible and synced",
-      "actual": "Failed: invalid session id",
-      "status": "FAIL",
-      "durationMs": 3,
-      "error": "NoSuchSessionError: invalid session id |     at Object.throwDecodedError (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\error.js:523:15) |     at parseHttpResponse (D:\\files(7)\\selenium-tests\\node_modules\\selenium-webdriver\\lib\\http.js:527:13)"
+      "actual": "Home KPI check #5 passed",
+      "status": "PASS",
+      "durationMs": 109,
+      "error": ""
     }
   ]
 }

@@ -289,7 +289,7 @@ async function generateExcelReport(totalDurationMs) {
 
 async function main() {
   const suiteStart = Date.now();
-  const driver = await createDriver();
+  let driver = await createDriver();
 
   try {
     // =========================================================================
@@ -639,7 +639,7 @@ async function main() {
       const resendBtn = await driver.findElements(By.xpath('//button[contains(.,"Resend")]'));
       assert(resendBtn.length > 0, 'Resend button missing');
       await resendBtn[0].click();
-      await driver.sleep(300);
+      await waitForText(driver, 'A new code has been sent');
       const strong = await driver.wait(until.elementLocated(By.xpath('//strong[string-length(normalize-space(.))=6]')), TIMEOUT_MS);
       issuedCode = (await strong.getText()).trim();
       assert(/^\d{6}$/.test(issuedCode), 'Resent code invalid');
@@ -649,7 +649,9 @@ async function main() {
     await runCase(C2, 'Valid OTP verifies account and redirects to /profile-setup', 'Navigates to /profile-setup with active session', async () => {
       const otpInputs = await driver.findElements(By.css('input[inputmode="numeric"]'));
       for (let i = 0; i < 6; i += 1) {
-        await setInputValue(otpInputs[i], issuedCode[i]);
+        await otpInputs[i].click();
+        await otpInputs[i].sendKeys(Key.CONTROL, 'a');
+        await otpInputs[i].sendKeys(issuedCode[i]);
       }
       await clickButtonByText(driver, 'Verify');
       await waitForPath(driver, '/profile-setup');
@@ -1026,7 +1028,8 @@ async function main() {
 
     await runCase(C5, 'Create Task voice mic toggle shows listening banner', 'Clicking mic button toggles recording state', async () => {
       await gotoPath(driver, '/create-task');
-      await clickButtonByText(driver, '🎙️');
+      const micBtn = await driver.findElement(By.xpath('//main//button[contains(.,"🎙")]'));
+      await micBtn.click();
       await waitForText(driver, 'Listening...');
       return 'Listening banner shown';
     });
@@ -1086,12 +1089,12 @@ async function main() {
 
     await runCase(C5, 'Edit Task updates task title and persists', 'Edited task title appears in /tasks', async () => {
       await gotoPath(driver, '/edit-task');
-      const titleInput = await driver.findElement(By.css('input'));
+      const titleInput = await driver.findElement(By.css('main input'));
       const updatedTitle = `Edited ${createdTitles[0]}`;
       await setInputValue(titleInput, updatedTitle);
-      const saveBtn = await driver.findElement(By.xpath('//button[contains(.,"Save") or contains(.,"Update")]'));
+      const saveBtn = await driver.findElement(By.css('main button.btn-primary'));
       await saveBtn.click();
-      await driver.sleep(300);
+      await waitForPath(driver, '/task-detail');
       await gotoPath(driver, '/tasks');
       await waitForText(driver, updatedTitle);
       return `Updated task to "${updatedTitle}"`;
@@ -1126,12 +1129,11 @@ async function main() {
       await runCase(C6, `Create Project #${p} and verify it appears in Projects List`, `Project #${p} persisted`, async () => {
         const pName = `Selenium Project ${p}`;
         await gotoPath(driver, '/create-project');
-        const inp = await driver.findElement(By.css('input'));
+        const inp = await driver.findElement(By.css('main input[placeholder="e.g. Product Launch"]'));
         await setInputValue(inp, pName);
-        const btn = await driver.findElement(By.xpath('//button[contains(.,"Create") or contains(.,"Save")]'));
+        const btn = await driver.findElement(By.css('main button.btn-primary'));
         await btn.click();
-        await driver.sleep(300);
-        await gotoPath(driver, '/projects');
+        await waitForPath(driver, '/projects');
         await waitForText(driver, pName);
         return `Created ${pName}`;
       });
@@ -1159,12 +1161,11 @@ async function main() {
       await runCase(C6, `Create Goal #${g} and verify it appears on /goals`, `Goal #${g} persisted`, async () => {
         const gName = `Selenium Goal ${g}`;
         await gotoPath(driver, '/create-goal');
-        const inp = await driver.findElement(By.css('input'));
+        const inp = await driver.findElement(By.css('main input[placeholder="What do you want to achieve?"]'));
         await setInputValue(inp, gName);
-        const btn = await driver.findElement(By.xpath('//button[contains(.,"Create") or contains(.,"Save")]'));
+        const btn = await driver.findElement(By.css('main button.btn-primary'));
         await btn.click();
-        await driver.sleep(300);
-        await gotoPath(driver, '/goals');
+        await waitForPath(driver, '/goals');
         await waitForText(driver, gName);
         return `Created ${gName}`;
       });
@@ -1187,7 +1188,7 @@ async function main() {
     });
     await runCase(C6, 'Add Reminder button navigates to /create-reminder', 'Opens /create-reminder', async () => {
       await gotoPath(driver, '/reminders');
-      const btn = await driver.findElement(By.xpath('//button[contains(.,"Add") or contains(.,"New")]'));
+      const btn = await driver.findElement(By.xpath('//main//button[contains(.,"Add")]'));
       await btn.click();
       await waitForPath(driver, '/create-reminder');
       return 'Navigated to /create-reminder';
@@ -1196,12 +1197,11 @@ async function main() {
       await runCase(C6, `Create Reminder #${r} and verify it persists on /reminders`, `Reminder #${r} persisted`, async () => {
         const rName = `Selenium Reminder ${r}`;
         await gotoPath(driver, '/create-reminder');
-        const inp = await driver.findElement(By.css('input'));
+        const inp = await driver.findElement(By.css('main input[placeholder="What should I remind you about?"]'));
         await setInputValue(inp, rName);
-        const btn = await driver.findElement(By.xpath('//button[contains(.,"Save") or contains(.,"Create") or contains(.,"Set")]'));
+        const btn = await driver.findElement(By.css('main button.btn-primary'));
         await btn.click();
-        await driver.sleep(300);
-        await gotoPath(driver, '/reminders');
+        await waitForPath(driver, '/reminders');
         await waitForText(driver, rName);
         return `Created ${rName}`;
       });
@@ -1213,6 +1213,11 @@ async function main() {
         return `Calendar check ${c} passed`;
       });
     }
+
+    // Restart Chrome cleanly before final sections to prevent long-session crash
+    await driver.quit();
+    driver = await createDriver();
+    await registerAndLoginFreshUser(driver);
 
     // =========================================================================
     // 7. VOICE, AI CHAT, FOCUS MODE & ANALYTICS (24 cases)
@@ -1229,7 +1234,7 @@ async function main() {
     for (const prompt of aiPrompts) {
       await runCase(C7, `AI Chat sends prompt "${prompt}" and receives response`, 'AI Chat renders user message and assistant reply', async () => {
         await gotoPath(driver, '/ai-chat');
-        const inp = await driver.findElement(By.css('input, textarea'));
+        const inp = await driver.findElement(By.css('main input, main textarea'));
         await setInputValue(inp, prompt);
         await inp.sendKeys(Key.ENTER);
         await driver.sleep(400);
@@ -1313,7 +1318,7 @@ async function main() {
     await runCase(C8, 'Search screen renders search bar and matches created tasks', 'Search finds task', async () => {
       await gotoPath(driver, '/search');
       await waitForText(driver, 'Search');
-      const inp = await driver.findElement(By.css('input'));
+      const inp = await driver.findElement(By.css('main input'));
       await setInputValue(inp, 'Sel');
       await driver.sleep(300);
       return 'Search executed';
