@@ -1,0 +1,3059 @@
+{
+  "total": 305,
+  "passed": 305,
+  "failed": 0,
+  "skipped": 0,
+  "durationMs": 4745,
+  "results": [
+    {
+      "id": "API-001",
+      "category": "API - Health & Auth",
+      "title": "GET /api/health returns 200 and { ok: true }",
+      "expected": "200 OK with ok:true",
+      "actual": "200 { ok: true }",
+      "status": "PASS",
+      "durationMs": 91,
+      "error": ""
+    },
+    {
+      "id": "API-002",
+      "category": "API - Health & Auth",
+      "title": "GET /api/health returns application/json content-type",
+      "expected": "JSON content-type",
+      "actual": "Content-Type application/json",
+      "status": "PASS",
+      "durationMs": 4,
+      "error": ""
+    },
+    {
+      "id": "API-003",
+      "category": "API - Health & Auth",
+      "title": "POST /api/health without auth is rejected (401/404)",
+      "expected": "401 or 404 for unsupported method on /health",
+      "actual": "401 returned",
+      "status": "PASS",
+      "durationMs": 9,
+      "error": ""
+    },
+    {
+      "id": "API-004",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects missing all fields",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter your first and last name.",
+      "status": "PASS",
+      "durationMs": 7,
+      "error": ""
+    },
+    {
+      "id": "API-005",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects missing firstName",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter your first and last name.",
+      "status": "PASS",
+      "durationMs": 9,
+      "error": ""
+    },
+    {
+      "id": "API-006",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects missing lastName",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter your first and last name.",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-007",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects missing email",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid email address.",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-008",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects missing password",
+      "expected": "400 Bad Request",
+      "actual": "400 Password must be 8 to 128 characters.",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-009",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects blank firstName",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter your first and last name.",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-010",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects blank lastName",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter your first and last name.",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-011",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects invalid email no-@",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid email address.",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-012",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects invalid email no-tld",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid email address.",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-013",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects invalid email spaces",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid email address.",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-014",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects short password 1 char",
+      "expected": "400 Bad Request",
+      "actual": "400 Password must be 8 to 128 characters.",
+      "status": "PASS",
+      "durationMs": 12,
+      "error": ""
+    },
+    {
+      "id": "API-015",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects short password 7 chars",
+      "expected": "400 Bad Request",
+      "actual": "400 Password must be 8 to 128 characters.",
+      "status": "PASS",
+      "durationMs": 5,
+      "error": ""
+    },
+    {
+      "id": "API-016",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects empty password",
+      "expected": "400 Bad Request",
+      "actual": "400 Password must be 8 to 128 characters.",
+      "status": "PASS",
+      "durationMs": 10,
+      "error": ""
+    },
+    {
+      "id": "API-017",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects non-string email number",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid email address.",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-018",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects non-string password array",
+      "expected": "400 Bad Request",
+      "actual": "400 Password must be 8 to 128 characters.",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-019",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register creates unverified user and returns demoCode",
+      "expected": "201 with 6-digit demoCode",
+      "actual": "Created user, demoCode=891813",
+      "status": "PASS",
+      "durationMs": 82,
+      "error": ""
+    },
+    {
+      "id": "API-020",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login before verification returns 403 UNVERIFIED",
+      "expected": "403 with UNVERIFIED code",
+      "actual": "403 UNVERIFIED returned",
+      "status": "PASS",
+      "durationMs": 70,
+      "error": ""
+    },
+    {
+      "id": "API-021",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend issues a fresh 6-digit code",
+      "expected": "200 with new demoCode",
+      "actual": "Resent code=519721",
+      "status": "PASS",
+      "durationMs": 5,
+      "error": ""
+    },
+    {
+      "id": "API-022",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/verify rejects missing email",
+      "expected": "400/401/404 rejection",
+      "actual": "404 rejected",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-023",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/verify rejects missing code",
+      "expected": "400/401/404 rejection",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-024",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/verify rejects short 3-digit code",
+      "expected": "400/401/404 rejection",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-025",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/verify rejects alpha code",
+      "expected": "400/401/404 rejection",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 10,
+      "error": ""
+    },
+    {
+      "id": "API-026",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/verify rejects wrong 6-digit code",
+      "expected": "400/401/404 rejection",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-027",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/verify rejects unknown email",
+      "expected": "400/401/404 rejection",
+      "actual": "404 rejected",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-028",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/verify activates account and returns bearer token",
+      "expected": "200 with token and user",
+      "actual": "Verified and issued token",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-029",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/register rejects duplicate verified email",
+      "expected": "409 Conflict",
+      "actual": "409 duplicate rejected",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-030",
+      "category": "API - Health & Auth",
+      "title": "GET /api/auth/me returns current authenticated user",
+      "expected": "200 with user profile",
+      "actual": "Returned user api.reg.1797270925824@example.com",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-031",
+      "category": "API - Health & Auth",
+      "title": "GET /api/auth/me rejects no Authorization header",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-032",
+      "category": "API - Health & Auth",
+      "title": "GET /api/auth/me rejects empty Bearer token",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-033",
+      "category": "API - Health & Auth",
+      "title": "GET /api/auth/me rejects malformed token",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-034",
+      "category": "API - Health & Auth",
+      "title": "GET /api/auth/me rejects random hex token",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-035",
+      "category": "API - Health & Auth",
+      "title": "GET /api/auth/me rejects SQL injection token",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-036",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login rejects missing body",
+      "expected": "400 or 401",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-037",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login rejects missing password",
+      "expected": "400 or 401",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 89,
+      "error": ""
+    },
+    {
+      "id": "API-038",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login rejects missing email",
+      "expected": "400 or 401",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-039",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login rejects wrong password",
+      "expected": "400 or 401",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 80,
+      "error": ""
+    },
+    {
+      "id": "API-040",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login rejects unknown email",
+      "expected": "400 or 401",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-041",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login rejects case wrong password",
+      "expected": "400 or 401",
+      "actual": "401 rejected",
+      "status": "PASS",
+      "durationMs": 78,
+      "error": ""
+    },
+    {
+      "id": "API-042",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/login succeeds with uppercase email and valid password",
+      "expected": "200 with token",
+      "actual": "200 Login succeeded",
+      "status": "PASS",
+      "durationMs": 70,
+      "error": ""
+    },
+    {
+      "id": "API-043",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/logout invalidates active session token",
+      "expected": "200 logout and subsequent /me returns 401",
+      "actual": "Token invalidated after logout",
+      "status": "PASS",
+      "durationMs": 7,
+      "error": ""
+    },
+    {
+      "id": "API-044",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #1",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #1 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-045",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #2",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #2 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-046",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #3",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #3 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-047",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #4",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #4 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-048",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #5",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #5 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-049",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #6",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #6 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-050",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #7",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #7 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-051",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #8",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #8 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-052",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #9",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #9 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-053",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #10",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #10 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-054",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #11",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #11 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-055",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #12",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #12 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-056",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #13",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #13 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-057",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #14",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #14 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-058",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #15",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #15 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-059",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #16",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #16 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-060",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #17",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #17 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-061",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #18",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #18 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 11,
+      "error": ""
+    },
+    {
+      "id": "API-062",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #19",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #19 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-063",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #20",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #20 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-064",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #21",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #21 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 4,
+      "error": ""
+    },
+    {
+      "id": "API-065",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #22",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #22 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-066",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #23",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #23 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-067",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #24",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #24 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-068",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #25",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #25 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-069",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #26",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #26 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-070",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #27",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #27 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-071",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #28",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #28 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-072",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #29",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #29 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-073",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #30",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #30 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-074",
+      "category": "API - Health & Auth",
+      "title": "POST /api/auth/resend rejects unknown email probe #31",
+      "expected": "400/404 or safe response without leaking user existence",
+      "actual": "Probe #31 handled safely (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-075",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks returns 200 and tasks array for UserA",
+      "expected": "200 with tasks array",
+      "actual": "Returned 6 tasks",
+      "status": "PASS",
+      "durationMs": 18,
+      "error": ""
+    },
+    {
+      "id": "API-076",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Work, priority=high",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=99",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-077",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Work, priority=med",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=100",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-078",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Work, priority=low",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=101",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-079",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Personal, priority=high",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=102",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-080",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Personal, priority=med",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=103",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-081",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Personal, priority=low",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=104",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-082",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Meeting, priority=high",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=105",
+      "status": "PASS",
+      "durationMs": 9,
+      "error": ""
+    },
+    {
+      "id": "API-083",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Meeting, priority=med",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=106",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-084",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Meeting, priority=low",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=107",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-085",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Health, priority=high",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=108",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-086",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Health, priority=med",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=109",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-087",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Health, priority=low",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=110",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-088",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Learning, priority=high",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=111",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-089",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Learning, priority=med",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=112",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-090",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks creates task with category=Learning, priority=low",
+      "expected": "201 with persisted task object",
+      "actual": "Created task id=113",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-091",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects empty body",
+      "expected": "400 Bad Request",
+      "actual": "400 Task title is required.",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-092",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects blank title",
+      "expected": "400 Bad Request",
+      "actual": "400 Task title is required.",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-093",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects invalid dueAt string",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid due date and time (ISO-8601 timestamp).",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-094",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects invalid dueDate format",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid due date (YYYY-MM-DD).",
+      "status": "PASS",
+      "durationMs": 6,
+      "error": ""
+    },
+    {
+      "id": "API-095",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects dueTime without dueDate",
+      "expected": "400 Bad Request",
+      "actual": "400 Please select a due date along with the time.",
+      "status": "PASS",
+      "durationMs": 10,
+      "error": ""
+    },
+    {
+      "id": "API-096",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects dueDate Feb 30 invalid calendar day",
+      "expected": "400 Bad Request",
+      "actual": "400 Please enter a valid calendar date.",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-097",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects dueTime 25:00 out of range",
+      "expected": "400 Bad Request",
+      "actual": "400 Time must be between 00:00 and 23:59.",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-098",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects dueTime 12:99 invalid minute",
+      "expected": "400 Bad Request",
+      "actual": "400 Time must be between 00:00 and 23:59.",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-099",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects null title",
+      "expected": "400 Bad Request",
+      "actual": "400 Task title is required.",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-100",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/tasks rejects empty string title",
+      "expected": "400 Bad Request",
+      "actual": "400 Task title is required.",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-101",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/99 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 99",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-102",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/100 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 100",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-103",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/101 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 101",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-104",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/102 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 102",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-105",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/103 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 103",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-106",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/104 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 104",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-107",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/105 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 105",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-108",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/106 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 106",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-109",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/107 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 107",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-110",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/108 retrieves created task by ID",
+      "expected": "200 with matching task",
+      "actual": "Fetched task 108",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-111",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/99 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-112",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/99 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-113",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/100 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
+      "status": "PASS",
+      "durationMs": 12,
+      "error": ""
+    },
+    {
+      "id": "API-114",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/100 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-115",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/101 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-116",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/101 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-117",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/102 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-118",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/102 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-119",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/103 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-120",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/103 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-121",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/99 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 99 marked done",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-122",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/99 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 99 updated",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-123",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/100 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 100 marked done",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-124",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/100 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 100 updated",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-125",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/101 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 101 marked done",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-126",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/101 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 101 updated",
+      "status": "PASS",
+      "durationMs": 12,
+      "error": ""
+    },
+    {
+      "id": "API-127",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/102 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 102 marked done",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-128",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/102 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 102 updated",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-129",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/103 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 103 marked done",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-130",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/103 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 103 updated",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-131",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/99 deletes UserA task",
+      "expected": "200 deleted",
+      "actual": "Deleted task 99",
+      "status": "PASS",
+      "durationMs": 5,
+      "error": ""
+    },
+    {
+      "id": "API-132",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/99 after delete returns 404",
+      "expected": "404 Not Found",
+      "actual": "404 after delete",
+      "status": "PASS",
+      "durationMs": 11,
+      "error": ""
+    },
+    {
+      "id": "API-133",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/100 deletes UserA task",
+      "expected": "200 deleted",
+      "actual": "Deleted task 100",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-134",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/100 after delete returns 404",
+      "expected": "404 Not Found",
+      "actual": "404 after delete",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-135",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/101 deletes UserA task",
+      "expected": "200 deleted",
+      "actual": "Deleted task 101",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-136",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/101 after delete returns 404",
+      "expected": "404 Not Found",
+      "actual": "404 after delete",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-137",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/102 deletes UserA task",
+      "expected": "200 deleted",
+      "actual": "Deleted task 102",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-138",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/102 after delete returns 404",
+      "expected": "404 Not Found",
+      "actual": "404 after delete",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-139",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/103 deletes UserA task",
+      "expected": "200 deleted",
+      "actual": "Deleted task 103",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-140",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/tasks/103 after delete returns 404",
+      "expected": "404 Not Found",
+      "actual": "404 after delete",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-141",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/projects returns projects array",
+      "expected": "200 with projects",
+      "actual": "Returned 4 projects",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-142",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/projects rejects missing name",
+      "expected": "400 Bad Request",
+      "actual": "400 rejected empty project",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-143",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/projects creates project #1",
+      "expected": "201 with project",
+      "actual": "Created project 49",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-144",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/projects/:id retrieves project #1",
+      "expected": "200 matching project",
+      "actual": "Fetched project 49",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-145",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/projects/:id updates project #1 name",
+      "expected": "200 updated project",
+      "actual": "Updated project 49",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-146",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/projects creates project #2",
+      "expected": "201 with project",
+      "actual": "Created project 50",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-147",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/projects/:id retrieves project #2",
+      "expected": "200 matching project",
+      "actual": "Fetched project 50",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-148",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/projects/:id updates project #2 name",
+      "expected": "200 updated project",
+      "actual": "Updated project 50",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-149",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/projects creates project #3",
+      "expected": "201 with project",
+      "actual": "Created project 51",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-150",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/projects/:id retrieves project #3",
+      "expected": "200 matching project",
+      "actual": "Fetched project 51",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-151",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/projects/:id updates project #3 name",
+      "expected": "200 updated project",
+      "actual": "Updated project 51",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-152",
+      "category": "API - Tasks & Projects",
+      "title": "POST /api/projects creates project #4",
+      "expected": "201 with project",
+      "actual": "Created project 52",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-153",
+      "category": "API - Tasks & Projects",
+      "title": "GET /api/projects/:id retrieves project #4",
+      "expected": "200 matching project",
+      "actual": "Fetched project 52",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-154",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/projects/:id updates project #4 name",
+      "expected": "200 updated project",
+      "actual": "Updated project 52",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-155",
+      "category": "API - Goals Habits Reminders",
+      "title": "GET /api/profile returns user profile object",
+      "expected": "200 with profile",
+      "actual": "Profile loaded for usera.1797270926512.16060@example.com",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-156",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/profile updates jobTitle and company",
+      "expected": "200 with updated fields",
+      "actual": "Profile updated",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-157",
+      "category": "API - Goals Habits Reminders",
+      "title": "GET /api/preferences returns user preferences",
+      "expected": "200 with preferences",
+      "actual": "Preferences loaded",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-158",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/preferences updates preferences and returns 200",
+      "expected": "200 with updated preferences object",
+      "actual": "Preferences updated",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-159",
+      "category": "API - Goals Habits Reminders",
+      "title": "GET /api/goals returns goals array",
+      "expected": "200 with goals",
+      "actual": "Returned 4 goals",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-160",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/goals rejects missing title",
+      "expected": "400 Bad Request",
+      "actual": "400 rejected empty goal",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-161",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/goals creates goal #1",
+      "expected": "201 created",
+      "actual": "Created goal 49",
+      "status": "PASS",
+      "durationMs": 24,
+      "error": ""
+    },
+    {
+      "id": "API-162",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id updates progress for goal #1",
+      "expected": "200 updated",
+      "actual": "Updated goal 49",
+      "status": "PASS",
+      "durationMs": 8,
+      "error": ""
+    },
+    {
+      "id": "API-163",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/goals/:id removes goal #1",
+      "expected": "200 deleted",
+      "actual": "Deleted goal 49",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-164",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id denies UserB updating deleted/other goal #1",
+      "expected": "404 Not Found",
+      "actual": "404 blocked",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-165",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/goals creates goal #2",
+      "expected": "201 created",
+      "actual": "Created goal 50",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-166",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id updates progress for goal #2",
+      "expected": "200 updated",
+      "actual": "Updated goal 50",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-167",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/goals/:id removes goal #2",
+      "expected": "200 deleted",
+      "actual": "Deleted goal 50",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-168",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id denies UserB updating deleted/other goal #2",
+      "expected": "404 Not Found",
+      "actual": "404 blocked",
+      "status": "PASS",
+      "durationMs": 4,
+      "error": ""
+    },
+    {
+      "id": "API-169",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/goals creates goal #3",
+      "expected": "201 created",
+      "actual": "Created goal 51",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-170",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id updates progress for goal #3",
+      "expected": "200 updated",
+      "actual": "Updated goal 51",
+      "status": "PASS",
+      "durationMs": 6,
+      "error": ""
+    },
+    {
+      "id": "API-171",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/goals/:id removes goal #3",
+      "expected": "200 deleted",
+      "actual": "Deleted goal 51",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-172",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id denies UserB updating deleted/other goal #3",
+      "expected": "404 Not Found",
+      "actual": "404 blocked",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-173",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/goals creates goal #4",
+      "expected": "201 created",
+      "actual": "Created goal 52",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-174",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id updates progress for goal #4",
+      "expected": "200 updated",
+      "actual": "Updated goal 52",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-175",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/goals/:id removes goal #4",
+      "expected": "200 deleted",
+      "actual": "Deleted goal 52",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-176",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/goals/:id denies UserB updating deleted/other goal #4",
+      "expected": "404 Not Found",
+      "actual": "404 blocked",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-177",
+      "category": "API - Goals Habits Reminders",
+      "title": "GET /api/habits returns habits array",
+      "expected": "200 with habits",
+      "actual": "Returned 4 habits",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-178",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/habits rejects missing title",
+      "expected": "400 Bad Request",
+      "actual": "400 rejected empty habit",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-179",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/habits creates habit #1",
+      "expected": "201 created",
+      "actual": "Created habit 49",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-180",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/habits/:id updates streak for habit #1",
+      "expected": "200 updated",
+      "actual": "Updated habit 49",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-181",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id deletes habit #1",
+      "expected": "200 deleted",
+      "actual": "Deleted habit 49",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-182",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id second call returns 404 for habit #1",
+      "expected": "404 Not Found",
+      "actual": "404 Not Found",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-183",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/habits creates habit #2",
+      "expected": "201 created",
+      "actual": "Created habit 50",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-184",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/habits/:id updates streak for habit #2",
+      "expected": "200 updated",
+      "actual": "Updated habit 50",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-185",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id deletes habit #2",
+      "expected": "200 deleted",
+      "actual": "Deleted habit 50",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-186",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id second call returns 404 for habit #2",
+      "expected": "404 Not Found",
+      "actual": "404 Not Found",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-187",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/habits creates habit #3",
+      "expected": "201 created",
+      "actual": "Created habit 51",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-188",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/habits/:id updates streak for habit #3",
+      "expected": "200 updated",
+      "actual": "Updated habit 51",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-189",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id deletes habit #3",
+      "expected": "200 deleted",
+      "actual": "Deleted habit 51",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-190",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id second call returns 404 for habit #3",
+      "expected": "404 Not Found",
+      "actual": "404 Not Found",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-191",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/habits creates habit #4",
+      "expected": "201 created",
+      "actual": "Created habit 52",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-192",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/habits/:id updates streak for habit #4",
+      "expected": "200 updated",
+      "actual": "Updated habit 52",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-193",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id deletes habit #4",
+      "expected": "200 deleted",
+      "actual": "Deleted habit 52",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-194",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/habits/:id second call returns 404 for habit #4",
+      "expected": "404 Not Found",
+      "actual": "404 Not Found",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-195",
+      "category": "API - Goals Habits Reminders",
+      "title": "GET /api/reminders returns reminders array",
+      "expected": "200 with reminders",
+      "actual": "Returned 5 reminders",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-196",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/reminders rejects missing title",
+      "expected": "400 Bad Request",
+      "actual": "400 rejected empty reminder",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-197",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/reminders creates reminder #1",
+      "expected": "201 created",
+      "actual": "Created reminder 59",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-198",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #1 off",
+      "expected": "200 with on=false",
+      "actual": "Toggled reminder 59 off",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-199",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #1 back on",
+      "expected": "200 with on=true",
+      "actual": "Toggled reminder 59 on",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-200",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/reminders/:id deletes reminder #1",
+      "expected": "200 deleted",
+      "actual": "Deleted reminder 59",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-201",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/reminders creates reminder #2",
+      "expected": "201 created",
+      "actual": "Created reminder 60",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-202",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #2 off",
+      "expected": "200 with on=false",
+      "actual": "Toggled reminder 60 off",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-203",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #2 back on",
+      "expected": "200 with on=true",
+      "actual": "Toggled reminder 60 on",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-204",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/reminders/:id deletes reminder #2",
+      "expected": "200 deleted",
+      "actual": "Deleted reminder 60",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-205",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/reminders creates reminder #3",
+      "expected": "201 created",
+      "actual": "Created reminder 61",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-206",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #3 off",
+      "expected": "200 with on=false",
+      "actual": "Toggled reminder 61 off",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-207",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #3 back on",
+      "expected": "200 with on=true",
+      "actual": "Toggled reminder 61 on",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-208",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/reminders/:id deletes reminder #3",
+      "expected": "200 deleted",
+      "actual": "Deleted reminder 61",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-209",
+      "category": "API - Goals Habits Reminders",
+      "title": "POST /api/reminders creates reminder #4",
+      "expected": "201 created",
+      "actual": "Created reminder 62",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-210",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #4 off",
+      "expected": "200 with on=false",
+      "actual": "Toggled reminder 62 off",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-211",
+      "category": "API - Goals Habits Reminders",
+      "title": "PUT /api/reminders/:id toggles reminder #4 back on",
+      "expected": "200 with on=true",
+      "actual": "Toggled reminder 62 on",
+      "status": "PASS",
+      "durationMs": 19,
+      "error": ""
+    },
+    {
+      "id": "API-212",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/reminders/:id deletes reminder #4",
+      "expected": "200 deleted",
+      "actual": "Deleted reminder 62",
+      "status": "PASS",
+      "durationMs": 12,
+      "error": ""
+    },
+    {
+      "id": "API-213",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/reminders/999999 returns 404",
+      "expected": "404 Not Found",
+      "actual": "404 Not Found",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-214",
+      "category": "API - Goals Habits Reminders",
+      "title": "DELETE /api/projects/:id deletes first test project",
+      "expected": "200 deleted",
+      "actual": "Deleted project 49",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-215",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/team returns members and invites",
+      "expected": "200 with members & invites",
+      "actual": "Team data returned",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-216",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/team/invite rejects missing email",
+      "expected": "400 Bad Request",
+      "actual": "400 rejected empty invite",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-217",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/team/invite invites teammate #1",
+      "expected": "201/200 invite created",
+      "actual": "Invited teammate1",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-218",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/team/invite invites teammate #2",
+      "expected": "201/200 invite created",
+      "actual": "Invited teammate2",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-219",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/team/invite invites teammate #3",
+      "expected": "201/200 invite created",
+      "actual": "Invited teammate3",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-220",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/team/invite invites teammate #4",
+      "expected": "201/200 invite created",
+      "actual": "Invited teammate4",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-221",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/team/invite invites teammate #5",
+      "expected": "201/200 invite created",
+      "actual": "Invited teammate5",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-222",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/notifications returns notifications array",
+      "expected": "200 with notifications",
+      "actual": "Returned 6 notifications",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-223",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/notifications/clear marks notifications cleared",
+      "expected": "200 cleared",
+      "actual": "Notifications cleared",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-224",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard returns productivity summary (check #1)",
+      "expected": "200 with summary metrics",
+      "actual": "Score=53",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-225",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard returns productivity summary (check #2)",
+      "expected": "200 with summary metrics",
+      "actual": "Score=53",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-226",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard returns productivity summary (check #3)",
+      "expected": "200 with summary metrics",
+      "actual": "Score=53",
+      "status": "PASS",
+      "durationMs": 11,
+      "error": ""
+    },
+    {
+      "id": "API-227",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard returns productivity summary (check #4)",
+      "expected": "200 with summary metrics",
+      "actual": "Score=53",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-228",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard returns productivity summary (check #5)",
+      "expected": "200 with summary metrics",
+      "actual": "Score=53",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-229",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard returns productivity summary (check #6)",
+      "expected": "200 with summary metrics",
+      "actual": "Score=53",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-230",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q=API returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"API\" returned 200",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-231",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q=Work returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"Work\" returned 200",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-232",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q=Meeting returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"Meeting\" returned 200",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-233",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q=Health returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"Health\" returned 200",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-234",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q=Learning returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"Learning\" returned 200",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-235",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q=Project returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"Project\" returned 200",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-236",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q=nonexistent_xyz_999 returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"nonexistent_xyz_999\" returned 200",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-237",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/search?q= returns structured search results",
+      "expected": "200 with results",
+      "actual": "Search q=\"\" returned 200",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-238",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat rejects empty message",
+      "expected": "400 Bad Request",
+      "actual": "400 rejected empty AI message",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-239",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"What tasks do I have today?\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (Here are your top upcoming items (15 tot...)",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-240",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"Show high priority tasks\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You have 15 open tasks. Start with \"Revi...)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-241",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"Summarize my open tasks\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You currently have 15 open tasks (5 high...)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-242",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"List my projects\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You currently have 15 open tasks (5 high...)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-243",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"How many tasks are completed?\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You currently have 15 open tasks (5 high...)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-244",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"Help me prioritize my day\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You have 15 open tasks. Start with \"Revi...)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-245",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"Add a task to review docs tomorrow\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You currently have 15 open tasks (5 high...)",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-246",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"What is my productivity score?\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You currently have 15 open tasks (5 high...)",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-247",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"Show overdue tasks\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You currently have 15 open tasks (5 high...)",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-248",
+      "category": "API - Team AI & Search",
+      "title": "POST /api/ai/chat processes prompt \"Suggest focus blocks\"",
+      "expected": "200 with assistant reply",
+      "actual": "AI replied (You have 15 open tasks. Start with \"Revi...)",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-249",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #1",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-250",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #2",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-251",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #3",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-252",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #4",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-253",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #5",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-254",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #6",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-255",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #7",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-256",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #8",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-257",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #9",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-258",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #10",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-259",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #11",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-260",
+      "category": "API - Team AI & Search",
+      "title": "GET /api/dashboard consistency check #12",
+      "expected": "200 with deterministic summary shape",
+      "actual": "totalTasks=16",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-261",
+      "category": "API - Validation & Security",
+      "title": "GET /api/profile without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-262",
+      "category": "API - Validation & Security",
+      "title": "PUT /api/profile without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-263",
+      "category": "API - Validation & Security",
+      "title": "GET /api/preferences without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-264",
+      "category": "API - Validation & Security",
+      "title": "PUT /api/preferences without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 3,
+      "error": ""
+    },
+    {
+      "id": "API-265",
+      "category": "API - Validation & Security",
+      "title": "GET /api/tasks without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-266",
+      "category": "API - Validation & Security",
+      "title": "POST /api/tasks without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-267",
+      "category": "API - Validation & Security",
+      "title": "GET /api/tasks/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-268",
+      "category": "API - Validation & Security",
+      "title": "PUT /api/tasks/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 18,
+      "error": ""
+    },
+    {
+      "id": "API-269",
+      "category": "API - Validation & Security",
+      "title": "DELETE /api/tasks/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-270",
+      "category": "API - Validation & Security",
+      "title": "GET /api/projects without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-271",
+      "category": "API - Validation & Security",
+      "title": "POST /api/projects without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-272",
+      "category": "API - Validation & Security",
+      "title": "GET /api/projects/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-273",
+      "category": "API - Validation & Security",
+      "title": "PUT /api/projects/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-274",
+      "category": "API - Validation & Security",
+      "title": "DELETE /api/projects/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 13,
+      "error": ""
+    },
+    {
+      "id": "API-275",
+      "category": "API - Validation & Security",
+      "title": "GET /api/goals without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-276",
+      "category": "API - Validation & Security",
+      "title": "POST /api/goals without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-277",
+      "category": "API - Validation & Security",
+      "title": "PUT /api/goals/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-278",
+      "category": "API - Validation & Security",
+      "title": "DELETE /api/goals/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-279",
+      "category": "API - Validation & Security",
+      "title": "GET /api/habits without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-280",
+      "category": "API - Validation & Security",
+      "title": "POST /api/habits without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-281",
+      "category": "API - Validation & Security",
+      "title": "PUT /api/habits/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-282",
+      "category": "API - Validation & Security",
+      "title": "DELETE /api/habits/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-283",
+      "category": "API - Validation & Security",
+      "title": "GET /api/reminders without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-284",
+      "category": "API - Validation & Security",
+      "title": "POST /api/reminders without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-285",
+      "category": "API - Validation & Security",
+      "title": "PUT /api/reminders/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-286",
+      "category": "API - Validation & Security",
+      "title": "DELETE /api/reminders/1 without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-287",
+      "category": "API - Validation & Security",
+      "title": "GET /api/team without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-288",
+      "category": "API - Validation & Security",
+      "title": "POST /api/team/invite without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-289",
+      "category": "API - Validation & Security",
+      "title": "GET /api/notifications without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-290",
+      "category": "API - Validation & Security",
+      "title": "POST /api/notifications/clear without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-291",
+      "category": "API - Validation & Security",
+      "title": "GET /api/dashboard without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-292",
+      "category": "API - Validation & Security",
+      "title": "GET /api/search?q=test without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-293",
+      "category": "API - Validation & Security",
+      "title": "POST /api/ai/chat without token returns 401 Unauthorized",
+      "expected": "401 Unauthorized",
+      "actual": "401 Unauthorized",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-294",
+      "category": "API - Validation & Security",
+      "title": "GET /api/unknown-route returns 404 NOT_FOUND JSON",
+      "expected": "404 JSON error",
+      "actual": "404 NOT_FOUND",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-295",
+      "category": "API - Validation & Security",
+      "title": "GET /api/v2/tasks returns 404 NOT_FOUND JSON",
+      "expected": "404 JSON error",
+      "actual": "404 NOT_FOUND",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-296",
+      "category": "API - Validation & Security",
+      "title": "GET /api/admin/users returns 404 NOT_FOUND JSON",
+      "expected": "404 JSON error",
+      "actual": "404 NOT_FOUND",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-297",
+      "category": "API - Validation & Security",
+      "title": "GET /api/debug/env returns 404 NOT_FOUND JSON",
+      "expected": "404 JSON error",
+      "actual": "404 NOT_FOUND",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-298",
+      "category": "API - Validation & Security",
+      "title": "GET /api/metrics returns 404 NOT_FOUND JSON",
+      "expected": "404 JSON error",
+      "actual": "404 NOT_FOUND",
+      "status": "PASS",
+      "durationMs": 2,
+      "error": ""
+    },
+    {
+      "id": "API-299",
+      "category": "API - Validation & Security",
+      "title": "GET /api/graphql returns 404 NOT_FOUND JSON",
+      "expected": "404 JSON error",
+      "actual": "404 NOT_FOUND",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-300",
+      "category": "API - Validation & Security",
+      "title": "Malformed JSON body returns 400 Bad Request without stack trace",
+      "expected": "400 JSON error",
+      "actual": "400 handled cleanly without stack trace",
+      "status": "PASS",
+      "durationMs": 19,
+      "error": ""
+    },
+    {
+      "id": "API-301",
+      "category": "API - Validation & Security",
+      "title": "Oversized payload (>10kb) is rejected with 413 Payload Too Large",
+      "expected": "413 rejected",
+      "actual": "Rejected oversized payload (413)",
+      "status": "PASS",
+      "durationMs": 4,
+      "error": ""
+    },
+    {
+      "id": "API-302",
+      "category": "API - Validation & Security",
+      "title": "SQLite parameter safety check #1 with SQL metacharacters in search",
+      "expected": "200 safe empty/matched result without SQL error",
+      "actual": "SQL metacharacters safely parameterized",
+      "status": "PASS",
+      "durationMs": 10,
+      "error": ""
+    },
+    {
+      "id": "API-303",
+      "category": "API - Validation & Security",
+      "title": "SQLite parameter safety check #2 with SQL metacharacters in search",
+      "expected": "200 safe empty/matched result without SQL error",
+      "actual": "SQL metacharacters safely parameterized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-304",
+      "category": "API - Validation & Security",
+      "title": "SQLite parameter safety check #3 with SQL metacharacters in search",
+      "expected": "200 safe empty/matched result without SQL error",
+      "actual": "SQL metacharacters safely parameterized",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-305",
+      "category": "API - Validation & Security",
+      "title": "SQLite parameter safety check #4 with SQL metacharacters in search",
+      "expected": "200 safe empty/matched result without SQL error",
+      "actual": "SQL metacharacters safely parameterized",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    }
+  ]
+}

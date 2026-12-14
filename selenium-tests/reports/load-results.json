@@ -1,0 +1,924 @@
+{
+  "targetEndpoint": "http://localhost:4000/api/health",
+  "virtualUsers": 10,
+  "totalRequests": 100,
+  "successfulRequests": 100,
+  "failedRequests": 0,
+  "successRatePct": 100,
+  "errorRatePct": 0,
+  "throughputRps": 684.93,
+  "avgLatencyMs": 9.4,
+  "minLatencyMs": 3,
+  "maxLatencyMs": 78,
+  "p50LatencyMs": 6,
+  "p90LatencyMs": 20,
+  "p99LatencyMs": 33,
+  "durationMs": 146,
+  "thresholds": {
+    "maxErrorRatePct": 1,
+    "maxP95Ms": 1000
+  },
+  "status": "PASSED",
+  "requestLogs": [
+    {
+      "requestNo": 2,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 23,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 1,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 78,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 4,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 25,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 3,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 27,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 5,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 28,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 6,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 30,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 7,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 31,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 9,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 31,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 8,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 33,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 10,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 33,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 18,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 19,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 20,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 11,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 20,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 12,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 19,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 13,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 18,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 14,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 17,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 15,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 16,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 16,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 14,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 17,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 14,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 21,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 22,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 9,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 23,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 9,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 24,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 9,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 25,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 9,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 26,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 27,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 28,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 9,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 29,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 9,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 30,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 9,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 31,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 32,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 33,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 34,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 35,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 36,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 37,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 38,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 39,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 40,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 41,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 42,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 43,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 44,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 45,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 46,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 47,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 48,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 49,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 50,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 51,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 52,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 53,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 54,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 8,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 55,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 56,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 57,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 58,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 59,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 60,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 61,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 5,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 62,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 63,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 64,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 65,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 66,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 6,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 67,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 5,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 68,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 5,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 69,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 70,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 71,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 5,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 72,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 73,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 74,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 75,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 76,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 77,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 78,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 79,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 80,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 81,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 82,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 83,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 84,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 85,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 86,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 3,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 87,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 88,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 89,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 3,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 90,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 91,
+      "workerId": 9,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 92,
+      "workerId": 8,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 3,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 93,
+      "workerId": 10,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 3,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 94,
+      "workerId": 2,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 3,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 95,
+      "workerId": 1,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 3,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 96,
+      "workerId": 4,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 97,
+      "workerId": 3,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 98,
+      "workerId": 5,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 99,
+      "workerId": 6,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "requestNo": 100,
+      "workerId": 7,
+      "endpoint": "http://localhost:4000/api/health",
+      "statusCode": 200,
+      "latencyMs": 4,
+      "status": "PASS",
+      "error": ""
+    }
+  ]
+}

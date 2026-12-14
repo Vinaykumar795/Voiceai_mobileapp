@@ -1,0 +1,14 @@
+{
+  "name": "voiceai-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Selenium E2E test suite (300+ test cases) with Excel summary & detail reporting for VoiceAI web frontend",
+  "scripts": {
+    "test": "node tests/login-tests.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "selenium-webdriver": "^4.27.0"
+  }
+}

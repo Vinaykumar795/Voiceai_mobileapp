@@ -1,0 +1,106 @@
+name: VoiceAI Automated QA & Security Pipeline
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  qa-and-security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install & build VoiceAI web + backend
+        working-directory: voice app/voiceai-app-fullstack/voiceai-app
+        run: |
+          npm ci
+          npm run build
+
+      - name: Install QA & Selenium test dependencies
+        working-directory: selenium-tests
+        run: npm install
+
+      - name: Start VoiceAI backend & frontend server
+        working-directory: voice app/voiceai-app-fullstack/voiceai-app
+        run: |
+          PORT=4000 DEMO_OTP=true nohup npm start > /tmp/voiceai-server.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:4000/api/health > /dev/null; then
+              echo "VoiceAI server is ready"
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/voiceai-server.log
+          exit 1
+
+      - name: Run Selenium E2E Tests (300+ cases)
+        id: selenium
+        continue-on-error: true
+        working-directory: selenium-tests
+        env:
+          BASE_URL: http://localhost:4000
+        run: node tests/login-tests.js
+
+      - name: Run API Integration Tests (300 cases)
+        id: api
+        continue-on-error: true
+        working-directory: selenium-tests
+        env:
+          BASE_URL: http://localhost:4000
+        run: node tests/api-tests.js
+
+      - name: Run Load & Performance Tests
+        id: load
+        continue-on-error: true
+        working-directory: selenium-tests
+        env:
+          BASE_URL: http://localhost:4000
+          LOAD_VUS: '10'
+          LOAD_REQUESTS: '100'
+        run: node tests/load-tests.js
+
+      - name: Run Defensive Vulnerability Scan
+        id: vuln
+        continue-on-error: true
+        working-directory: selenium-tests
+        env:
+          BASE_URL: http://localhost:4000
+        run: node tests/vulnerability-tests.js
+
+      - name: Generate Combined Excel Report (.xlsx)
+        if: always()
+        working-directory: selenium-tests
+        run: node tests/generate-workbook.js
+
+      - name: Publish GitHub Actions Test Dashboard
+        if: always()
+        working-directory: selenium-tests
+        run: node tests/write-github-summary.js
+
+      - name: Upload Excel Report Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voiceai-test-report
+          path: selenium-tests/reports/voiceai-test-report.xlsx
+          retention-days: 30
+
+      - name: Fail workflow if any test suite failed
+        if: |
+          steps.selenium.outcome == 'failure' ||
+          steps.api.outcome == 'failure' ||
+          steps.load.outcome == 'failure' ||
+          steps.vuln.outcome == 'failure'
+        run: |
+          echo "One or more test suites failed. See Job Summary and voiceai-test-report.xlsx."
+          exit 1
