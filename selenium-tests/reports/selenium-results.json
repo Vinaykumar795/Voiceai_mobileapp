@@ -4,7 +4,7 @@
   "failed": 0,
   "skipped": 0,
   "passRate": "100.00",
-  "durationMs": 69691,
+  "durationMs": 96512,
   "results": [
     {
       "id": "TC-001",
@@ -13,7 +13,7 @@
       "expected": "Document readyState is complete on /",
       "actual": "Document loaded cleanly",
       "status": "PASS",
-      "durationMs": 1156,
+      "durationMs": 725,
       "error": ""
     },
     {
@@ -23,7 +23,7 @@
       "expected": "Page body displays VoiceAI",
       "actual": "VoiceAI branding visible",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 141,
       "error": ""
     },
     {
@@ -43,7 +43,7 @@
       "expected": "Onboarding 1 loads without error",
       "actual": "Onboarding 1 rendered",
       "status": "PASS",
-      "durationMs": 125,
+      "durationMs": 190,
       "error": ""
     },
     {
@@ -53,7 +53,7 @@
       "expected": "Onboarding 2 loads cleanly",
       "actual": "Onboarding 2 rendered",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -63,7 +63,7 @@
       "expected": "Onboarding 3 loads cleanly",
       "actual": "Onboarding 3 rendered",
       "status": "PASS",
-      "durationMs": 114,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -73,7 +73,7 @@
       "expected": "Clicking Next navigates to /onboarding-2",
       "actual": "Navigated to /onboarding-2",
       "status": "PASS",
-      "durationMs": 149,
+      "durationMs": 180,
       "error": ""
     },
     {
@@ -83,7 +83,7 @@
       "expected": "Clicking Next navigates to /onboarding-3",
       "actual": "Navigated to /onboarding-3",
       "status": "PASS",
-      "durationMs": 131,
+      "durationMs": 180,
       "error": ""
     },
     {
@@ -93,7 +93,7 @@
       "expected": "Clicking Get Started navigates to auth screen",
       "actual": "Navigated to /register",
       "status": "PASS",
-      "durationMs": 354,
+      "durationMs": 387,
       "error": ""
     },
     {
@@ -103,7 +103,7 @@
       "expected": "Clicking Skip goes to /login",
       "actual": "Skipped to /login",
       "status": "PASS",
-      "durationMs": 140,
+      "durationMs": 208,
       "error": ""
     },
     {
@@ -113,7 +113,7 @@
       "expected": "No uncaught JS errors on /",
       "actual": "DOM length 1474 on /",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 145,
       "error": ""
     },
     {
@@ -123,7 +123,7 @@
       "expected": "scrollWidth <= innerWidth on /",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 91,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "expected": "scrollWidth <= innerWidth on / mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 450,
+      "durationMs": 516,
       "error": ""
     },
     {
@@ -143,7 +143,7 @@
       "expected": "No uncaught JS errors on /onboarding-1",
       "actual": "DOM length 3473 on /onboarding-1",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 142,
       "error": ""
     },
     {
@@ -153,7 +153,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-1",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 124,
+      "durationMs": 170,
       "error": ""
     },
     {
@@ -163,7 +163,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-1 mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 467,
+      "durationMs": 516,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "expected": "No uncaught JS errors on /onboarding-2",
       "actual": "DOM length 3596 on /onboarding-2",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -183,7 +183,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-2",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 168,
       "error": ""
     },
     {
@@ -193,7 +193,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-2 mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 460,
+      "durationMs": 524,
       "error": ""
     },
     {
@@ -203,7 +203,7 @@
       "expected": "No uncaught JS errors on /onboarding-3",
       "actual": "DOM length 3585 on /onboarding-3",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 138,
       "error": ""
     },
     {
@@ -213,7 +213,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-3",
       "actual": "Zero horizontal overflow at 1440px",
       "status": "PASS",
-      "durationMs": 107,
+      "durationMs": 170,
       "error": ""
     },
     {
@@ -223,7 +223,7 @@
       "expected": "scrollWidth <= innerWidth on /onboarding-3 mobile",
       "actual": "Zero horizontal overflow at 390px",
       "status": "PASS",
-      "durationMs": 473,
+      "durationMs": 514,
       "error": ""
     },
     {
@@ -233,7 +233,7 @@
       "expected": "Navigating to /nonexistent-xyz redirects to /",
       "actual": "Redirected to /",
       "status": "PASS",
-      "durationMs": 161,
+      "durationMs": 252,
       "error": ""
     },
     {
@@ -243,7 +243,7 @@
       "expected": "Splash screen leads to onboarding or login",
       "actual": "Splash screen verified",
       "status": "PASS",
-      "durationMs": 297,
+      "durationMs": 343,
       "error": ""
     },
     {
@@ -253,7 +253,7 @@
       "expected": "Heading \"Welcome back\" is displayed",
       "actual": "Heading visible",
       "status": "PASS",
-      "durationMs": 103,
+      "durationMs": 149,
       "error": ""
     },
     {
@@ -263,7 +263,7 @@
       "expected": "Email input present",
       "actual": "Email input visible",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -293,7 +293,7 @@
       "expected": "Shows validation alert for missing credentials",
       "actual": "Empty submit validation displayed",
       "status": "PASS",
-      "durationMs": 183,
+      "durationMs": 293,
       "error": ""
     },
     {
@@ -303,7 +303,7 @@
       "expected": "Shows validation alert when password empty",
       "actual": "Missing password error shown",
       "status": "PASS",
-      "durationMs": 265,
+      "durationMs": 372,
       "error": ""
     },
     {
@@ -313,7 +313,7 @@
       "expected": "Shows validation alert when email empty",
       "actual": "Missing email error shown",
       "status": "PASS",
-      "durationMs": 252,
+      "durationMs": 340,
       "error": ""
     },
     {
@@ -323,7 +323,7 @@
       "expected": "Shows validation alert for blank email",
       "actual": "Whitespace email rejected",
       "status": "PASS",
-      "durationMs": 319,
+      "durationMs": 409,
       "error": ""
     },
     {
@@ -333,7 +333,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 340,
+      "durationMs": 446,
       "error": ""
     },
     {
@@ -343,7 +343,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 324,
+      "durationMs": 419,
       "error": ""
     },
     {
@@ -353,7 +353,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 315,
+      "durationMs": 485,
       "error": ""
     },
     {
@@ -363,7 +363,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 348,
+      "durationMs": 505,
       "error": ""
     },
     {
@@ -373,7 +373,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 372,
+      "durationMs": 550,
       "error": ""
     },
     {
@@ -383,7 +383,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 350,
+      "durationMs": 558,
       "error": ""
     },
     {
@@ -393,7 +393,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 365,
+      "durationMs": 551,
       "error": ""
     },
     {
@@ -403,7 +403,7 @@
       "expected": "Displays role=\"alert\" error and stays on /login",
       "actual": "Rejected with: Incorrect email or password.",
       "status": "PASS",
-      "durationMs": 323,
+      "durationMs": 571,
       "error": ""
     },
     {
@@ -413,7 +413,7 @@
       "expected": "Enter key submits login form",
       "actual": "Enter key submitted login form",
       "status": "PASS",
-      "durationMs": 472,
+      "durationMs": 421,
       "error": ""
     },
     {
@@ -423,7 +423,7 @@
       "expected": "Clicking Forgot Password? opens /forgot-password",
       "actual": "Navigated to /forgot-password",
       "status": "PASS",
-      "durationMs": 211,
+      "durationMs": 330,
       "error": ""
     },
     {
@@ -433,7 +433,7 @@
       "expected": "Forgot Password screen has heading and input",
       "actual": "Forgot Password UI rendered",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -443,7 +443,7 @@
       "expected": "Clicking Sign Up opens /register",
       "actual": "Navigated to /register",
       "status": "PASS",
-      "durationMs": 183,
+      "durationMs": 327,
       "error": ""
     },
     {
@@ -453,7 +453,7 @@
       "expected": "Create Account heading visible",
       "actual": "Create Account rendered",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -463,7 +463,7 @@
       "expected": "Shows name validation alert",
       "actual": "Empty name rejected",
       "status": "PASS",
-      "durationMs": 189,
+      "durationMs": 301,
       "error": ""
     },
     {
@@ -473,7 +473,7 @@
       "expected": "Shows name validation alert when Last Name blank",
       "actual": "Missing last name rejected",
       "status": "PASS",
-      "durationMs": 266,
+      "durationMs": 391,
       "error": ""
     },
     {
@@ -483,7 +483,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"plainaddress\"",
       "status": "PASS",
-      "durationMs": 360,
+      "durationMs": 564,
       "error": ""
     },
     {
@@ -493,7 +493,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"a@b\"",
       "status": "PASS",
-      "durationMs": 359,
+      "durationMs": 545,
       "error": ""
     },
     {
@@ -503,7 +503,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"a@b.\"",
       "status": "PASS",
-      "durationMs": 402,
+      "durationMs": 564,
       "error": ""
     },
     {
@@ -513,7 +513,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"@domain.com\"",
       "status": "PASS",
-      "durationMs": 376,
+      "durationMs": 675,
       "error": ""
     },
     {
@@ -523,7 +523,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"user name@example.com\"",
       "status": "PASS",
-      "durationMs": 379,
+      "durationMs": 1303,
       "error": ""
     },
     {
@@ -533,7 +533,7 @@
       "expected": "Shows valid email error message",
       "actual": "Rejected email \"user@domain\"",
       "status": "PASS",
-      "durationMs": 379,
+      "durationMs": 782,
       "error": ""
     },
     {
@@ -543,7 +543,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 1-char password",
       "status": "PASS",
-      "durationMs": 429,
+      "durationMs": 725,
       "error": ""
     },
     {
@@ -553,7 +553,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 3-char password",
       "status": "PASS",
-      "durationMs": 403,
+      "durationMs": 761,
       "error": ""
     },
     {
@@ -563,7 +563,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 6-char password",
       "status": "PASS",
-      "durationMs": 424,
+      "durationMs": 956,
       "error": ""
     },
     {
@@ -573,7 +573,7 @@
       "expected": "Shows minimum 8 characters error",
       "actual": "Rejected 7-char password",
       "status": "PASS",
-      "durationMs": 441,
+      "durationMs": 1163,
       "error": ""
     },
     {
@@ -583,7 +583,7 @@
       "expected": "Shows Passwords do not match error",
       "actual": "Password mismatch rejected",
       "status": "PASS",
-      "durationMs": 472,
+      "durationMs": 921,
       "error": ""
     },
     {
@@ -593,7 +593,7 @@
       "expected": "Clicking Sign In navigates to /login",
       "actual": "Returned to /login",
       "status": "PASS",
-      "durationMs": 188,
+      "durationMs": 310,
       "error": ""
     },
     {
@@ -603,7 +603,7 @@
       "expected": "Redirects to /register",
       "actual": "Redirected to /register",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 175,
       "error": ""
     },
     {
@@ -611,9 +611,9 @@
       "category": "Auth & Login",
       "title": "Valid registration submits to backend and routes to /otp-verify with 6-digit demo code",
       "expected": "Navigates to /otp-verify and displays 6-digit code",
-      "actual": "Registered unverified.1797273418427@example.com, code=409559",
+      "actual": "Registered unverified.1797274566825@example.com, code=861235",
       "status": "PASS",
-      "durationMs": 483,
+      "durationMs": 763,
       "error": ""
     },
     {
@@ -623,7 +623,7 @@
       "expected": "Displays 6-digit validation message",
       "actual": "Incomplete OTP rejected",
       "status": "PASS",
-      "durationMs": 120,
+      "durationMs": 208,
       "error": ""
     },
     {
@@ -633,7 +633,7 @@
       "expected": "Displays invalid code error from backend",
       "actual": "Wrong OTP rejected: Please enter the 6-digit code.",
       "status": "PASS",
-      "durationMs": 471,
+      "durationMs": 713,
       "error": ""
     },
     {
@@ -641,9 +641,9 @@
       "category": "Auth & Login",
       "title": "OTP Resend generates a new verification code",
       "expected": "Clicking Resend updates code and shows confirmation",
-      "actual": "Resent OTP code=435253",
+      "actual": "Resent OTP code=530554",
       "status": "PASS",
-      "durationMs": 252,
+      "durationMs": 269,
       "error": ""
     },
     {
@@ -653,7 +653,7 @@
       "expected": "Navigates to /profile-setup with active session",
       "actual": "Verified OTP -> /profile-setup",
       "status": "PASS",
-      "durationMs": 369,
+      "durationMs": 497,
       "error": ""
     },
     {
@@ -663,7 +663,7 @@
       "expected": "Shows already registered error on duplicate email",
       "actual": "Rejected duplicate: An account with this email already exists.",
       "status": "PASS",
-      "durationMs": 531,
+      "durationMs": 759,
       "error": ""
     },
     {
@@ -673,7 +673,7 @@
       "expected": "Redirects to /home and displays user name",
       "actual": "Logged in and loaded /home",
       "status": "PASS",
-      "durationMs": 415,
+      "durationMs": 605,
       "error": ""
     },
     {
@@ -683,7 +683,7 @@
       "expected": "/login redirects to /home when logged in",
       "actual": "Redirected from /login to /home",
       "status": "PASS",
-      "durationMs": 119,
+      "durationMs": 170,
       "error": ""
     },
     {
@@ -693,7 +693,7 @@
       "expected": "/register redirects to /home when logged in",
       "actual": "Redirected from /register to /home",
       "status": "PASS",
-      "durationMs": 115,
+      "durationMs": 170,
       "error": ""
     },
     {
@@ -703,7 +703,7 @@
       "expected": "Wrong password for existing account shows alert",
       "actual": "Rejected wrong password for valid user",
       "status": "PASS",
-      "durationMs": 340,
+      "durationMs": 524,
       "error": ""
     },
     {
@@ -713,7 +713,7 @@
       "expected": "Login email input retains typed value before submit",
       "actual": "Email input retained value",
       "status": "PASS",
-      "durationMs": 166,
+      "durationMs": 261,
       "error": ""
     },
     {
@@ -723,7 +723,7 @@
       "expected": "Login email trims or accepts uppercase email during sign in",
       "actual": "Case-insensitive email login succeeded",
       "status": "PASS",
-      "durationMs": 316,
+      "durationMs": 496,
       "error": ""
     },
     {
@@ -733,7 +733,7 @@
       "expected": "Auth token persists across page reload on /home",
       "actual": "Session persisted on refresh",
       "status": "PASS",
-      "durationMs": 342,
+      "durationMs": 352,
       "error": ""
     },
     {
@@ -743,7 +743,7 @@
       "expected": "Auth token stored in localStorage after sign in",
       "actual": "Auth token present in localStorage",
       "status": "PASS",
-      "durationMs": 5,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -753,7 +753,7 @@
       "expected": "Sign Out from Settings clears session and redirects to /login",
       "actual": "Signed out to /login",
       "status": "PASS",
-      "durationMs": 196,
+      "durationMs": 359,
       "error": ""
     },
     {
@@ -763,7 +763,7 @@
       "expected": "After Sign Out, navigating back to /home redirects to /login",
       "actual": "Protected route blocked after Sign Out",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -773,7 +773,7 @@
       "expected": "Register password input masks characters with type=\"password\"",
       "actual": "Register password masked",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 166,
       "error": ""
     },
     {
@@ -783,7 +783,7 @@
       "expected": "Register confirm password input masks characters with type=\"password\"",
       "actual": "Confirm password masked",
       "status": "PASS",
-      "durationMs": 7,
+      "durationMs": 8,
       "error": ""
     },
     {
@@ -793,7 +793,7 @@
       "expected": "Register displays Terms of Service and Privacy Policy notice",
       "actual": "Legal notice displayed",
       "status": "PASS",
-      "durationMs": 4,
+      "durationMs": 5,
       "error": ""
     },
     {
@@ -803,7 +803,7 @@
       "expected": "Login split layout displays brand headline on desktop",
       "actual": "Split layout headline visible",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 150,
       "error": ""
     },
     {
@@ -813,7 +813,7 @@
       "expected": "Register split layout displays brand headline on desktop",
       "actual": "Register split layout visible",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -823,7 +823,7 @@
       "expected": "Sign In button is enabled initially on /login",
       "actual": "Sign In button enabled",
       "status": "PASS",
-      "durationMs": 100,
+      "durationMs": 150,
       "error": ""
     },
     {
@@ -833,7 +833,7 @@
       "expected": "Create Account button is enabled initially on /register",
       "actual": "Create Account button enabled",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -843,7 +843,7 @@
       "expected": "Login clears previous error message on next valid attempt",
       "actual": "Error cleared and logged in",
       "status": "PASS",
-      "durationMs": 449,
+      "durationMs": 628,
       "error": ""
     },
     {
@@ -853,7 +853,7 @@
       "expected": "Re-signing out cleanly returns to /login",
       "actual": "Signed out cleanly",
       "status": "PASS",
-      "durationMs": 198,
+      "durationMs": 326,
       "error": ""
     },
     {
@@ -863,7 +863,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"a@b.c\"",
       "status": "PASS",
-      "durationMs": 323,
+      "durationMs": 505,
       "error": ""
     },
     {
@@ -873,7 +873,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"no-at-symbol.com\"",
       "status": "PASS",
-      "durationMs": 321,
+      "durationMs": 472,
       "error": ""
     },
     {
@@ -883,7 +883,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"missing-tld@domain\"",
       "status": "PASS",
-      "durationMs": 336,
+      "durationMs": 450,
       "error": ""
     },
     {
@@ -893,7 +893,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"double..dot@example.com\"",
       "status": "PASS",
-      "durationMs": 314,
+      "durationMs": 502,
       "error": ""
     },
     {
@@ -903,7 +903,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"spaces in@example.com\"",
       "status": "PASS",
-      "durationMs": 309,
+      "durationMs": 468,
       "error": ""
     },
     {
@@ -913,7 +913,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"trailingdot@example.com.\"",
       "status": "PASS",
-      "durationMs": 332,
+      "durationMs": 481,
       "error": ""
     },
     {
@@ -923,7 +923,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"leadingdot.@example.com\"",
       "status": "PASS",
-      "durationMs": 316,
+      "durationMs": 469,
       "error": ""
     },
     {
@@ -933,7 +933,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"bad!#char@domain\"",
       "status": "PASS",
-      "durationMs": 307,
+      "durationMs": 476,
       "error": ""
     },
     {
@@ -943,7 +943,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"12345\"",
       "status": "PASS",
-      "durationMs": 311,
+      "durationMs": 469,
       "error": ""
     },
     {
@@ -953,7 +953,7 @@
       "expected": "Stays on /login with alert",
       "actual": "Rejected \"onlynumbers999\"",
       "status": "PASS",
-      "durationMs": 333,
+      "durationMs": 455,
       "error": ""
     },
     {
@@ -963,7 +963,7 @@
       "expected": "Redirect to /login for /profile-setup",
       "actual": "/profile-setup guarded -> /login",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -973,7 +973,7 @@
       "expected": "Redirect to /login for /permissions",
       "actual": "/permissions guarded -> /login",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -983,7 +983,7 @@
       "expected": "Redirect to /login for /home",
       "actual": "/home guarded -> /login",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 171,
       "error": ""
     },
     {
@@ -993,7 +993,7 @@
       "expected": "Redirect to /login for /voice",
       "actual": "/voice guarded -> /login",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 173,
       "error": ""
     },
     {
@@ -1003,7 +1003,7 @@
       "expected": "Redirect to /login for /tasks",
       "actual": "/tasks guarded -> /login",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 168,
       "error": ""
     },
     {
@@ -1013,7 +1013,7 @@
       "expected": "Redirect to /login for /create-task",
       "actual": "/create-task guarded -> /login",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 145,
       "error": ""
     },
     {
@@ -1023,7 +1023,7 @@
       "expected": "Redirect to /login for /task-detail",
       "actual": "/task-detail guarded -> /login",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -1033,7 +1033,7 @@
       "expected": "Redirect to /login for /edit-task",
       "actual": "/edit-task guarded -> /login",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 169,
       "error": ""
     },
     {
@@ -1043,7 +1043,7 @@
       "expected": "Redirect to /login for /calendar",
       "actual": "/calendar guarded -> /login",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -1053,7 +1053,7 @@
       "expected": "Redirect to /login for /notifications",
       "actual": "/notifications guarded -> /login",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 162,
       "error": ""
     },
     {
@@ -1063,7 +1063,7 @@
       "expected": "Redirect to /login for /search",
       "actual": "/search guarded -> /login",
       "status": "PASS",
-      "durationMs": 112,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -1073,7 +1073,7 @@
       "expected": "Redirect to /login for /ai-insights",
       "actual": "/ai-insights guarded -> /login",
       "status": "PASS",
-      "durationMs": 91,
+      "durationMs": 169,
       "error": ""
     },
     {
@@ -1083,7 +1083,7 @@
       "expected": "Redirect to /login for /focus-mode",
       "actual": "/focus-mode guarded -> /login",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -1093,7 +1093,7 @@
       "expected": "Redirect to /login for /team",
       "actual": "/team guarded -> /login",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -1103,7 +1103,7 @@
       "expected": "Redirect to /login for /invite-team",
       "actual": "/invite-team guarded -> /login",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -1113,7 +1113,7 @@
       "expected": "Redirect to /login for /team-member",
       "actual": "/team-member guarded -> /login",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -1123,7 +1123,7 @@
       "expected": "Redirect to /login for /projects",
       "actual": "/projects guarded -> /login",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -1133,7 +1133,7 @@
       "expected": "Redirect to /login for /project-detail",
       "actual": "/project-detail guarded -> /login",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 177,
       "error": ""
     },
     {
@@ -1143,7 +1143,7 @@
       "expected": "Redirect to /login for /create-project",
       "actual": "/create-project guarded -> /login",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1153,7 +1153,7 @@
       "expected": "Redirect to /login for /analytics",
       "actual": "/analytics guarded -> /login",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -1163,7 +1163,7 @@
       "expected": "Redirect to /login for /productivity-report",
       "actual": "/productivity-report guarded -> /login",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1173,7 +1173,7 @@
       "expected": "Redirect to /login for /goals",
       "actual": "/goals guarded -> /login",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -1183,7 +1183,7 @@
       "expected": "Redirect to /login for /create-goal",
       "actual": "/create-goal guarded -> /login",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1193,7 +1193,7 @@
       "expected": "Redirect to /login for /habits",
       "actual": "/habits guarded -> /login",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 151,
       "error": ""
     },
     {
@@ -1203,7 +1203,7 @@
       "expected": "Redirect to /login for /reminders",
       "actual": "/reminders guarded -> /login",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -1213,7 +1213,7 @@
       "expected": "Redirect to /login for /create-reminder",
       "actual": "/create-reminder guarded -> /login",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -1223,7 +1223,7 @@
       "expected": "Redirect to /login for /voice-commands",
       "actual": "/voice-commands guarded -> /login",
       "status": "PASS",
-      "durationMs": 124,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -1233,7 +1233,7 @@
       "expected": "Redirect to /login for /ai-chat",
       "actual": "/ai-chat guarded -> /login",
       "status": "PASS",
-      "durationMs": 107,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -1243,7 +1243,7 @@
       "expected": "Redirect to /login for /settings",
       "actual": "/settings guarded -> /login",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -1253,7 +1253,7 @@
       "expected": "Redirect to /login for /profile",
       "actual": "/profile guarded -> /login",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -1263,7 +1263,7 @@
       "expected": "Redirect to /login for /edit-profile",
       "actual": "/edit-profile guarded -> /login",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -1273,7 +1273,7 @@
       "expected": "Redirect to /login for /appearance",
       "actual": "/appearance guarded -> /login",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -1283,7 +1283,7 @@
       "expected": "Redirect to /login for /notification-settings",
       "actual": "/notification-settings guarded -> /login",
       "status": "PASS",
-      "durationMs": 90,
+      "durationMs": 175,
       "error": ""
     },
     {
@@ -1293,7 +1293,7 @@
       "expected": "Redirect to /login for /privacy",
       "actual": "/privacy guarded -> /login",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1303,7 +1303,7 @@
       "expected": "Redirect to /login for /security",
       "actual": "/security guarded -> /login",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1313,7 +1313,7 @@
       "expected": "Redirect to /login for /integrations",
       "actual": "/integrations guarded -> /login",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -1323,7 +1323,7 @@
       "expected": "Redirect to /login for /premium",
       "actual": "/premium guarded -> /login",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -1333,7 +1333,7 @@
       "expected": "Redirect to /login for /task-complete",
       "actual": "/task-complete guarded -> /login",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1343,7 +1343,7 @@
       "expected": "/help renders without redirect to /login",
       "actual": "/help accessible publicly",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 162,
       "error": ""
     },
     {
@@ -1353,7 +1353,7 @@
       "expected": "/faq renders without redirect to /login",
       "actual": "/faq accessible publicly",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 152,
       "error": ""
     },
     {
@@ -1363,7 +1363,7 @@
       "expected": "/about renders without redirect to /login",
       "actual": "/about accessible publicly",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1373,7 +1373,7 @@
       "expected": "/offline renders without redirect to /login",
       "actual": "/offline accessible publicly",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 160,
       "error": ""
     },
     {
@@ -1383,7 +1383,7 @@
       "expected": "/forgot-password renders without redirect to /login",
       "actual": "/forgot-password accessible publicly",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -1393,7 +1393,7 @@
       "expected": "/register renders without redirect to /login",
       "actual": "/register accessible publicly",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -1403,7 +1403,7 @@
       "expected": "Sidebar visible at 1440x900",
       "actual": "Desktop sidebar visible",
       "status": "PASS",
-      "durationMs": 99,
+      "durationMs": 182,
       "error": ""
     },
     {
@@ -1413,7 +1413,7 @@
       "expected": "HeaderBar visible at 1440x900",
       "actual": "HeaderBar visible",
       "status": "PASS",
-      "durationMs": 10,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1423,7 +1423,7 @@
       "expected": "/home displays Total Tasks",
       "actual": "/home rendered \"Total Tasks\"",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 172,
       "error": ""
     },
     {
@@ -1433,7 +1433,7 @@
       "expected": "No horizontal overflow on /home",
       "actual": "Zero overflow on /home (1440px)",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 172,
       "error": ""
     },
     {
@@ -1443,7 +1443,7 @@
       "expected": "/tasks displays My Tasks",
       "actual": "/tasks rendered \"My Tasks\"",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 174,
       "error": ""
     },
     {
@@ -1453,7 +1453,7 @@
       "expected": "No horizontal overflow on /tasks",
       "actual": "Zero overflow on /tasks (1440px)",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 174,
       "error": ""
     },
     {
@@ -1463,7 +1463,7 @@
       "expected": "/voice displays Voice",
       "actual": "/voice rendered \"Voice\"",
       "status": "PASS",
-      "durationMs": 126,
+      "durationMs": 238,
       "error": ""
     },
     {
@@ -1473,7 +1473,7 @@
       "expected": "No horizontal overflow on /voice",
       "actual": "Zero overflow on /voice (1440px)",
       "status": "PASS",
-      "durationMs": 90,
+      "durationMs": 208,
       "error": ""
     },
     {
@@ -1483,7 +1483,7 @@
       "expected": "/calendar displays Calendar",
       "actual": "/calendar rendered \"Calendar\"",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 173,
       "error": ""
     },
     {
@@ -1493,7 +1493,7 @@
       "expected": "No horizontal overflow on /calendar",
       "actual": "Zero overflow on /calendar (1440px)",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 184,
       "error": ""
     },
     {
@@ -1503,7 +1503,7 @@
       "expected": "/projects displays Projects",
       "actual": "/projects rendered \"Projects\"",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 170,
       "error": ""
     },
     {
@@ -1513,7 +1513,7 @@
       "expected": "No horizontal overflow on /projects",
       "actual": "Zero overflow on /projects (1440px)",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 172,
       "error": ""
     },
     {
@@ -1523,7 +1523,7 @@
       "expected": "/goals displays Goals",
       "actual": "/goals rendered \"Goals\"",
       "status": "PASS",
-      "durationMs": 91,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -1533,7 +1533,7 @@
       "expected": "No horizontal overflow on /goals",
       "actual": "Zero overflow on /goals (1440px)",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -1543,7 +1543,7 @@
       "expected": "/habits displays Habits",
       "actual": "/habits rendered \"Habits\"",
       "status": "PASS",
-      "durationMs": 135,
+      "durationMs": 170,
       "error": ""
     },
     {
@@ -1553,7 +1553,7 @@
       "expected": "No horizontal overflow on /habits",
       "actual": "Zero overflow on /habits (1440px)",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 188,
       "error": ""
     },
     {
@@ -1563,7 +1563,7 @@
       "expected": "/reminders displays Reminders",
       "actual": "/reminders rendered \"Reminders\"",
       "status": "PASS",
-      "durationMs": 91,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -1573,7 +1573,7 @@
       "expected": "No horizontal overflow on /reminders",
       "actual": "Zero overflow on /reminders (1440px)",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -1583,7 +1583,7 @@
       "expected": "/focus-mode displays Focus",
       "actual": "/focus-mode rendered \"Focus\"",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -1593,7 +1593,7 @@
       "expected": "No horizontal overflow on /focus-mode",
       "actual": "Zero overflow on /focus-mode (1440px)",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -1603,7 +1603,7 @@
       "expected": "/analytics displays Analytics",
       "actual": "/analytics rendered \"Analytics\"",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 171,
       "error": ""
     },
     {
@@ -1613,7 +1613,7 @@
       "expected": "No horizontal overflow on /analytics",
       "actual": "Zero overflow on /analytics (1440px)",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1623,7 +1623,7 @@
       "expected": "/productivity-report displays Productivity",
       "actual": "/productivity-report rendered \"Productivity\"",
       "status": "PASS",
-      "durationMs": 90,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1633,7 +1633,7 @@
       "expected": "No horizontal overflow on /productivity-report",
       "actual": "Zero overflow on /productivity-report (1440px)",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -1643,7 +1643,7 @@
       "expected": "/ai-insights displays Insights",
       "actual": "/ai-insights rendered \"Insights\"",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 175,
       "error": ""
     },
     {
@@ -1653,7 +1653,7 @@
       "expected": "No horizontal overflow on /ai-insights",
       "actual": "Zero overflow on /ai-insights (1440px)",
       "status": "PASS",
-      "durationMs": 112,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -1663,7 +1663,7 @@
       "expected": "/ai-chat displays AI",
       "actual": "/ai-chat rendered \"AI\"",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -1673,7 +1673,7 @@
       "expected": "No horizontal overflow on /ai-chat",
       "actual": "Zero overflow on /ai-chat (1440px)",
       "status": "PASS",
-      "durationMs": 112,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -1683,7 +1683,7 @@
       "expected": "/team displays Team",
       "actual": "/team rendered \"Team\"",
       "status": "PASS",
-      "durationMs": 106,
+      "durationMs": 169,
       "error": ""
     },
     {
@@ -1693,7 +1693,7 @@
       "expected": "No horizontal overflow on /team",
       "actual": "Zero overflow on /team (1440px)",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 141,
       "error": ""
     },
     {
@@ -1703,7 +1703,7 @@
       "expected": "/settings displays Settings",
       "actual": "/settings rendered \"Settings\"",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 161,
       "error": ""
     },
     {
@@ -1713,7 +1713,7 @@
       "expected": "No horizontal overflow on /settings",
       "actual": "Zero overflow on /settings (1440px)",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -1723,7 +1723,7 @@
       "expected": "No overflow on /home at 390x844",
       "actual": "Mobile /home layout clean",
       "status": "PASS",
-      "durationMs": 486,
+      "durationMs": 516,
       "error": ""
     },
     {
@@ -1733,7 +1733,7 @@
       "expected": "No overflow on /home at 768x1024",
       "actual": "Tablet /home layout clean",
       "status": "PASS",
-      "durationMs": 159,
+      "durationMs": 169,
       "error": ""
     },
     {
@@ -1743,7 +1743,7 @@
       "expected": "No overflow on /tasks at 390x844",
       "actual": "Mobile /tasks layout clean",
       "status": "PASS",
-      "durationMs": 466,
+      "durationMs": 533,
       "error": ""
     },
     {
@@ -1753,7 +1753,7 @@
       "expected": "No overflow on /settings at 768x1024",
       "actual": "Tablet /settings layout clean",
       "status": "PASS",
-      "durationMs": 123,
+      "durationMs": 171,
       "error": ""
     },
     {
@@ -1763,7 +1763,7 @@
       "expected": "All task form fields present",
       "actual": "Create Task form fields rendered",
       "status": "PASS",
-      "durationMs": 131,
+      "durationMs": 163,
       "error": ""
     },
     {
@@ -1773,7 +1773,7 @@
       "expected": "Displays \"Please enter a task title.\" error",
       "actual": "Empty task title rejected",
       "status": "PASS",
-      "durationMs": 185,
+      "durationMs": 293,
       "error": ""
     },
     {
@@ -1783,157 +1783,157 @@
       "expected": "Displays date+time validation error",
       "actual": "Time without date rejected",
       "status": "PASS",
-      "durationMs": 292,
+      "durationMs": 388,
       "error": ""
     },
     {
       "id": "TC-179",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Work and Priority=High",
-      "expected": "Task \"Sel Work High 8027\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Work High 8027\"",
+      "expected": "Task \"Sel Work High 6034\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Work High 6034\"",
       "status": "PASS",
-      "durationMs": 447,
+      "durationMs": 646,
       "error": ""
     },
     {
       "id": "TC-180",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Work and Priority=Medium",
-      "expected": "Task \"Sel Work Medium 8474\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Work Medium 8474\"",
+      "expected": "Task \"Sel Work Medium 6680\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Work Medium 6680\"",
       "status": "PASS",
-      "durationMs": 469,
+      "durationMs": 657,
       "error": ""
     },
     {
       "id": "TC-181",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Work and Priority=Low",
-      "expected": "Task \"Sel Work Low 8943\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Work Low 8943\"",
+      "expected": "Task \"Sel Work Low 7337\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Work Low 7337\"",
       "status": "PASS",
-      "durationMs": 488,
+      "durationMs": 643,
       "error": ""
     },
     {
       "id": "TC-182",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Personal and Priority=High",
-      "expected": "Task \"Sel Personal High 9431\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Personal High 9431\"",
+      "expected": "Task \"Sel Personal High 7980\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Personal High 7980\"",
       "status": "PASS",
-      "durationMs": 453,
+      "durationMs": 700,
       "error": ""
     },
     {
       "id": "TC-183",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Personal and Priority=Medium",
-      "expected": "Task \"Sel Personal Medium 9884\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Personal Medium 9884\"",
+      "expected": "Task \"Sel Personal Medium 8680\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Personal Medium 8680\"",
       "status": "PASS",
-      "durationMs": 450,
+      "durationMs": 656,
       "error": ""
     },
     {
       "id": "TC-184",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Personal and Priority=Low",
-      "expected": "Task \"Sel Personal Low 0334\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Personal Low 0334\"",
+      "expected": "Task \"Sel Personal Low 9336\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Personal Low 9336\"",
       "status": "PASS",
-      "durationMs": 486,
+      "durationMs": 637,
       "error": ""
     },
     {
       "id": "TC-185",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Meeting and Priority=High",
-      "expected": "Task \"Sel Meeting High 0820\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Meeting High 0820\"",
+      "expected": "Task \"Sel Meeting High 9973\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Meeting High 9973\"",
       "status": "PASS",
-      "durationMs": 468,
+      "durationMs": 658,
       "error": ""
     },
     {
       "id": "TC-186",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Meeting and Priority=Medium",
-      "expected": "Task \"Sel Meeting Medium 1288\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Meeting Medium 1288\"",
+      "expected": "Task \"Sel Meeting Medium 0631\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Meeting Medium 0631\"",
       "status": "PASS",
-      "durationMs": 455,
+      "durationMs": 637,
       "error": ""
     },
     {
       "id": "TC-187",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Meeting and Priority=Low",
-      "expected": "Task \"Sel Meeting Low 1743\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Meeting Low 1743\"",
+      "expected": "Task \"Sel Meeting Low 1268\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Meeting Low 1268\"",
       "status": "PASS",
-      "durationMs": 454,
+      "durationMs": 658,
       "error": ""
     },
     {
       "id": "TC-188",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Health and Priority=High",
-      "expected": "Task \"Sel Health High 2197\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Health High 2197\"",
+      "expected": "Task \"Sel Health High 1926\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Health High 1926\"",
       "status": "PASS",
-      "durationMs": 469,
+      "durationMs": 657,
       "error": ""
     },
     {
       "id": "TC-189",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Health and Priority=Medium",
-      "expected": "Task \"Sel Health Medium 2666\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Health Medium 2666\"",
+      "expected": "Task \"Sel Health Medium 2583\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Health Medium 2583\"",
       "status": "PASS",
-      "durationMs": 480,
+      "durationMs": 657,
       "error": ""
     },
     {
       "id": "TC-190",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Health and Priority=Low",
-      "expected": "Task \"Sel Health Low 3146\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Health Low 3146\"",
+      "expected": "Task \"Sel Health Low 3240\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Health Low 3240\"",
       "status": "PASS",
-      "durationMs": 453,
+      "durationMs": 644,
       "error": ""
     },
     {
       "id": "TC-191",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Learning and Priority=High",
-      "expected": "Task \"Sel Learning High 3600\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Learning High 3600\"",
+      "expected": "Task \"Sel Learning High 3884\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Learning High 3884\"",
       "status": "PASS",
-      "durationMs": 452,
+      "durationMs": 653,
       "error": ""
     },
     {
       "id": "TC-192",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Learning and Priority=Medium",
-      "expected": "Task \"Sel Learning Medium 4052\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Learning Medium 4052\"",
+      "expected": "Task \"Sel Learning Medium 4537\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Learning Medium 4537\"",
       "status": "PASS",
-      "durationMs": 470,
+      "durationMs": 670,
       "error": ""
     },
     {
       "id": "TC-193",
       "category": "Tasks CRUD",
       "title": "Create Task succeeds for Category=Learning and Priority=Low",
-      "expected": "Task \"Sel Learning Low 4522\" saved and redirects to /task-complete",
-      "actual": "Created \"Sel Learning Low 4522\"",
+      "expected": "Task \"Sel Learning Low 5207\" saved and redirects to /task-complete",
+      "actual": "Created \"Sel Learning Low 5207\"",
       "status": "PASS",
-      "durationMs": 439,
+      "durationMs": 653,
       "error": ""
     },
     {
@@ -1941,9 +1941,9 @@
       "category": "Tasks CRUD",
       "title": "Create Task with explicit Date and Time stores timestamp and renders on Tasks",
       "expected": "Task with dueDate+dueTime created cleanly",
-      "actual": "Created dated task \"Dated Task 4961\"",
+      "actual": "Created dated task \"Dated Task 5860\"",
       "status": "PASS",
-      "durationMs": 344,
+      "durationMs": 518,
       "error": ""
     },
     {
@@ -1953,107 +1953,107 @@
       "expected": "Clicking mic button toggles recording state",
       "actual": "Listening banner shown",
       "status": "PASS",
-      "durationMs": 153,
+      "durationMs": 202,
       "error": ""
     },
     {
       "id": "TC-196",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Work High 8027\" appears in /tasks list",
-      "expected": "Task \"Sel Work High 8027\" visible on Task Dashboard",
-      "actual": "Found \"Sel Work High 8027\" in /tasks",
+      "title": "Created task \"Sel Work High 6034\" appears in /tasks list",
+      "expected": "Task \"Sel Work High 6034\" visible on Task Dashboard",
+      "actual": "Found \"Sel Work High 6034\" in /tasks",
       "status": "PASS",
-      "durationMs": 118,
+      "durationMs": 156,
       "error": ""
     },
     {
       "id": "TC-197",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Work Medium 8474\" appears in /tasks list",
-      "expected": "Task \"Sel Work Medium 8474\" visible on Task Dashboard",
-      "actual": "Found \"Sel Work Medium 8474\" in /tasks",
+      "title": "Created task \"Sel Work Medium 6680\" appears in /tasks list",
+      "expected": "Task \"Sel Work Medium 6680\" visible on Task Dashboard",
+      "actual": "Found \"Sel Work Medium 6680\" in /tasks",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 141,
       "error": ""
     },
     {
       "id": "TC-198",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Work Low 8943\" appears in /tasks list",
-      "expected": "Task \"Sel Work Low 8943\" visible on Task Dashboard",
-      "actual": "Found \"Sel Work Low 8943\" in /tasks",
+      "title": "Created task \"Sel Work Low 7337\" appears in /tasks list",
+      "expected": "Task \"Sel Work Low 7337\" visible on Task Dashboard",
+      "actual": "Found \"Sel Work Low 7337\" in /tasks",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 154,
       "error": ""
     },
     {
       "id": "TC-199",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Personal High 9431\" appears in /tasks list",
-      "expected": "Task \"Sel Personal High 9431\" visible on Task Dashboard",
-      "actual": "Found \"Sel Personal High 9431\" in /tasks",
+      "title": "Created task \"Sel Personal High 7980\" appears in /tasks list",
+      "expected": "Task \"Sel Personal High 7980\" visible on Task Dashboard",
+      "actual": "Found \"Sel Personal High 7980\" in /tasks",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 170,
       "error": ""
     },
     {
       "id": "TC-200",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Personal Medium 9884\" appears in /tasks list",
-      "expected": "Task \"Sel Personal Medium 9884\" visible on Task Dashboard",
-      "actual": "Found \"Sel Personal Medium 9884\" in /tasks",
+      "title": "Created task \"Sel Personal Medium 8680\" appears in /tasks list",
+      "expected": "Task \"Sel Personal Medium 8680\" visible on Task Dashboard",
+      "actual": "Found \"Sel Personal Medium 8680\" in /tasks",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 154,
       "error": ""
     },
     {
       "id": "TC-201",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Personal Low 0334\" appears in /tasks list",
-      "expected": "Task \"Sel Personal Low 0334\" visible on Task Dashboard",
-      "actual": "Found \"Sel Personal Low 0334\" in /tasks",
+      "title": "Created task \"Sel Personal Low 9336\" appears in /tasks list",
+      "expected": "Task \"Sel Personal Low 9336\" visible on Task Dashboard",
+      "actual": "Found \"Sel Personal Low 9336\" in /tasks",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 157,
       "error": ""
     },
     {
       "id": "TC-202",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Meeting High 0820\" appears in /tasks list",
-      "expected": "Task \"Sel Meeting High 0820\" visible on Task Dashboard",
-      "actual": "Found \"Sel Meeting High 0820\" in /tasks",
+      "title": "Created task \"Sel Meeting High 9973\" appears in /tasks list",
+      "expected": "Task \"Sel Meeting High 9973\" visible on Task Dashboard",
+      "actual": "Found \"Sel Meeting High 9973\" in /tasks",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 158,
       "error": ""
     },
     {
       "id": "TC-203",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Meeting Medium 1288\" appears in /tasks list",
-      "expected": "Task \"Sel Meeting Medium 1288\" visible on Task Dashboard",
-      "actual": "Found \"Sel Meeting Medium 1288\" in /tasks",
+      "title": "Created task \"Sel Meeting Medium 0631\" appears in /tasks list",
+      "expected": "Task \"Sel Meeting Medium 0631\" visible on Task Dashboard",
+      "actual": "Found \"Sel Meeting Medium 0631\" in /tasks",
       "status": "PASS",
-      "durationMs": 126,
+      "durationMs": 153,
       "error": ""
     },
     {
       "id": "TC-204",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Meeting Low 1743\" appears in /tasks list",
-      "expected": "Task \"Sel Meeting Low 1743\" visible on Task Dashboard",
-      "actual": "Found \"Sel Meeting Low 1743\" in /tasks",
+      "title": "Created task \"Sel Meeting Low 1268\" appears in /tasks list",
+      "expected": "Task \"Sel Meeting Low 1268\" visible on Task Dashboard",
+      "actual": "Found \"Sel Meeting Low 1268\" in /tasks",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 172,
       "error": ""
     },
     {
       "id": "TC-205",
       "category": "Tasks CRUD",
-      "title": "Created task \"Sel Health High 2197\" appears in /tasks list",
-      "expected": "Task \"Sel Health High 2197\" visible on Task Dashboard",
-      "actual": "Found \"Sel Health High 2197\" in /tasks",
+      "title": "Created task \"Sel Health High 1926\" appears in /tasks list",
+      "expected": "Task \"Sel Health High 1926\" visible on Task Dashboard",
+      "actual": "Found \"Sel Health High 1926\" in /tasks",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -2063,7 +2063,7 @@
       "expected": "Clicking \"all\" tab updates list without error",
       "actual": "Filter tab \"all\" active",
       "status": "PASS",
-      "durationMs": 204,
+      "durationMs": 299,
       "error": ""
     },
     {
@@ -2073,7 +2073,7 @@
       "expected": "Clicking \"today\" tab updates list without error",
       "actual": "Filter tab \"today\" active",
       "status": "PASS",
-      "durationMs": 185,
+      "durationMs": 298,
       "error": ""
     },
     {
@@ -2083,7 +2083,7 @@
       "expected": "Clicking \"upcoming\" tab updates list without error",
       "actual": "Filter tab \"upcoming\" active",
       "status": "PASS",
-      "durationMs": 190,
+      "durationMs": 280,
       "error": ""
     },
     {
@@ -2093,7 +2093,7 @@
       "expected": "Clicking \"overdue\" tab updates list without error",
       "actual": "Filter tab \"overdue\" active",
       "status": "PASS",
-      "durationMs": 203,
+      "durationMs": 284,
       "error": ""
     },
     {
@@ -2103,7 +2103,7 @@
       "expected": "Clicking \"done\" tab updates list without error",
       "actual": "Filter tab \"done\" active",
       "status": "PASS",
-      "durationMs": 186,
+      "durationMs": 311,
       "error": ""
     },
     {
@@ -2111,9 +2111,9 @@
       "category": "Tasks CRUD",
       "title": "Task Dashboard search box filters tasks by title",
       "expected": "Typing task title filters matching rows",
-      "actual": "Search matched \"Sel Work High 8027\"",
+      "actual": "Search matched \"Sel Work High 6034\"",
       "status": "PASS",
-      "durationMs": 184,
+      "durationMs": 215,
       "error": ""
     },
     {
@@ -2123,7 +2123,7 @@
       "expected": "Typing unmatched query yields empty match",
       "actual": "Non-matching tasks hidden",
       "status": "PASS",
-      "durationMs": 256,
+      "durationMs": 238,
       "error": ""
     },
     {
@@ -2133,7 +2133,7 @@
       "expected": "Clicking + Add Task opens /create-task",
       "actual": "Navigated to /create-task",
       "status": "PASS",
-      "durationMs": 217,
+      "durationMs": 303,
       "error": ""
     },
     {
@@ -2143,7 +2143,7 @@
       "expected": "Task Detail displays selected task info",
       "actual": "Opened /task-detail",
       "status": "PASS",
-      "durationMs": 182,
+      "durationMs": 220,
       "error": ""
     },
     {
@@ -2151,9 +2151,9 @@
       "category": "Tasks CRUD",
       "title": "Edit Task updates task title and persists",
       "expected": "Edited task title appears in /tasks",
-      "actual": "Updated task to \"Edited Sel Work High 8027\"",
+      "actual": "Updated task to \"Edited Sel Work High 6034\"",
       "status": "PASS",
-      "durationMs": 533,
+      "durationMs": 647,
       "error": ""
     },
     {
@@ -2163,7 +2163,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #1 passed",
       "status": "PASS",
-      "durationMs": 126,
+      "durationMs": 188,
       "error": ""
     },
     {
@@ -2173,7 +2173,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #2 passed",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 152,
       "error": ""
     },
     {
@@ -2183,7 +2183,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #3 passed",
       "status": "PASS",
-      "durationMs": 121,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -2193,7 +2193,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #4 passed",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -2203,7 +2203,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #5 passed",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -2213,7 +2213,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #6 passed",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 152,
       "error": ""
     },
     {
@@ -2223,7 +2223,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #7 passed",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 145,
       "error": ""
     },
     {
@@ -2233,7 +2233,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #8 passed",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 150,
       "error": ""
     },
     {
@@ -2243,7 +2243,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #9 passed",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 139,
       "error": ""
     },
     {
@@ -2253,7 +2253,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #10 passed",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 161,
       "error": ""
     },
     {
@@ -2263,7 +2263,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #11 passed",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -2273,7 +2273,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #12 passed",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 140,
       "error": ""
     },
     {
@@ -2283,7 +2283,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #13 passed",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -2293,7 +2293,7 @@
       "expected": "Tasks persist from SQLite backend after reload",
       "actual": "Reload persistence check #14 passed",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2303,7 +2303,7 @@
       "expected": "Projects page loads",
       "actual": "Projects page loaded",
       "status": "PASS",
-      "durationMs": 99,
+      "durationMs": 149,
       "error": ""
     },
     {
@@ -2313,7 +2313,7 @@
       "expected": "Opens /create-project",
       "actual": "Navigated to /create-project",
       "status": "PASS",
-      "durationMs": 106,
+      "durationMs": 151,
       "error": ""
     },
     {
@@ -2323,7 +2323,7 @@
       "expected": "Project #1 persisted",
       "actual": "Created Selenium Project 1",
       "status": "PASS",
-      "durationMs": 241,
+      "durationMs": 468,
       "error": ""
     },
     {
@@ -2333,7 +2333,7 @@
       "expected": "Project #2 persisted",
       "actual": "Created Selenium Project 2",
       "status": "PASS",
-      "durationMs": 436,
+      "durationMs": 481,
       "error": ""
     },
     {
@@ -2343,7 +2343,7 @@
       "expected": "Project #3 persisted",
       "actual": "Created Selenium Project 3",
       "status": "PASS",
-      "durationMs": 233,
+      "durationMs": 273,
       "error": ""
     },
     {
@@ -2353,7 +2353,7 @@
       "expected": "Project #4 persisted",
       "actual": "Created Selenium Project 4",
       "status": "PASS",
-      "durationMs": 459,
+      "durationMs": 330,
       "error": ""
     },
     {
@@ -2363,7 +2363,7 @@
       "expected": "Project #5 persisted",
       "actual": "Created Selenium Project 5",
       "status": "PASS",
-      "durationMs": 417,
+      "durationMs": 299,
       "error": ""
     },
     {
@@ -2373,7 +2373,7 @@
       "expected": "Navigates to /project-detail",
       "actual": "Opened /project-detail",
       "status": "PASS",
-      "durationMs": 155,
+      "durationMs": 223,
       "error": ""
     },
     {
@@ -2383,7 +2383,7 @@
       "expected": "Goals summary cards visible",
       "actual": "Goals summary visible",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -2393,7 +2393,7 @@
       "expected": "Opens /create-goal",
       "actual": "Navigated to /create-goal",
       "status": "PASS",
-      "durationMs": 106,
+      "durationMs": 173,
       "error": ""
     },
     {
@@ -2403,7 +2403,7 @@
       "expected": "Goal #1 persisted",
       "actual": "Created Selenium Goal 1",
       "status": "PASS",
-      "durationMs": 464,
+      "durationMs": 290,
       "error": ""
     },
     {
@@ -2413,7 +2413,7 @@
       "expected": "Goal #2 persisted",
       "actual": "Created Selenium Goal 2",
       "status": "PASS",
-      "durationMs": 260,
+      "durationMs": 289,
       "error": ""
     },
     {
@@ -2423,7 +2423,7 @@
       "expected": "Goal #3 persisted",
       "actual": "Created Selenium Goal 3",
       "status": "PASS",
-      "durationMs": 296,
+      "durationMs": 487,
       "error": ""
     },
     {
@@ -2433,7 +2433,7 @@
       "expected": "Goal #4 persisted",
       "actual": "Created Selenium Goal 4",
       "status": "PASS",
-      "durationMs": 472,
+      "durationMs": 269,
       "error": ""
     },
     {
@@ -2443,7 +2443,7 @@
       "expected": "Goal #5 persisted",
       "actual": "Created Selenium Goal 5",
       "status": "PASS",
-      "durationMs": 436,
+      "durationMs": 496,
       "error": ""
     },
     {
@@ -2453,7 +2453,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 1 passed",
       "status": "PASS",
-      "durationMs": 106,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -2463,7 +2463,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 2 passed",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 152,
       "error": ""
     },
     {
@@ -2473,7 +2473,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 3 passed",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 145,
       "error": ""
     },
     {
@@ -2483,7 +2483,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 4 passed",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 151,
       "error": ""
     },
     {
@@ -2493,7 +2493,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 5 passed",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -2503,7 +2503,7 @@
       "expected": "Habits page renders cleanly",
       "actual": "Habits check 6 passed",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -2513,7 +2513,7 @@
       "expected": "Reminders screen loads",
       "actual": "Reminders screen loaded",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2523,7 +2523,7 @@
       "expected": "Opens /create-reminder",
       "actual": "Navigated to /create-reminder",
       "status": "PASS",
-      "durationMs": 139,
+      "durationMs": 198,
       "error": ""
     },
     {
@@ -2533,7 +2533,7 @@
       "expected": "Reminder #1 persisted",
       "actual": "Created Selenium Reminder 1",
       "status": "PASS",
-      "durationMs": 426,
+      "durationMs": 254,
       "error": ""
     },
     {
@@ -2543,7 +2543,7 @@
       "expected": "Reminder #2 persisted",
       "actual": "Created Selenium Reminder 2",
       "status": "PASS",
-      "durationMs": 241,
+      "durationMs": 277,
       "error": ""
     },
     {
@@ -2553,7 +2553,7 @@
       "expected": "Reminder #3 persisted",
       "actual": "Created Selenium Reminder 3",
       "status": "PASS",
-      "durationMs": 359,
+      "durationMs": 479,
       "error": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "expected": "Reminder #4 persisted",
       "actual": "Created Selenium Reminder 4",
       "status": "PASS",
-      "durationMs": 564,
+      "durationMs": 503,
       "error": ""
     },
     {
@@ -2573,7 +2573,7 @@
       "expected": "Reminder #5 persisted",
       "actual": "Created Selenium Reminder 5",
       "status": "PASS",
-      "durationMs": 271,
+      "durationMs": 256,
       "error": ""
     },
     {
@@ -2583,7 +2583,7 @@
       "expected": "Reminder #6 persisted",
       "actual": "Created Selenium Reminder 6",
       "status": "PASS",
-      "durationMs": 277,
+      "durationMs": 269,
       "error": ""
     },
     {
@@ -2593,7 +2593,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 1 passed",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 160,
       "error": ""
     },
     {
@@ -2603,7 +2603,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 2 passed",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -2613,7 +2613,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 3 passed",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -2623,7 +2623,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 4 passed",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -2633,7 +2633,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 5 passed",
       "status": "PASS",
-      "durationMs": 112,
+      "durationMs": 162,
       "error": ""
     },
     {
@@ -2643,7 +2643,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 6 passed",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2653,7 +2653,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 7 passed",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2663,7 +2663,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 8 passed",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -2673,7 +2673,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 9 passed",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2683,7 +2683,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 10 passed",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -2693,7 +2693,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 11 passed",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2703,7 +2703,7 @@
       "expected": "Calendar view loads cleanly",
       "actual": "Calendar check 12 passed",
       "status": "PASS",
-      "durationMs": 112,
+      "durationMs": 140,
       "error": ""
     },
     {
@@ -2713,7 +2713,7 @@
       "expected": "AI Chat renders user message and assistant reply",
       "actual": "AI Chat processed \"Show my open tasks\"",
       "status": "PASS",
-      "durationMs": 623,
+      "durationMs": 683,
       "error": ""
     },
     {
@@ -2723,7 +2723,7 @@
       "expected": "AI Chat renders user message and assistant reply",
       "actual": "AI Chat processed \"What are my high priority items?\"",
       "status": "PASS",
-      "durationMs": 577,
+      "durationMs": 656,
       "error": ""
     },
     {
@@ -2733,7 +2733,7 @@
       "expected": "AI Chat renders user message and assistant reply",
       "actual": "AI Chat processed \"Summarize my projects\"",
       "status": "PASS",
-      "durationMs": 575,
+      "durationMs": 619,
       "error": ""
     },
     {
@@ -2743,7 +2743,7 @@
       "expected": "AI Chat renders user message and assistant reply",
       "actual": "AI Chat processed \"Plan my schedule for today\"",
       "status": "PASS",
-      "durationMs": 579,
+      "durationMs": 631,
       "error": ""
     },
     {
@@ -2753,7 +2753,7 @@
       "expected": "AI Chat renders user message and assistant reply",
       "actual": "AI Chat processed \"List my goals\"",
       "status": "PASS",
-      "durationMs": 575,
+      "durationMs": 639,
       "error": ""
     },
     {
@@ -2763,7 +2763,7 @@
       "expected": "AI Chat renders user message and assistant reply",
       "actual": "AI Chat processed \"Give me a productivity tip\"",
       "status": "PASS",
-      "durationMs": 577,
+      "durationMs": 627,
       "error": ""
     },
     {
@@ -2773,7 +2773,7 @@
       "expected": "/voice renders without error",
       "actual": "/voice verified (pass 1)",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2783,7 +2783,7 @@
       "expected": "/voice renders without error",
       "actual": "/voice verified (pass 2)",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 140,
       "error": ""
     },
     {
@@ -2793,7 +2793,7 @@
       "expected": "/voice renders without error",
       "actual": "/voice verified (pass 3)",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 144,
       "error": ""
     },
     {
@@ -2803,7 +2803,7 @@
       "expected": "/voice-commands renders without error",
       "actual": "/voice-commands verified (pass 1)",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2813,7 +2813,7 @@
       "expected": "/voice-commands renders without error",
       "actual": "/voice-commands verified (pass 2)",
       "status": "PASS",
-      "durationMs": 112,
+      "durationMs": 140,
       "error": ""
     },
     {
@@ -2823,7 +2823,7 @@
       "expected": "/voice-commands renders without error",
       "actual": "/voice-commands verified (pass 3)",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -2833,7 +2833,7 @@
       "expected": "/ai-insights renders without error",
       "actual": "/ai-insights verified (pass 1)",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -2843,7 +2843,7 @@
       "expected": "/ai-insights renders without error",
       "actual": "/ai-insights verified (pass 2)",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -2853,7 +2853,7 @@
       "expected": "/ai-insights renders without error",
       "actual": "/ai-insights verified (pass 3)",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 138,
       "error": ""
     },
     {
@@ -2863,7 +2863,7 @@
       "expected": "/focus-mode renders without error",
       "actual": "/focus-mode verified (pass 1)",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -2873,7 +2873,7 @@
       "expected": "/focus-mode renders without error",
       "actual": "/focus-mode verified (pass 2)",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 144,
       "error": ""
     },
     {
@@ -2883,7 +2883,7 @@
       "expected": "/focus-mode renders without error",
       "actual": "/focus-mode verified (pass 3)",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -2893,7 +2893,7 @@
       "expected": "/analytics renders without error",
       "actual": "/analytics verified (pass 1)",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -2903,7 +2903,7 @@
       "expected": "/analytics renders without error",
       "actual": "/analytics verified (pass 2)",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 142,
       "error": ""
     },
     {
@@ -2913,7 +2913,7 @@
       "expected": "/analytics renders without error",
       "actual": "/analytics verified (pass 3)",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 172,
       "error": ""
     },
     {
@@ -2923,7 +2923,7 @@
       "expected": "/productivity-report renders without error",
       "actual": "/productivity-report verified (pass 1)",
       "status": "PASS",
-      "durationMs": 113,
+      "durationMs": 176,
       "error": ""
     },
     {
@@ -2933,7 +2933,7 @@
       "expected": "/productivity-report renders without error",
       "actual": "/productivity-report verified (pass 2)",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 138,
       "error": ""
     },
     {
@@ -2943,7 +2943,7 @@
       "expected": "/productivity-report renders without error",
       "actual": "/productivity-report verified (pass 3)",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -2953,7 +2953,7 @@
       "expected": "/settings displays Settings",
       "actual": "/settings rendered \"Settings\"",
       "status": "PASS",
-      "durationMs": 108,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -2963,7 +2963,7 @@
       "expected": "/settings contains buttons or inputs",
       "actual": "38 controls found on /settings",
       "status": "PASS",
-      "durationMs": 94,
+      "durationMs": 156,
       "error": ""
     },
     {
@@ -2973,7 +2973,7 @@
       "expected": "/profile displays Profile",
       "actual": "/profile rendered \"Profile\"",
       "status": "PASS",
-      "durationMs": 92,
+      "durationMs": 138,
       "error": ""
     },
     {
@@ -2983,7 +2983,7 @@
       "expected": "/profile contains buttons or inputs",
       "actual": "36 controls found on /profile",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -2993,7 +2993,7 @@
       "expected": "/edit-profile displays Edit Profile",
       "actual": "/edit-profile rendered \"Edit Profile\"",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -3003,7 +3003,7 @@
       "expected": "/edit-profile contains buttons or inputs",
       "actual": "37 controls found on /edit-profile",
       "status": "PASS",
-      "durationMs": 97,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -3013,7 +3013,7 @@
       "expected": "/appearance displays Appearance",
       "actual": "/appearance rendered \"Appearance\"",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 175,
       "error": ""
     },
     {
@@ -3023,7 +3023,7 @@
       "expected": "/appearance contains buttons or inputs",
       "actual": "45 controls found on /appearance",
       "status": "PASS",
-      "durationMs": 123,
+      "durationMs": 152,
       "error": ""
     },
     {
@@ -3033,7 +3033,7 @@
       "expected": "/notification-settings displays Notifications",
       "actual": "/notification-settings rendered \"Notifications\"",
       "status": "PASS",
-      "durationMs": 96,
+      "durationMs": 140,
       "error": ""
     },
     {
@@ -3043,7 +3043,7 @@
       "expected": "/notification-settings contains buttons or inputs",
       "actual": "36 controls found on /notification-settings",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -3053,7 +3053,7 @@
       "expected": "/privacy displays Privacy",
       "actual": "/privacy rendered \"Privacy\"",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 140,
       "error": ""
     },
     {
@@ -3063,7 +3063,7 @@
       "expected": "/privacy contains buttons or inputs",
       "actual": "34 controls found on /privacy",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 142,
       "error": ""
     },
     {
@@ -3073,7 +3073,7 @@
       "expected": "/security displays Security",
       "actual": "/security rendered \"Security\"",
       "status": "PASS",
-      "durationMs": 125,
+      "durationMs": 145,
       "error": ""
     },
     {
@@ -3083,7 +3083,7 @@
       "expected": "/security contains buttons or inputs",
       "actual": "34 controls found on /security",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -3093,7 +3093,7 @@
       "expected": "/integrations displays Integrations",
       "actual": "/integrations rendered \"Integrations\"",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -3103,7 +3103,7 @@
       "expected": "/integrations contains buttons or inputs",
       "actual": "35 controls found on /integrations",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 138,
       "error": ""
     },
     {
@@ -3113,7 +3113,7 @@
       "expected": "/premium displays Premium",
       "actual": "/premium rendered \"Premium\"",
       "status": "PASS",
-      "durationMs": 91,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -3123,7 +3123,7 @@
       "expected": "/premium contains buttons or inputs",
       "actual": "32 controls found on /premium",
       "status": "PASS",
-      "durationMs": 112,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -3133,7 +3133,7 @@
       "expected": "/help displays Help",
       "actual": "/help rendered \"Help\"",
       "status": "PASS",
-      "durationMs": 126,
+      "durationMs": 172,
       "error": ""
     },
     {
@@ -3143,7 +3143,7 @@
       "expected": "/help contains buttons or inputs",
       "actual": "38 controls found on /help",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 150,
       "error": ""
     },
     {
@@ -3153,7 +3153,7 @@
       "expected": "/faq displays FAQ",
       "actual": "/faq rendered \"FAQ\"",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 161,
       "error": ""
     },
     {
@@ -3163,7 +3163,7 @@
       "expected": "/faq contains buttons or inputs",
       "actual": "29 controls found on /faq",
       "status": "PASS",
-      "durationMs": 107,
+      "durationMs": 155,
       "error": ""
     },
     {
@@ -3173,7 +3173,7 @@
       "expected": "/about displays About",
       "actual": "/about rendered \"About\"",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -3183,7 +3183,7 @@
       "expected": "/about contains buttons or inputs",
       "actual": "29 controls found on /about",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 143,
       "error": ""
     },
     {
@@ -3193,7 +3193,7 @@
       "expected": "/offline displays Offline",
       "actual": "/offline rendered \"Offline\"",
       "status": "PASS",
-      "durationMs": 124,
+      "durationMs": 175,
       "error": ""
     },
     {
@@ -3203,7 +3203,7 @@
       "expected": "/offline contains buttons or inputs",
       "actual": "2 controls found on /offline",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 153,
       "error": ""
     },
     {
@@ -3213,7 +3213,7 @@
       "expected": "Team page loads cleanly",
       "actual": "Team page loaded",
       "status": "PASS",
-      "durationMs": 106,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -3223,7 +3223,7 @@
       "expected": "Invite Team page loads",
       "actual": "Invite Team loaded",
       "status": "PASS",
-      "durationMs": 110,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -3233,7 +3233,7 @@
       "expected": "Team Member Detail loads",
       "actual": "Team Member Detail rendered",
       "status": "PASS",
-      "durationMs": 95,
+      "durationMs": 154,
       "error": ""
     },
     {
@@ -3243,7 +3243,7 @@
       "expected": "Notifications page loads",
       "actual": "Notifications page loaded",
       "status": "PASS",
-      "durationMs": 93,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -3253,7 +3253,7 @@
       "expected": "Search finds task",
       "actual": "Search executed",
       "status": "PASS",
-      "durationMs": 494,
+      "durationMs": 539,
       "error": ""
     },
     {
@@ -3263,7 +3263,7 @@
       "expected": "Home KPI cards visible and synced",
       "actual": "Home KPI check #1 passed",
       "status": "PASS",
-      "durationMs": 99,
+      "durationMs": 159,
       "error": ""
     },
     {
@@ -3273,7 +3273,7 @@
       "expected": "Home KPI cards visible and synced",
       "actual": "Home KPI check #2 passed",
       "status": "PASS",
-      "durationMs": 98,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -3283,7 +3283,7 @@
       "expected": "Home KPI cards visible and synced",
       "actual": "Home KPI check #3 passed",
       "status": "PASS",
-      "durationMs": 111,
+      "durationMs": 158,
       "error": ""
     },
     {
@@ -3293,7 +3293,7 @@
       "expected": "Home KPI cards visible and synced",
       "actual": "Home KPI check #4 passed",
       "status": "PASS",
-      "durationMs": 106,
+      "durationMs": 157,
       "error": ""
     },
     {
@@ -3303,7 +3303,7 @@
       "expected": "Home KPI cards visible and synced",
       "actual": "Home KPI check #5 passed",
       "status": "PASS",
-      "durationMs": 109,
+      "durationMs": 141,
       "error": ""
     }
   ]

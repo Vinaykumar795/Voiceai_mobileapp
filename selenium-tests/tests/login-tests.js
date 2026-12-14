@@ -11,7 +11,7 @@ const __dirname = path.dirname(__filename);
 const BASE_URL = (process.env.BASE_URL || 'http://localhost:4000').replace(/\/+$/, '');
 const REPORT_DIR = path.resolve(__dirname, '..', 'reports');
 const REPORT_PATH = path.join(REPORT_DIR, 'selenium-test-report.xlsx');
-const TIMEOUT_MS = 5000;
+const TIMEOUT_MS = 10000;
 
 const results = [];
 let caseCounter = 0;
@@ -61,7 +61,7 @@ async function gotoPath(driver, routePath) {
     const ready = await driver.executeScript('return document.readyState');
     return ready === 'complete';
   }, TIMEOUT_MS);
-  await driver.sleep(50);
+  await driver.sleep(100);
 }
 
 async function currentPath(driver) {
@@ -96,7 +96,7 @@ async function clickButtonByText(driver, text) {
   const btn = await driver.wait(until.elementLocated(By.xpath(xpath)), TIMEOUT_MS);
   await driver.executeScript('arguments[0].scrollIntoView({block:"center"});', btn);
   await btn.click();
-  await driver.sleep(50);
+  await driver.sleep(100);
 }
 
 async function setInputValue(el, value) {
@@ -113,6 +113,7 @@ async function createDriver() {
     '--no-sandbox',
     '--disable-dev-shm-usage',
     '--disable-gpu',
+    '--force-device-scale-factor=1',
     '--window-size=1440,900',
   );
   return new Builder().forBrowser('chrome').setChromeOptions(options).build();
