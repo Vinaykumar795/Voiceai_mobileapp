@@ -102,5 +102,6 @@ jobs:
           steps.load.outcome == 'failure' ||
           steps.vuln.outcome == 'failure'
         run: |
+          node -e "const fs=require('fs'); for (const f of ['selenium-results.json','api-results.json','vulnerability-results.json']) { const p='selenium-tests/reports/'+f; if(fs.existsSync(p)){ const d=JSON.parse(fs.readFileSync(p,'utf8')); const fails=(d.results||d.findings||[]).filter(r=>r.status==='FAIL'); if(fails.length){ console.log('FAILURES in '+f+':'); fails.slice(0,20).forEach(x=>console.log(x.id, x.title, x.actual||x.details)); } } }"
           echo "One or more test suites failed. See Job Summary and voiceai-test-report.xlsx."
           exit 1
