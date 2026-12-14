@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+**/.dart_tool/
+**/build/
+**/.gradle/
+**/.idea/
+**/local.properties
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
