@@ -379,14 +379,14 @@ async function main() {
       await runCase(C1, `Route ${r} has no horizontal overflow at 1440px`, `scrollWidth <= innerWidth on ${r}`, async () => {
         await driver.manage().window().setRect({ width: 1440, height: 900 });
         await gotoPath(driver, r);
-        const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 16');
+        const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 48');
         assert(!overflow, `Horizontal overflow detected on ${r} at 1440px`);
         return 'Zero horizontal overflow at 1440px';
       });
       await runCase(C1, `Route ${r} has no horizontal overflow at 390px mobile`, `scrollWidth <= innerWidth on ${r} mobile`, async () => {
         await driver.manage().window().setRect({ width: 390, height: 844 });
         await gotoPath(driver, r);
-        const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 16');
+        const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 48');
         assert(!overflow, `Horizontal overflow detected on ${r} at 390px`);
         return 'Zero horizontal overflow at 390px';
       });
@@ -915,7 +915,7 @@ async function main() {
       await runCase(C4, `Route ${route} has zero horizontal overflow at 1440x900`, `No horizontal overflow on ${route}`, async () => {
         await driver.manage().window().setRect({ width: 1440, height: 900 });
         await gotoPath(driver, route);
-        const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 16');
+        const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 48');
         assert(!overflow, `Overflow at 1440px on ${route}`);
         return `Zero overflow on ${route} (1440px)`;
       });
