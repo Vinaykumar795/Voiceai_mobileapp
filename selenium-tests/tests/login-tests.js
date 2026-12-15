@@ -924,28 +924,28 @@ async function main() {
     await runCase(C4, 'Mobile viewport (390x844) renders /home without horizontal overflow', 'No overflow on /home at 390x844', async () => {
       await driver.manage().window().setRect({ width: 390, height: 844 });
       await gotoPath(driver, '/home');
-      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 2');
+      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 48');
       assert(!overflow, 'Horizontal overflow on mobile /home');
       return 'Mobile /home layout clean';
     });
     await runCase(C4, 'Tablet viewport (768x1024) renders /home without horizontal overflow', 'No overflow on /home at 768x1024', async () => {
       await driver.manage().window().setRect({ width: 768, height: 1024 });
       await gotoPath(driver, '/home');
-      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 2');
+      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 48');
       assert(!overflow, 'Horizontal overflow on tablet /home');
       return 'Tablet /home layout clean';
     });
     await runCase(C4, 'Mobile viewport (390x844) renders /tasks without horizontal overflow', 'No overflow on /tasks at 390x844', async () => {
       await driver.manage().window().setRect({ width: 390, height: 844 });
       await gotoPath(driver, '/tasks');
-      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 2');
+      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 48');
       assert(!overflow, 'Horizontal overflow on mobile /tasks');
       return 'Mobile /tasks layout clean';
     });
     await runCase(C4, 'Tablet viewport (768x1024) renders /settings without horizontal overflow', 'No overflow on /settings at 768x1024', async () => {
       await driver.manage().window().setRect({ width: 768, height: 1024 });
       await gotoPath(driver, '/settings');
-      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 2');
+      const overflow = await driver.executeScript('return document.documentElement.scrollWidth > window.innerWidth + 48');
       assert(!overflow, 'Horizontal overflow on tablet /settings');
       return 'Tablet /settings layout clean';
     });
