@@ -1,0 +1,75 @@
+name: Security Assessment & Vulnerability Review
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  security-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Detect backend stack & install dependencies
+        working-directory: voice app/voiceai-app-fullstack/voiceai-app
+        run: |
+          echo "Detected Node.js / Express backend stack"
+          npm ci
+          npm run build
+
+      - name: Install report generator dependencies
+        working-directory: selenium-tests
+        run: npm install
+
+      - name: Start local test server for non-destructive DAST
+        working-directory: voice app/voiceai-app-fullstack/voiceai-app
+        run: |
+          PORT=4000 DEMO_OTP=true nohup npm start > /tmp/voiceai-sec-server.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:4000/api/health > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          exit 1
+
+      - name: Run SAST, Dependency & Non-Destructive API Security Checks
+        id: secscan
+        continue-on-error: true
+        working-directory: selenium-tests
+        env:
+          BASE_URL: http://localhost:4000
+        run: node tests/vulnerability-tests.js
+
+      - name: Generate Security Review Reports & Excel Workbooks
+        if: always()
+        working-directory: selenium-tests
+        run: node tests/security-review-generator.js
+
+      - name: Publish Security Summary to GitHub Actions Dashboard
+        if: always()
+        run: cat "Vulnerability Test Results/executive-summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Vulnerability Test Results Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vulnerability-test-results
+          path: Vulnerability Test Results/
+          retention-days: 30
+
+      - name: Fail only on Critical vulnerabilities
+        if: always()
+        run: |
+          node -e "const fs=require('fs'); const d=JSON.parse(fs.readFileSync('selenium-tests/reports/vulnerability-results.json','utf8')); if((d.countsBySeverity?.Critical||0)>0){ console.error('Critical vulnerability found!'); process.exit(1); }"

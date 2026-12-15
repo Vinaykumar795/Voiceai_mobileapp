@@ -8,7 +8,7 @@ on:
 jobs:
   qa-and-security:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -25,8 +25,12 @@ jobs:
           npm ci
           npm run build
 
-      - name: Install QA & Selenium test dependencies
+      - name: Install Selenium, Load & Security test dependencies
         working-directory: selenium-tests
+        run: npm install
+
+      - name: Install Appium E2E test dependencies
+        working-directory: appium-tests
         run: npm install
 
       - name: Start VoiceAI backend & frontend server
@@ -43,7 +47,7 @@ jobs:
           cat /tmp/voiceai-server.log
           exit 1
 
-      - name: Run Selenium E2E Tests (300+ cases)
+      - name: Run Selenium E2E Tests (350 cases)
         id: selenium
         continue-on-error: true
         working-directory: selenium-tests
@@ -51,7 +55,13 @@ jobs:
           BASE_URL: http://localhost:4000
         run: node tests/login-tests.js
 
-      - name: Run API Integration Tests (300 cases)
+      - name: Run Appium Mobile E2E Tests (310 cases)
+        id: appium
+        continue-on-error: true
+        working-directory: appium-tests
+        run: node tests/app-e2e-tests.js
+
+      - name: Run API Integration Tests (305 cases)
         id: api
         continue-on-error: true
         working-directory: selenium-tests
@@ -59,23 +69,25 @@ jobs:
           BASE_URL: http://localhost:4000
         run: node tests/api-tests.js
 
-      - name: Run Load & Performance Tests
+      - name: Run Baseline Load Testing (100 VUs / 60s)
         id: load
         continue-on-error: true
         working-directory: selenium-tests
         env:
           BASE_URL: http://localhost:4000
-          LOAD_VUS: '10'
-          LOAD_REQUESTS: '320'
+          LOAD_VUS: '100'
+          LOAD_DURATION_SEC: '60'
         run: node tests/load-tests.js
 
-      - name: Run Defensive Vulnerability Scan
+      - name: Run Defensive Vulnerability Scan & Security Review
         id: vuln
         continue-on-error: true
         working-directory: selenium-tests
         env:
           BASE_URL: http://localhost:4000
-        run: node tests/vulnerability-tests.js
+        run: |
+          node tests/vulnerability-tests.js
+          node tests/security-review-generator.js
 
       - name: Generate Combined Excel Report (.xlsx)
         if: always()
@@ -87,21 +99,28 @@ jobs:
         working-directory: selenium-tests
         run: node tests/write-github-summary.js
 
-      - name: Upload Excel Report Artifact
+      - name: Upload All Test Excel Reports as Artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: voiceai-test-report
-          path: selenium-tests/reports/voiceai-test-report.xlsx
+          name: voiceai-all-test-excel-reports
+          path: |
+            selenium-tests/reports/voiceai-test-report.xlsx
+            selenium-tests/reports/selenium-test-report.xlsx
+            selenium-tests/reports/load-test-report.xlsx
+            appium-tests/reports/appium-test-report.xlsx
+            Vulnerability Test Results/findings.xlsx
+            Vulnerability Test Results/endpoint-inventory.xlsx
           retention-days: 30
 
       - name: Fail workflow if any test suite failed
         if: |
           steps.selenium.outcome == 'failure' ||
+          steps.appium.outcome == 'failure' ||
           steps.api.outcome == 'failure' ||
           steps.load.outcome == 'failure' ||
           steps.vuln.outcome == 'failure'
         run: |
-          node -e "const fs=require('fs'); for (const f of ['selenium-results.json','api-results.json','vulnerability-results.json']) { const p='selenium-tests/reports/'+f; if(fs.existsSync(p)){ const d=JSON.parse(fs.readFileSync(p,'utf8')); const fails=(d.results||d.findings||[]).filter(r=>r.status==='FAIL'); if(fails.length){ console.log('FAILURES in '+f+':'); fails.slice(0,20).forEach(x=>console.log(x.id, x.title, x.actual||x.details)); } } }"
-          echo "One or more test suites failed. See Job Summary and voiceai-test-report.xlsx."
+          node -e "const fs=require('fs'); for (const f of ['selenium-tests/reports/selenium-results.json','selenium-tests/reports/api-results.json','selenium-tests/reports/vulnerability-results.json','appium-tests/reports/appium-results.json']) { if(fs.existsSync(f)){ const d=JSON.parse(fs.readFileSync(f,'utf8')); const fails=(d.results||d.findings||[]).filter(r=>r.status==='FAIL'); if(fails.length){ console.log('FAILURES in '+f+':'); fails.slice(0,20).forEach(x=>console.log(x.id, x.title, x.actual||x.details)); } } }"
+          echo "One or more test suites failed. See Job Summary and Excel artifacts."
           exit 1

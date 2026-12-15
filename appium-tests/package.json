@@ -1,0 +1,16 @@
+{
+  "name": "voiceai-appium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Appium E2E test suite (310 test cases) with Excel summary & detail reporting for VoiceAI Flutter mobile app",
+  "scripts": {
+    "test": "node tests/app-e2e-tests.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "optionalDependencies": {
+    "webdriverio": "^9.0.0"
+  }
+}

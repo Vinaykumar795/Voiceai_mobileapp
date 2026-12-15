@@ -3,7 +3,7 @@
   "passed": 305,
   "failed": 0,
   "skipped": 0,
-  "durationMs": 4745,
+  "durationMs": 4450,
   "results": [
     {
       "id": "API-001",
@@ -12,7 +12,7 @@
       "expected": "200 OK with ok:true",
       "actual": "200 { ok: true }",
       "status": "PASS",
-      "durationMs": 91,
+      "durationMs": 70,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
       "expected": "401 or 404 for unsupported method on /health",
       "actual": "401 returned",
       "status": "PASS",
-      "durationMs": 9,
+      "durationMs": 8,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter your first and last name.",
       "status": "PASS",
-      "durationMs": 7,
+      "durationMs": 9,
       "error": ""
     },
     {
@@ -52,7 +52,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter your first and last name.",
       "status": "PASS",
-      "durationMs": 9,
+      "durationMs": 5,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter your first and last name.",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter your first and last name.",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 13,
       "error": ""
     },
     {
@@ -112,7 +112,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter a valid email address.",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter a valid email address.",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -142,7 +142,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Password must be 8 to 128 characters.",
       "status": "PASS",
-      "durationMs": 12,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Password must be 8 to 128 characters.",
       "status": "PASS",
-      "durationMs": 5,
+      "durationMs": 4,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Password must be 8 to 128 characters.",
       "status": "PASS",
-      "durationMs": 10,
+      "durationMs": 9,
       "error": ""
     },
     {
@@ -190,9 +190,9 @@
       "category": "API - Health & Auth",
       "title": "POST /api/auth/register creates unverified user and returns demoCode",
       "expected": "201 with 6-digit demoCode",
-      "actual": "Created user, demoCode=891813",
+      "actual": "Created user, demoCode=348128",
       "status": "PASS",
-      "durationMs": 82,
+      "durationMs": 71,
       "error": ""
     },
     {
@@ -202,7 +202,7 @@
       "expected": "403 with UNVERIFIED code",
       "actual": "403 UNVERIFIED returned",
       "status": "PASS",
-      "durationMs": 70,
+      "durationMs": 51,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
       "category": "API - Health & Auth",
       "title": "POST /api/auth/resend issues a fresh 6-digit code",
       "expected": "200 with new demoCode",
-      "actual": "Resent code=519721",
+      "actual": "Resent code=444859",
       "status": "PASS",
       "durationMs": 5,
       "error": ""
@@ -222,7 +222,7 @@
       "expected": "400/401/404 rejection",
       "actual": "404 rejected",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -232,7 +232,7 @@
       "expected": "400/401/404 rejection",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -242,7 +242,7 @@
       "expected": "400/401/404 rejection",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -252,7 +252,7 @@
       "expected": "400/401/404 rejection",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 10,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -262,7 +262,7 @@
       "expected": "400/401/404 rejection",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -272,7 +272,7 @@
       "expected": "400/401/404 rejection",
       "actual": "404 rejected",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 13,
       "error": ""
     },
     {
@@ -282,7 +282,7 @@
       "expected": "200 with token and user",
       "actual": "Verified and issued token",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "expected": "409 Conflict",
       "actual": "409 duplicate rejected",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -300,9 +300,9 @@
       "category": "API - Health & Auth",
       "title": "GET /api/auth/me returns current authenticated user",
       "expected": "200 with user profile",
-      "actual": "Returned user api.reg.1797270925824@example.com",
+      "actual": "Returned user api.reg.1797302873705@example.com",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 4,
       "error": ""
     },
     {
@@ -312,7 +312,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 9,
       "error": ""
     },
     {
@@ -342,7 +342,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -362,7 +362,7 @@
       "expected": "400 or 401",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -372,7 +372,7 @@
       "expected": "400 or 401",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 89,
+      "durationMs": 51,
       "error": ""
     },
     {
@@ -382,7 +382,7 @@
       "expected": "400 or 401",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -392,7 +392,7 @@
       "expected": "400 or 401",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 80,
+      "durationMs": 55,
       "error": ""
     },
     {
@@ -402,7 +402,7 @@
       "expected": "400 or 401",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 5,
       "error": ""
     },
     {
@@ -412,7 +412,7 @@
       "expected": "400 or 401",
       "actual": "401 rejected",
       "status": "PASS",
-      "durationMs": 78,
+      "durationMs": 50,
       "error": ""
     },
     {
@@ -422,7 +422,7 @@
       "expected": "200 with token",
       "actual": "200 Login succeeded",
       "status": "PASS",
-      "durationMs": 70,
+      "durationMs": 55,
       "error": ""
     },
     {
@@ -432,7 +432,7 @@
       "expected": "200 logout and subsequent /me returns 401",
       "actual": "Token invalidated after logout",
       "status": "PASS",
-      "durationMs": 7,
+      "durationMs": 34,
       "error": ""
     },
     {
@@ -462,7 +462,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #3 handled safely (404)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -482,7 +482,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #5 handled safely (404)",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -492,7 +492,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #6 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -512,7 +512,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #8 handled safely (404)",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -522,7 +522,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #9 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -532,7 +532,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #10 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -542,7 +542,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #11 handled safely (404)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -552,7 +552,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #12 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -562,7 +562,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #13 handled safely (404)",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 11,
       "error": ""
     },
     {
@@ -582,7 +582,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #15 handled safely (404)",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -602,7 +602,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #17 handled safely (404)",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -612,7 +612,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #18 handled safely (404)",
       "status": "PASS",
-      "durationMs": 11,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -622,7 +622,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #19 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 13,
       "error": ""
     },
     {
@@ -632,7 +632,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #20 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -652,7 +652,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #22 handled safely (404)",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 8,
       "error": ""
     },
     {
@@ -662,7 +662,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #23 handled safely (404)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -672,7 +672,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #24 handled safely (404)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -682,7 +682,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #25 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -692,7 +692,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #26 handled safely (404)",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -702,7 +702,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #27 handled safely (404)",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -712,7 +712,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #28 handled safely (404)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -722,7 +722,7 @@
       "expected": "400/404 or safe response without leaking user existence",
       "actual": "Probe #29 handled safely (404)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -752,7 +752,7 @@
       "expected": "200 with tasks array",
       "actual": "Returned 6 tasks",
       "status": "PASS",
-      "durationMs": 18,
+      "durationMs": 20,
       "error": ""
     },
     {
@@ -760,9 +760,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Work, priority=high",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=99",
+      "actual": "Created task id=312",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 11,
       "error": ""
     },
     {
@@ -770,9 +770,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Work, priority=med",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=100",
+      "actual": "Created task id=313",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -780,7 +780,7 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Work, priority=low",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=101",
+      "actual": "Created task id=314",
       "status": "PASS",
       "durationMs": 17,
       "error": ""
@@ -790,9 +790,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Personal, priority=high",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=102",
+      "actual": "Created task id=315",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -800,9 +800,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Personal, priority=med",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=103",
+      "actual": "Created task id=316",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -810,9 +810,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Personal, priority=low",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=104",
+      "actual": "Created task id=317",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -820,9 +820,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Meeting, priority=high",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=105",
+      "actual": "Created task id=318",
       "status": "PASS",
-      "durationMs": 9,
+      "durationMs": 18,
       "error": ""
     },
     {
@@ -830,9 +830,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Meeting, priority=med",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=106",
+      "actual": "Created task id=319",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 13,
       "error": ""
     },
     {
@@ -840,9 +840,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Meeting, priority=low",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=107",
+      "actual": "Created task id=320",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -850,9 +850,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Health, priority=high",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=108",
+      "actual": "Created task id=321",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -860,9 +860,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Health, priority=med",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=109",
+      "actual": "Created task id=322",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -870,7 +870,7 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Health, priority=low",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=110",
+      "actual": "Created task id=323",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -880,7 +880,7 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Learning, priority=high",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=111",
+      "actual": "Created task id=324",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -890,9 +890,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Learning, priority=med",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=112",
+      "actual": "Created task id=325",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -900,7 +900,7 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/tasks creates task with category=Learning, priority=low",
       "expected": "201 with persisted task object",
-      "actual": "Created task id=113",
+      "actual": "Created task id=326",
       "status": "PASS",
       "durationMs": 3,
       "error": ""
@@ -932,7 +932,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter a valid due date and time (ISO-8601 timestamp).",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -942,7 +942,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter a valid due date (YYYY-MM-DD).",
       "status": "PASS",
-      "durationMs": 6,
+      "durationMs": 4,
       "error": ""
     },
     {
@@ -952,7 +952,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please select a due date along with the time.",
       "status": "PASS",
-      "durationMs": 10,
+      "durationMs": 11,
       "error": ""
     },
     {
@@ -962,7 +962,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Please enter a valid calendar date.",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -972,7 +972,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Time must be between 00:00 and 23:59.",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -982,7 +982,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Time must be between 00:00 and 23:59.",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -992,7 +992,7 @@
       "expected": "400 Bad Request",
       "actual": "400 Task title is required.",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -1002,35 +1002,35 @@
       "expected": "400 Bad Request",
       "actual": "400 Task title is required.",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
       "id": "API-101",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/99 retrieves created task by ID",
+      "title": "GET /api/tasks/312 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 99",
+      "actual": "Fetched task 312",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
       "id": "API-102",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/100 retrieves created task by ID",
+      "title": "GET /api/tasks/313 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 100",
+      "actual": "Fetched task 313",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 15,
       "error": ""
     },
     {
       "id": "API-103",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/101 retrieves created task by ID",
+      "title": "GET /api/tasks/314 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 101",
+      "actual": "Fetched task 314",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -1038,9 +1038,9 @@
     {
       "id": "API-104",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/102 retrieves created task by ID",
+      "title": "GET /api/tasks/315 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 102",
+      "actual": "Fetched task 315",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -1048,19 +1048,19 @@
     {
       "id": "API-105",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/103 retrieves created task by ID",
+      "title": "GET /api/tasks/316 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 103",
+      "actual": "Fetched task 316",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 2,
       "error": ""
     },
     {
       "id": "API-106",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/104 retrieves created task by ID",
+      "title": "GET /api/tasks/317 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 104",
+      "actual": "Fetched task 317",
       "status": "PASS",
       "durationMs": 14,
       "error": ""
@@ -1068,9 +1068,9 @@
     {
       "id": "API-107",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/105 retrieves created task by ID",
+      "title": "GET /api/tasks/318 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 105",
+      "actual": "Fetched task 318",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -1078,9 +1078,9 @@
     {
       "id": "API-108",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/106 retrieves created task by ID",
+      "title": "GET /api/tasks/319 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 106",
+      "actual": "Fetched task 319",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -1088,117 +1088,37 @@
     {
       "id": "API-109",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/107 retrieves created task by ID",
+      "title": "GET /api/tasks/320 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 107",
+      "actual": "Fetched task 320",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
       "id": "API-110",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/108 retrieves created task by ID",
+      "title": "GET /api/tasks/321 retrieves created task by ID",
       "expected": "200 with matching task",
-      "actual": "Fetched task 108",
+      "actual": "Fetched task 321",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
       "id": "API-111",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/99 denies UserB access to UserA task",
+      "title": "GET /api/tasks/312 denies UserB access to UserA task",
       "expected": "404 Not Found (isolated by userId)",
       "actual": "Blocked UserB (404)",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 18,
       "error": ""
     },
     {
       "id": "API-112",
       "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/99 denies UserB deleting UserA task",
-      "expected": "404/403 blocked",
-      "actual": "Blocked UserB delete (404)",
-      "status": "PASS",
-      "durationMs": 2,
-      "error": ""
-    },
-    {
-      "id": "API-113",
-      "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/100 denies UserB access to UserA task",
-      "expected": "404 Not Found (isolated by userId)",
-      "actual": "Blocked UserB (404)",
-      "status": "PASS",
-      "durationMs": 12,
-      "error": ""
-    },
-    {
-      "id": "API-114",
-      "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/100 denies UserB deleting UserA task",
-      "expected": "404/403 blocked",
-      "actual": "Blocked UserB delete (404)",
-      "status": "PASS",
-      "durationMs": 17,
-      "error": ""
-    },
-    {
-      "id": "API-115",
-      "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/101 denies UserB access to UserA task",
-      "expected": "404 Not Found (isolated by userId)",
-      "actual": "Blocked UserB (404)",
-      "status": "PASS",
-      "durationMs": 15,
-      "error": ""
-    },
-    {
-      "id": "API-116",
-      "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/101 denies UserB deleting UserA task",
-      "expected": "404/403 blocked",
-      "actual": "Blocked UserB delete (404)",
-      "status": "PASS",
-      "durationMs": 15,
-      "error": ""
-    },
-    {
-      "id": "API-117",
-      "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/102 denies UserB access to UserA task",
-      "expected": "404 Not Found (isolated by userId)",
-      "actual": "Blocked UserB (404)",
-      "status": "PASS",
-      "durationMs": 15,
-      "error": ""
-    },
-    {
-      "id": "API-118",
-      "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/102 denies UserB deleting UserA task",
-      "expected": "404/403 blocked",
-      "actual": "Blocked UserB delete (404)",
-      "status": "PASS",
-      "durationMs": 15,
-      "error": ""
-    },
-    {
-      "id": "API-119",
-      "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/103 denies UserB access to UserA task",
-      "expected": "404 Not Found (isolated by userId)",
-      "actual": "Blocked UserB (404)",
-      "status": "PASS",
-      "durationMs": 2,
-      "error": ""
-    },
-    {
-      "id": "API-120",
-      "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/103 denies UserB deleting UserA task",
+      "title": "DELETE /api/tasks/312 denies UserB deleting UserA task",
       "expected": "404/403 blocked",
       "actual": "Blocked UserB delete (404)",
       "status": "PASS",
@@ -1206,101 +1126,181 @@
       "error": ""
     },
     {
-      "id": "API-121",
+      "id": "API-113",
       "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/99 marks task done=true",
-      "expected": "200 with done=true",
-      "actual": "Task 99 marked done",
+      "title": "GET /api/tasks/313 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
     },
     {
-      "id": "API-122",
+      "id": "API-114",
       "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/99 updates title and priority",
-      "expected": "200 with updated title",
-      "actual": "Task 99 updated",
+      "title": "DELETE /api/tasks/313 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
     },
     {
-      "id": "API-123",
+      "id": "API-115",
       "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/100 marks task done=true",
-      "expected": "200 with done=true",
-      "actual": "Task 100 marked done",
+      "title": "GET /api/tasks/314 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
     },
     {
-      "id": "API-124",
+      "id": "API-116",
       "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/100 updates title and priority",
-      "expected": "200 with updated title",
-      "actual": "Task 100 updated",
-      "status": "PASS",
-      "durationMs": 2,
-      "error": ""
-    },
-    {
-      "id": "API-125",
-      "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/101 marks task done=true",
-      "expected": "200 with done=true",
-      "actual": "Task 101 marked done",
-      "status": "PASS",
-      "durationMs": 2,
-      "error": ""
-    },
-    {
-      "id": "API-126",
-      "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/101 updates title and priority",
-      "expected": "200 with updated title",
-      "actual": "Task 101 updated",
-      "status": "PASS",
-      "durationMs": 12,
-      "error": ""
-    },
-    {
-      "id": "API-127",
-      "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/102 marks task done=true",
-      "expected": "200 with done=true",
-      "actual": "Task 102 marked done",
+      "title": "DELETE /api/tasks/314 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
     },
     {
-      "id": "API-128",
+      "id": "API-117",
       "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/102 updates title and priority",
-      "expected": "200 with updated title",
-      "actual": "Task 102 updated",
+      "title": "GET /api/tasks/315 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-118",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/315 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
       "status": "PASS",
       "durationMs": 17,
       "error": ""
     },
     {
-      "id": "API-129",
+      "id": "API-119",
       "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/103 marks task done=true",
+      "title": "GET /api/tasks/316 denies UserB access to UserA task",
+      "expected": "404 Not Found (isolated by userId)",
+      "actual": "Blocked UserB (404)",
+      "status": "PASS",
+      "durationMs": 14,
+      "error": ""
+    },
+    {
+      "id": "API-120",
+      "category": "API - Tasks & Projects",
+      "title": "DELETE /api/tasks/316 denies UserB deleting UserA task",
+      "expected": "404/403 blocked",
+      "actual": "Blocked UserB delete (404)",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-121",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/312 marks task done=true",
       "expected": "200 with done=true",
-      "actual": "Task 103 marked done",
+      "actual": "Task 312 marked done",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
     },
     {
+      "id": "API-122",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/312 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 312 updated",
+      "status": "PASS",
+      "durationMs": 17,
+      "error": ""
+    },
+    {
+      "id": "API-123",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/313 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 313 marked done",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-124",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/313 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 313 updated",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-125",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/314 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 314 marked done",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-126",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/314 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 314 updated",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-127",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/315 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 315 marked done",
+      "status": "PASS",
+      "durationMs": 15,
+      "error": ""
+    },
+    {
+      "id": "API-128",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/315 updates title and priority",
+      "expected": "200 with updated title",
+      "actual": "Task 315 updated",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
+      "id": "API-129",
+      "category": "API - Tasks & Projects",
+      "title": "PUT /api/tasks/316 marks task done=true",
+      "expected": "200 with done=true",
+      "actual": "Task 316 marked done",
+      "status": "PASS",
+      "durationMs": 16,
+      "error": ""
+    },
+    {
       "id": "API-130",
       "category": "API - Tasks & Projects",
-      "title": "PUT /api/tasks/103 updates title and priority",
+      "title": "PUT /api/tasks/316 updates title and priority",
       "expected": "200 with updated title",
-      "actual": "Task 103 updated",
+      "actual": "Task 316 updated",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
@@ -1308,101 +1308,101 @@
     {
       "id": "API-131",
       "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/99 deletes UserA task",
+      "title": "DELETE /api/tasks/312 deletes UserA task",
       "expected": "200 deleted",
-      "actual": "Deleted task 99",
+      "actual": "Deleted task 312",
       "status": "PASS",
-      "durationMs": 5,
+      "durationMs": 2,
       "error": ""
     },
     {
       "id": "API-132",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/99 after delete returns 404",
+      "title": "GET /api/tasks/312 after delete returns 404",
       "expected": "404 Not Found",
       "actual": "404 after delete",
       "status": "PASS",
-      "durationMs": 11,
+      "durationMs": 14,
       "error": ""
     },
     {
       "id": "API-133",
       "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/100 deletes UserA task",
+      "title": "DELETE /api/tasks/313 deletes UserA task",
       "expected": "200 deleted",
-      "actual": "Deleted task 100",
+      "actual": "Deleted task 313",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
       "id": "API-134",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/100 after delete returns 404",
+      "title": "GET /api/tasks/313 after delete returns 404",
       "expected": "404 Not Found",
       "actual": "404 after delete",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
       "id": "API-135",
       "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/101 deletes UserA task",
+      "title": "DELETE /api/tasks/314 deletes UserA task",
       "expected": "200 deleted",
-      "actual": "Deleted task 101",
+      "actual": "Deleted task 314",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 2,
       "error": ""
     },
     {
       "id": "API-136",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/101 after delete returns 404",
+      "title": "GET /api/tasks/314 after delete returns 404",
       "expected": "404 Not Found",
       "actual": "404 after delete",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
       "id": "API-137",
       "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/102 deletes UserA task",
+      "title": "DELETE /api/tasks/315 deletes UserA task",
       "expected": "200 deleted",
-      "actual": "Deleted task 102",
+      "actual": "Deleted task 315",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
       "id": "API-138",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/102 after delete returns 404",
+      "title": "GET /api/tasks/315 after delete returns 404",
       "expected": "404 Not Found",
       "actual": "404 after delete",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
       "id": "API-139",
       "category": "API - Tasks & Projects",
-      "title": "DELETE /api/tasks/103 deletes UserA task",
+      "title": "DELETE /api/tasks/316 deletes UserA task",
       "expected": "200 deleted",
-      "actual": "Deleted task 103",
+      "actual": "Deleted task 316",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
       "id": "API-140",
       "category": "API - Tasks & Projects",
-      "title": "GET /api/tasks/103 after delete returns 404",
+      "title": "GET /api/tasks/316 after delete returns 404",
       "expected": "404 Not Found",
       "actual": "404 after delete",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -1422,7 +1422,7 @@
       "expected": "400 Bad Request",
       "actual": "400 rejected empty project",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1430,9 +1430,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/projects creates project #1",
       "expected": "201 with project",
-      "actual": "Created project 49",
+      "actual": "Created project 146",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -1440,9 +1440,9 @@
       "category": "API - Tasks & Projects",
       "title": "GET /api/projects/:id retrieves project #1",
       "expected": "200 matching project",
-      "actual": "Fetched project 49",
+      "actual": "Fetched project 146",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -1450,9 +1450,9 @@
       "category": "API - Tasks & Projects",
       "title": "PUT /api/projects/:id updates project #1 name",
       "expected": "200 updated project",
-      "actual": "Updated project 49",
+      "actual": "Updated project 146",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -1460,9 +1460,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/projects creates project #2",
       "expected": "201 with project",
-      "actual": "Created project 50",
+      "actual": "Created project 147",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -1470,9 +1470,9 @@
       "category": "API - Tasks & Projects",
       "title": "GET /api/projects/:id retrieves project #2",
       "expected": "200 matching project",
-      "actual": "Fetched project 50",
+      "actual": "Fetched project 147",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -1480,9 +1480,9 @@
       "category": "API - Tasks & Projects",
       "title": "PUT /api/projects/:id updates project #2 name",
       "expected": "200 updated project",
-      "actual": "Updated project 50",
+      "actual": "Updated project 147",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -1490,9 +1490,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/projects creates project #3",
       "expected": "201 with project",
-      "actual": "Created project 51",
+      "actual": "Created project 148",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1500,9 +1500,9 @@
       "category": "API - Tasks & Projects",
       "title": "GET /api/projects/:id retrieves project #3",
       "expected": "200 matching project",
-      "actual": "Fetched project 51",
+      "actual": "Fetched project 148",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 13,
       "error": ""
     },
     {
@@ -1510,7 +1510,7 @@
       "category": "API - Tasks & Projects",
       "title": "PUT /api/projects/:id updates project #3 name",
       "expected": "200 updated project",
-      "actual": "Updated project 51",
+      "actual": "Updated project 148",
       "status": "PASS",
       "durationMs": 17,
       "error": ""
@@ -1520,9 +1520,9 @@
       "category": "API - Tasks & Projects",
       "title": "POST /api/projects creates project #4",
       "expected": "201 with project",
-      "actual": "Created project 52",
+      "actual": "Created project 149",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1530,7 +1530,7 @@
       "category": "API - Tasks & Projects",
       "title": "GET /api/projects/:id retrieves project #4",
       "expected": "200 matching project",
-      "actual": "Fetched project 52",
+      "actual": "Fetched project 149",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
@@ -1540,9 +1540,9 @@
       "category": "API - Tasks & Projects",
       "title": "PUT /api/projects/:id updates project #4 name",
       "expected": "200 updated project",
-      "actual": "Updated project 52",
+      "actual": "Updated project 149",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -1550,9 +1550,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "GET /api/profile returns user profile object",
       "expected": "200 with profile",
-      "actual": "Profile loaded for usera.1797270926512.16060@example.com",
+      "actual": "Profile loaded for usera.1797302874254.43026@example.com",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 18,
       "error": ""
     },
     {
@@ -1562,7 +1562,7 @@
       "expected": "200 with updated fields",
       "actual": "Profile updated",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1572,7 +1572,7 @@
       "expected": "200 with preferences",
       "actual": "Preferences loaded",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1582,7 +1582,7 @@
       "expected": "200 with updated preferences object",
       "actual": "Preferences updated",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -1602,7 +1602,7 @@
       "expected": "400 Bad Request",
       "actual": "400 rejected empty goal",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 4,
       "error": ""
     },
     {
@@ -1610,9 +1610,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/goals creates goal #1",
       "expected": "201 created",
-      "actual": "Created goal 49",
+      "actual": "Created goal 146",
       "status": "PASS",
-      "durationMs": 24,
+      "durationMs": 11,
       "error": ""
     },
     {
@@ -1620,9 +1620,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/goals/:id updates progress for goal #1",
       "expected": "200 updated",
-      "actual": "Updated goal 49",
+      "actual": "Updated goal 146",
       "status": "PASS",
-      "durationMs": 8,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -1630,9 +1630,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/goals/:id removes goal #1",
       "expected": "200 deleted",
-      "actual": "Deleted goal 49",
+      "actual": "Deleted goal 146",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -1642,7 +1642,7 @@
       "expected": "404 Not Found",
       "actual": "404 blocked",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -1650,9 +1650,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/goals creates goal #2",
       "expected": "201 created",
-      "actual": "Created goal 50",
+      "actual": "Created goal 147",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -1660,9 +1660,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/goals/:id updates progress for goal #2",
       "expected": "200 updated",
-      "actual": "Updated goal 50",
+      "actual": "Updated goal 147",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 13,
       "error": ""
     },
     {
@@ -1670,9 +1670,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/goals/:id removes goal #2",
       "expected": "200 deleted",
-      "actual": "Deleted goal 50",
+      "actual": "Deleted goal 147",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -1690,7 +1690,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/goals creates goal #3",
       "expected": "201 created",
-      "actual": "Created goal 51",
+      "actual": "Created goal 148",
       "status": "PASS",
       "durationMs": 3,
       "error": ""
@@ -1700,9 +1700,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/goals/:id updates progress for goal #3",
       "expected": "200 updated",
-      "actual": "Updated goal 51",
+      "actual": "Updated goal 148",
       "status": "PASS",
-      "durationMs": 6,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -1710,9 +1710,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/goals/:id removes goal #3",
       "expected": "200 deleted",
-      "actual": "Deleted goal 51",
+      "actual": "Deleted goal 148",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -1722,7 +1722,7 @@
       "expected": "404 Not Found",
       "actual": "404 blocked",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -1730,7 +1730,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/goals creates goal #4",
       "expected": "201 created",
-      "actual": "Created goal 52",
+      "actual": "Created goal 149",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -1740,9 +1740,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/goals/:id updates progress for goal #4",
       "expected": "200 updated",
-      "actual": "Updated goal 52",
+      "actual": "Updated goal 149",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -1750,9 +1750,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/goals/:id removes goal #4",
       "expected": "200 deleted",
-      "actual": "Deleted goal 52",
+      "actual": "Deleted goal 149",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1762,7 +1762,7 @@
       "expected": "404 Not Found",
       "actual": "404 blocked",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -1782,7 +1782,7 @@
       "expected": "400 Bad Request",
       "actual": "400 rejected empty habit",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -1790,9 +1790,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/habits creates habit #1",
       "expected": "201 created",
-      "actual": "Created habit 49",
+      "actual": "Created habit 121",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1800,9 +1800,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/habits/:id updates streak for habit #1",
       "expected": "200 updated",
-      "actual": "Updated habit 49",
+      "actual": "Updated habit 121",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -1810,7 +1810,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/habits/:id deletes habit #1",
       "expected": "200 deleted",
-      "actual": "Deleted habit 49",
+      "actual": "Deleted habit 121",
       "status": "PASS",
       "durationMs": 14,
       "error": ""
@@ -1830,9 +1830,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/habits creates habit #2",
       "expected": "201 created",
-      "actual": "Created habit 50",
+      "actual": "Created habit 122",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -1840,7 +1840,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/habits/:id updates streak for habit #2",
       "expected": "200 updated",
-      "actual": "Updated habit 50",
+      "actual": "Updated habit 122",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
@@ -1850,9 +1850,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/habits/:id deletes habit #2",
       "expected": "200 deleted",
-      "actual": "Deleted habit 50",
+      "actual": "Deleted habit 122",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1862,7 +1862,7 @@
       "expected": "404 Not Found",
       "actual": "404 Not Found",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -1870,7 +1870,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/habits creates habit #3",
       "expected": "201 created",
-      "actual": "Created habit 51",
+      "actual": "Created habit 123",
       "status": "PASS",
       "durationMs": 17,
       "error": ""
@@ -1880,9 +1880,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/habits/:id updates streak for habit #3",
       "expected": "200 updated",
-      "actual": "Updated habit 51",
+      "actual": "Updated habit 123",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -1890,9 +1890,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/habits/:id deletes habit #3",
       "expected": "200 deleted",
-      "actual": "Deleted habit 51",
+      "actual": "Deleted habit 123",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -1902,7 +1902,7 @@
       "expected": "404 Not Found",
       "actual": "404 Not Found",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -1910,7 +1910,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/habits creates habit #4",
       "expected": "201 created",
-      "actual": "Created habit 52",
+      "actual": "Created habit 124",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -1920,9 +1920,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/habits/:id updates streak for habit #4",
       "expected": "200 updated",
-      "actual": "Updated habit 52",
+      "actual": "Updated habit 124",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -1930,7 +1930,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/habits/:id deletes habit #4",
       "expected": "200 deleted",
-      "actual": "Deleted habit 52",
+      "actual": "Deleted habit 124",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
@@ -1970,9 +1970,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/reminders creates reminder #1",
       "expected": "201 created",
-      "actual": "Created reminder 59",
+      "actual": "Created reminder 178",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -1980,7 +1980,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #1 off",
       "expected": "200 with on=false",
-      "actual": "Toggled reminder 59 off",
+      "actual": "Toggled reminder 178 off",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
@@ -1990,7 +1990,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #1 back on",
       "expected": "200 with on=true",
-      "actual": "Toggled reminder 59 on",
+      "actual": "Toggled reminder 178 on",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -2000,9 +2000,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/reminders/:id deletes reminder #1",
       "expected": "200 deleted",
-      "actual": "Deleted reminder 59",
+      "actual": "Deleted reminder 178",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2010,7 +2010,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/reminders creates reminder #2",
       "expected": "201 created",
-      "actual": "Created reminder 60",
+      "actual": "Created reminder 179",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -2020,9 +2020,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #2 off",
       "expected": "200 with on=false",
-      "actual": "Toggled reminder 60 off",
+      "actual": "Toggled reminder 179 off",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2030,9 +2030,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #2 back on",
       "expected": "200 with on=true",
-      "actual": "Toggled reminder 60 on",
+      "actual": "Toggled reminder 179 on",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2040,9 +2040,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/reminders/:id deletes reminder #2",
       "expected": "200 deleted",
-      "actual": "Deleted reminder 60",
+      "actual": "Deleted reminder 179",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2050,9 +2050,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/reminders creates reminder #3",
       "expected": "201 created",
-      "actual": "Created reminder 61",
+      "actual": "Created reminder 180",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2060,7 +2060,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #3 off",
       "expected": "200 with on=false",
-      "actual": "Toggled reminder 61 off",
+      "actual": "Toggled reminder 180 off",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
@@ -2070,7 +2070,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #3 back on",
       "expected": "200 with on=true",
-      "actual": "Toggled reminder 61 on",
+      "actual": "Toggled reminder 180 on",
       "status": "PASS",
       "durationMs": 17,
       "error": ""
@@ -2080,9 +2080,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/reminders/:id deletes reminder #3",
       "expected": "200 deleted",
-      "actual": "Deleted reminder 61",
+      "actual": "Deleted reminder 180",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2090,7 +2090,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "POST /api/reminders creates reminder #4",
       "expected": "201 created",
-      "actual": "Created reminder 62",
+      "actual": "Created reminder 181",
       "status": "PASS",
       "durationMs": 15,
       "error": ""
@@ -2100,9 +2100,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #4 off",
       "expected": "200 with on=false",
-      "actual": "Toggled reminder 62 off",
+      "actual": "Toggled reminder 181 off",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2110,9 +2110,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "PUT /api/reminders/:id toggles reminder #4 back on",
       "expected": "200 with on=true",
-      "actual": "Toggled reminder 62 on",
+      "actual": "Toggled reminder 181 on",
       "status": "PASS",
-      "durationMs": 19,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2120,9 +2120,9 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/reminders/:id deletes reminder #4",
       "expected": "200 deleted",
-      "actual": "Deleted reminder 62",
+      "actual": "Deleted reminder 181",
       "status": "PASS",
-      "durationMs": 12,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -2132,7 +2132,7 @@
       "expected": "404 Not Found",
       "actual": "404 Not Found",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -2140,7 +2140,7 @@
       "category": "API - Goals Habits Reminders",
       "title": "DELETE /api/projects/:id deletes first test project",
       "expected": "200 deleted",
-      "actual": "Deleted project 49",
+      "actual": "Deleted project 146",
       "status": "PASS",
       "durationMs": 16,
       "error": ""
@@ -2162,7 +2162,7 @@
       "expected": "400 Bad Request",
       "actual": "400 rejected empty invite",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2172,7 +2172,7 @@
       "expected": "201/200 invite created",
       "actual": "Invited teammate1",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2182,7 +2182,7 @@
       "expected": "201/200 invite created",
       "actual": "Invited teammate2",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2192,7 +2192,7 @@
       "expected": "201/200 invite created",
       "actual": "Invited teammate3",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2202,7 +2202,7 @@
       "expected": "201/200 invite created",
       "actual": "Invited teammate4",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2222,7 +2222,7 @@
       "expected": "200 with notifications",
       "actual": "Returned 6 notifications",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2232,7 +2232,7 @@
       "expected": "200 cleared",
       "actual": "Notifications cleared",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2242,7 +2242,7 @@
       "expected": "200 with summary metrics",
       "actual": "Score=53",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2252,7 +2252,7 @@
       "expected": "200 with summary metrics",
       "actual": "Score=53",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2262,7 +2262,7 @@
       "expected": "200 with summary metrics",
       "actual": "Score=53",
       "status": "PASS",
-      "durationMs": 11,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2272,7 +2272,7 @@
       "expected": "200 with summary metrics",
       "actual": "Score=53",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2282,7 +2282,7 @@
       "expected": "200 with summary metrics",
       "actual": "Score=53",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 18,
       "error": ""
     },
     {
@@ -2292,7 +2292,7 @@
       "expected": "200 with summary metrics",
       "actual": "Score=53",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2312,7 +2312,7 @@
       "expected": "200 with results",
       "actual": "Search q=\"Work\" returned 200",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2322,7 +2322,7 @@
       "expected": "200 with results",
       "actual": "Search q=\"Meeting\" returned 200",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2332,7 +2332,7 @@
       "expected": "200 with results",
       "actual": "Search q=\"Health\" returned 200",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -2342,7 +2342,7 @@
       "expected": "200 with results",
       "actual": "Search q=\"Learning\" returned 200",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -2352,7 +2352,7 @@
       "expected": "200 with results",
       "actual": "Search q=\"Project\" returned 200",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2362,7 +2362,7 @@
       "expected": "200 with results",
       "actual": "Search q=\"nonexistent_xyz_999\" returned 200",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2372,7 +2372,7 @@
       "expected": "200 with results",
       "actual": "Search q=\"\" returned 200",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2382,7 +2382,7 @@
       "expected": "400 Bad Request",
       "actual": "400 rejected empty AI message",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2392,7 +2392,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (Here are your top upcoming items (15 tot...)",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2402,7 +2402,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You have 15 open tasks. Start with \"Revi...)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2412,7 +2412,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You currently have 15 open tasks (5 high...)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2422,7 +2422,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You currently have 15 open tasks (5 high...)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -2432,7 +2432,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You currently have 15 open tasks (5 high...)",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2442,7 +2442,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You have 15 open tasks. Start with \"Revi...)",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2462,7 +2462,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You currently have 15 open tasks (5 high...)",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2472,7 +2472,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You currently have 15 open tasks (5 high...)",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2482,7 +2482,7 @@
       "expected": "200 with assistant reply",
       "actual": "AI replied (You have 15 open tasks. Start with \"Revi...)",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 18,
       "error": ""
     },
     {
@@ -2492,7 +2492,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2502,7 +2502,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2512,7 +2512,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 5,
       "error": ""
     },
     {
@@ -2522,7 +2522,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 4,
       "error": ""
     },
     {
@@ -2532,7 +2532,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 5,
       "error": ""
     },
     {
@@ -2542,7 +2542,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2562,7 +2562,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 13,
       "error": ""
     },
     {
@@ -2572,7 +2572,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2592,7 +2592,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 3,
       "error": ""
     },
     {
@@ -2602,7 +2602,7 @@
       "expected": "200 with deterministic summary shape",
       "actual": "totalTasks=16",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 12,
       "error": ""
     },
     {
@@ -2612,7 +2612,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2622,7 +2622,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2632,7 +2632,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2642,7 +2642,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 3,
+      "durationMs": 5,
       "error": ""
     },
     {
@@ -2652,7 +2652,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 11,
       "error": ""
     },
     {
@@ -2662,7 +2662,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2672,7 +2672,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -2682,7 +2682,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 18,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -2692,7 +2692,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -2702,7 +2702,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 9,
       "error": ""
     },
     {
@@ -2712,7 +2712,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2722,7 +2722,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2732,7 +2732,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2742,7 +2742,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 13,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2752,7 +2752,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2762,7 +2762,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2792,7 +2792,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -2802,7 +2802,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2822,7 +2822,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2832,7 +2832,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -2842,7 +2842,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2872,7 +2872,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 14,
       "error": ""
     },
     {
@@ -2882,7 +2882,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2902,7 +2902,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 17,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -2922,7 +2922,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2932,7 +2932,7 @@
       "expected": "401 Unauthorized",
       "actual": "401 Unauthorized",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2942,7 +2942,7 @@
       "expected": "404 JSON error",
       "actual": "404 NOT_FOUND",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 17,
       "error": ""
     },
     {
@@ -2952,7 +2952,7 @@
       "expected": "404 JSON error",
       "actual": "404 NOT_FOUND",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2962,7 +2962,7 @@
       "expected": "404 JSON error",
       "actual": "404 NOT_FOUND",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2972,7 +2972,7 @@
       "expected": "404 JSON error",
       "actual": "404 NOT_FOUND",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -2982,7 +2982,7 @@
       "expected": "404 JSON error",
       "actual": "404 NOT_FOUND",
       "status": "PASS",
-      "durationMs": 2,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -2992,7 +2992,7 @@
       "expected": "404 JSON error",
       "actual": "404 NOT_FOUND",
       "status": "PASS",
-      "durationMs": 14,
+      "durationMs": 2,
       "error": ""
     },
     {
@@ -3002,7 +3002,7 @@
       "expected": "400 JSON error",
       "actual": "400 handled cleanly without stack trace",
       "status": "PASS",
-      "durationMs": 19,
+      "durationMs": 16,
       "error": ""
     },
     {
@@ -3022,7 +3022,7 @@
       "expected": "200 safe empty/matched result without SQL error",
       "actual": "SQL metacharacters safely parameterized",
       "status": "PASS",
-      "durationMs": 10,
+      "durationMs": 9,
       "error": ""
     },
     {
@@ -3032,7 +3032,7 @@
       "expected": "200 safe empty/matched result without SQL error",
       "actual": "SQL metacharacters safely parameterized",
       "status": "PASS",
-      "durationMs": 16,
+      "durationMs": 15,
       "error": ""
     },
     {
@@ -3042,7 +3042,7 @@
       "expected": "200 safe empty/matched result without SQL error",
       "actual": "SQL metacharacters safely parameterized",
       "status": "PASS",
-      "durationMs": 15,
+      "durationMs": 17,
       "error": ""
     },
     {
