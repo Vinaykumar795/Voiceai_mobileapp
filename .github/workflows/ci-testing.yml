@@ -99,11 +99,11 @@ jobs:
         working-directory: selenium-tests
         run: node tests/write-github-summary.js
 
-      - name: Upload All Test Excel Reports as Artifacts
+      - name: Upload All Test Excel Reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: voiceai-all-test-excel-reports
+          name: all-test-excel-reports
           path: |
             selenium-tests/reports/voiceai-test-report.xlsx
             selenium-tests/reports/selenium-test-report.xlsx
@@ -111,6 +111,38 @@ jobs:
             appium-tests/reports/appium-test-report.xlsx
             Vulnerability Test Results/findings.xlsx
             Vulnerability Test Results/endpoint-inventory.xlsx
+          retention-days: 30
+
+      - name: Upload Appium Mobile Test Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: appium-mobile-test-report
+          path: appium-tests/reports/appium-test-report.xlsx
+          retention-days: 30
+
+      - name: Upload Load & Performance Test Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: load-performance-test-report
+          path: selenium-tests/reports/load-test-report.xlsx
+          retention-days: 30
+
+      - name: Upload Selenium Web Test Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: selenium-web-test-report
+          path: selenium-tests/reports/selenium-test-report.xlsx
+          retention-days: 30
+
+      - name: Upload Vulnerability & Security Test Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vulnerability-security-test-report
+          path: Vulnerability Test Results/
           retention-days: 30
 
       - name: Fail workflow if any test suite failed
